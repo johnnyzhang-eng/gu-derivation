@@ -1,0 +1,17 @@
+flowchart TD
+    n0["方源"]:::core
+    n1["兽皮地图"]:::point
+    n2["酒虫"]:::point
+    n3["墙角的竹筒"]:::point
+    n4["行动不便"]:::point
+    n5["酒坛"]:::point
+    n6["当时在哪里？"]:::gap
+    n0 -->|"A 默记"| n1
+    n0 -->|"B 没随身带"| n2
+    n1 -->|"A 取自"| n3
+    n3 -->|"A 背着战斗"| n4
+    n2 -->|"B 暂放"| n5
+    n5 -.->|"B 定位"| n6
+    classDef core fill:#154f51,stroke:#154f51,color:#ffffff,stroke-width:1.5px
+    classDef point fill:#eff7f5,stroke:#508679,color:#153e3a,stroke-width:1.2px
+    classDef gap fill:#fff3df,stroke:#b86a29,color:#793d13,stroke-width:1.6px,stroke-dasharray:5 3

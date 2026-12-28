@@ -1,0 +1,13 @@
+flowchart TD
+    n0["方源"]:::core
+    n1["十片月兰花瓣"]:::point
+    n2["知心草"]:::point
+    n3["已售罄"]:::point
+    n4["一斤有几根？"]:::gap
+    n0 -->|"A 付一块元石"| n1
+    n0 -->|"B 听到叫卖"| n2
+    n2 -->|"C 后来得知"| n3
+    n2 -.->|"B 按斤报价"| n4
+    classDef core fill:#154f51,stroke:#154f51,color:#ffffff,stroke-width:1.5px
+    classDef point fill:#eff7f5,stroke:#508679,color:#153e3a,stroke-width:1.2px
+    classDef gap fill:#fff3df,stroke:#b86a29,color:#793d13,stroke-width:1.6px,stroke-dasharray:5 3

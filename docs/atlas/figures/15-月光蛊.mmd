@@ -1,0 +1,17 @@
+flowchart TD
+    n0["方源"]:::core
+    n1["月光蛊"]:::point
+    n2["一包花瓣"]:::point
+    n3["两片花瓣"]:::point
+    n4["一片花瓣加一根草"]:::point
+    n5["十片够几顿？"]:::gap
+    n6["可放五天"]:::point
+    n0 -->|"A 喂养"| n1
+    n0 -->|"A 买到"| n2
+    n1 -->|"A 单喂每顿"| n3
+    n1 -->|"C 混喂每顿"| n4
+    n3 -.->|"A 早晚各一顿"| n5
+    n2 -->|"B 无储存手段"| n6
+    classDef core fill:#154f51,stroke:#154f51,color:#ffffff,stroke-width:1.5px
+    classDef point fill:#eff7f5,stroke:#508679,color:#153e3a,stroke-width:1.2px
+    classDef gap fill:#fff3df,stroke:#b86a29,color:#793d13,stroke-width:1.6px,stroke-dasharray:5 3

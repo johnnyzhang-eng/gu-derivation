@@ -1,0 +1,13 @@
+flowchart TD
+    n0["学堂家老"]:::core
+    n1["把方源当方正"]:::point
+    n2["重新关注方源"]:::point
+    n3["让方源当班头"]:::point
+    n4["想约束哪种行为？"]:::gap
+    n0 -->|"A 误认"| n1
+    n0 -->|"B 连夺第一后"| n2
+    n0 -->|"C 考虑"| n3
+    n3 -.->|"C D 查意图与结果"| n4
+    classDef core fill:#154f51,stroke:#154f51,color:#ffffff,stroke-width:1.5px
+    classDef point fill:#eff7f5,stroke:#508679,color:#153e3a,stroke-width:1.2px
+    classDef gap fill:#fff3df,stroke:#b86a29,color:#793d13,stroke-width:1.6px,stroke-dasharray:5 3

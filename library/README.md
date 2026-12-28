@@ -1,6 +1,6 @@
 # 《蛊真人》资料馆
 
-[第一阶段任务](https://github.com/johnnyzhang-eng/gu-derivation/issues/9) · [十二类全景图](docs/research/map.png) · [可编辑图源](docs/research/map.svg) · [按类查缺口](docs/research/README.md)
+[第一阶段关系图册](../docs/atlas/README.md) · [第一阶段任务](https://github.com/johnnyzhang-eng/gu-derivation/issues/9) · [十二类全景图](docs/research/map.png) · [可编辑图源](docs/research/map.svg) · [按类查缺口](docs/research/README.md)
 
 | 想做什么 | 从这里进 |
 | --- | --- |

@@ -1,0 +1,17 @@
+flowchart TD
+    n0["狼潮前夕"]:::core
+    n1["入冬缺食与狼群壮大"]:::point
+    n2["残狼出没"]:::point
+    n3["扩大猎食"]:::point
+    n4["山寨清剿"]:::point
+    n5["方源减少探洞"]:::point
+    n6["是否已完全停下？"]:::gap
+    n0 -->|"A 猎食变化"| n1
+    n0 -->|"A 另一路"| n2
+    n1 -->|"A 促使"| n3
+    n2 -->|"A 引起"| n4
+    n4 -->|"A 侦察者增多"| n5
+    n5 -.->|"B 区分打算和经过"| n6
+    classDef core fill:#154f51,stroke:#154f51,color:#ffffff,stroke-width:1.5px
+    classDef point fill:#eff7f5,stroke:#508679,color:#153e3a,stroke-width:1.2px
+    classDef gap fill:#fff3df,stroke:#b86a29,color:#793d13,stroke-width:1.6px,stroke-dasharray:5 3

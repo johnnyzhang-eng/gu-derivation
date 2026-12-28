@@ -1,0 +1,13 @@
+flowchart TD
+    n0["方源"]:::core
+    n1["学堂"]:::point
+    n2["侍卫转述"]:::point
+    n3["方正"]:::point
+    n4["何时贴榜？"]:::gap
+    n0 -->|"A 夜里前往"| n1
+    n1 -->|"B 次晨门口"| n2
+    n2 -->|"B 听者"| n3
+    n2 -.->|"C 找时间词"| n4
+    classDef core fill:#154f51,stroke:#154f51,color:#ffffff,stroke-width:1.5px
+    classDef point fill:#eff7f5,stroke:#508679,color:#153e3a,stroke-width:1.2px
+    classDef gap fill:#fff3df,stroke:#b86a29,color:#793d13,stroke-width:1.6px,stroke-dasharray:5 3
