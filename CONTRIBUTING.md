@@ -1,56 +1,54 @@
-# 一件事，一张 Issue，一份能复核的结果
+# 怎样交一批资料
 
-[回到首页](README.md) · [按创建顺序看任务](https://github.com/johnnyzhang-eng/gu-derivation/issues?q=is%3Aissue%20is%3Aopen%20sort%3Acreated-asc) · [提出新问题](https://github.com/johnnyzhang-eng/gu-derivation/issues/new/choose)
+[当前任务](https://github.com/johnnyzhang-eng/gu-derivation/milestone/1) · [给 Agent 的说明](AGENTS.md) · [首页](README.md)
 
-## 选一件事
+先读 Issue 和已有讨论。原型作者从 [#1](https://github.com/johnnyzhang-eng/gu-derivation/issues/1) 开始，其他同学在 [#3](https://github.com/johnnyzhang-eng/gu-derivation/issues/3) 选一组说明自己在查什么。暂缓的任务先放着。
 
-**P0** 可以先做，**P1** 先看依赖，**P2** 是以后再讨论的想法。先读正文、评论和关联 PR。#1 留给原型作者，其他同学可以从 #2 或 #3 开始。选中一件没人接的事，把自己设为 Assignee。已有同学在做就先在原单交流。交接时留一句当前进展和分支。
+## 交什么
 
-有新想法，拿一个具体场景开提案。哪些已经确定、哪些还有分歧，写在原 Issue 里。影响玩法、架构或下一阶段的选择，讨论清楚再开始实现。现阶段只做资料、场景和方案。
+能共享的自整理文件直接交，附个简短目录。原著、第三方全文与不便转存的内容留在原处，给出版本和定位。个人存档、配置、密钥和私聊留在仓外。
 
-## 提一份小 PR
+| 材料 | 作者或来源 | 版本与位置 | 状态和缺口 |
+| --- | --- | --- | --- |
+| 章节校记（示例） | 青茅山原型 | [旧仓 8757efe 的审计记录](https://github.com/Hansen233sb/gu-world/blob/8757efe8ccb580ac648ed24b23a0ce5f7ebcbb61/docs/source_audit.md) | 仅有出处。题号有跳号，缺文与否还要逐处查证。 |
 
-用自己的账号提交。以 #2 的场景为例，先在项目目录执行下面两条命令。确认工作区干净，`origin` 指向 `johnnyzhang-eng/gu-derivation`。
+材料多可以分批，注明已交、只留出处、还没找到和手头没有的部分。别把旧库整体复制进新仓再删文件。
+
+## 怎样提 PR
+
+用自己的账号。从新仓的本地副本开始，确认工作区干净、`origin` 指向 `johnnyzhang-eng/gu-derivation`，再从最新 `main` 开分支。
 
 ```sh
 git status --short --branch
 git remote -v
 ```
 
-首次接手时新建分支。已有同名分支先核实归属。做其他任务时换成对应编号和文件名。
+以下示范 #3 的目录核对。换任务时改用自己的分支和文件名。#1 用 `docs/1-source-handoff` 和 `docs/sources/hansen/README.md`，该目录由原型作者维护。
 
 ```sh
 git fetch origin
-git switch --no-track -c docs/2-seven-days origin/main
-mkdir -p docs/scenes
+git switch --no-track -c docs/3-chapters origin/main
+mkdir -p docs/sources
 ```
 
-写好 `docs/scenes/seven-days.md`，检查差异与提交身份。确认只包含本单文件，作者使用自己的 GitHub 关联邮箱或 noreply 地址。
+写好 `docs/sources/chapters.md` 后逐个添加本次文件，确认差异和作者信息。不要整包暂存。
 
 ```sh
-git add -- docs/scenes/seven-days.md
+git add -- docs/sources/chapters.md
 git diff --cached --check
 git diff --cached
 git var GIT_AUTHOR_IDENT
 ```
 
-检查无误后提交，推送自己的分支。
+核对无误后提交。
 
 ```sh
-git commit -m "docs: 对照闭关七天里的三种变化"
-git push -u origin docs/2-seven-days
+git commit -m "docs: 核对章节目录并记录差异"
+git push -u origin docs/3-chapters
 ```
 
-向 `main` 提 PR。还在讨论用 `Refs #2`，合并后整单即可完成才用 `Closes #2`。把能复查的步骤、结果和没验证的部分写在 PR 里。早期想法可以先发 Draft。
+向 `main` 提 PR。分批整理用 `Refs #3` 或 `Refs #1`，只有整单都做完才用 `Closes`。写明来源、实际核对范围和缺项。
 
-## 请另一人复核
+## 怎样复核
 
-换一位没参与这次撰写或实现的同学，在 PR 上对照最新提交，自己查一处来源或试一个反例，再给出批准或修改意见。比如「角色没有收到信，为什么知道是谁拿的？」追加提交后重新核对受影响的地方。
-
-合并前确认没有未解决的阻断，差异里只有本单内容，复核对应最新提交。保留作者的原始提交，优先用 **Create a merge commit**。合并后回到 Issue 写下结论和仍未解决的问题。团队按此约定协作，当前没有自动强制审批。
-
-## 哪些材料放进来
-
-- 自己写的笔记、必要的出处和获准共享的成果可以提交。引用旧项目请留作者、版本和路径，原作者自己提交原始贡献。
-- 原著、整站抓取、全文索引、私聊、密钥、个人配置和存档留在仓外。提交前看实际差异，忽略规则只能挡一部分文件。
-- 需要 Agent 帮忙时，给它具体任务和范围，参见 [AGENTS.md](AGENTS.md)。不把私库或原著整包交给外部服务。
+请未参与整理的同学按最新提交，自己找回一组材料，核对归属、版本、内容和缺项。追加提交后重新核对受影响的部分。确认无阻断后由有权限的成员合并，优先保留作者原始提交。团队按约定复核，当前没有自动强制审批。资料收齐后再讨论下一步。
