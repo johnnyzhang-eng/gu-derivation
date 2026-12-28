@@ -1,0 +1,51 @@
+import {products,recipes,workshopRules} from './recipes.ts';
+
+// Immutable templates. Never use these keys as proof of individual ownership.
+// Only the catalogue/knowledge projection can reveal a template to the player.
+export type GuAbility='blade'|'light'|'distil'|'brew'|'grow';
+export type GuDefinition={
+ key:string;name:string;appearance:string;rank:number;path:string|null;
+ uniqueness:'ordinary'|'unique-immortal';food:{asset:string;units:number;interval:number};
+ refinement:typeof workshopRules.refinement.moon|'workshop';recipes:string[];
+ abilities:Partial<Record<GuAbility,{cost:number;duration:number;grade:'C';kind:'activation'|'conversion'}>>;
+ origin:{identity:'A'|'C';references:string[];mechanics:'C'};
+};
+const catalogue:Record<string,GuDefinition>={};
+function define(d:GuDefinition){
+ if(Object.hasOwn(catalogue,d.key))throw Error('GU_DEFINITION_DUPLICATE');
+ catalogue[d.key]=d;
+}
+const activation=(cost:number,duration:number)=>({cost,duration,grade:'C',kind:'activation'} as const);
+define({key:'moon',name:'月光蛊',appearance:'淡蓝月牙状未知蛊虫',rank:1,path:null,uniqueness:'ordinary',
+ food:{asset:'petals',units:2,interval:43200},refinement:workshopRules.refinement.moon,recipes:[],
+ abilities:{blade:activation(417,30),light:activation(313,30)},
+ origin:{identity:'A',references:['QM-10','QM-11','QM-13','QM-15','QM-18'],mechanics:'C'}});
+define({key:'grub',name:'酒虫',appearance:'乳白色小虫',rank:1,path:null,uniqueness:'ordinary',
+ food:{asset:'wine',units:1,interval:345600},refinement:workshopRules.refinement.grub,recipes:[],
+ abilities:{distil:{cost:4,duration:6,grade:'C',kind:'conversion'}},
+ origin:{identity:'A',references:['QM-14','QM-16','JW-01','JW-02','JW-04'],mechanics:'C'}});
+for(const [key,p] of Object.entries(products)){
+ define({key,name:p.name,appearance:'炉中小蛊',rank:p.rank,path:key==='tinder'?'火道':'木道',uniqueness:'ordinary',
+  food:{asset:'resin',units:Math.ceil(p.rank/2),interval:86400},refinement:'workshop',
+  recipes:recipes.filter(r=>r.output===key).map(r=>r.id),
+  abilities:{[key==='tinder'?'brew':'grow']:activation(p.cost,workshopRules.invokeSeconds)},
+  origin:{identity:'C',references:['学堂试行炉谱'],mechanics:'C'}});
+}
+function freeze<T>(item:T):T{
+ if(item&&typeof item==='object'){for(const child of Object.values(item))freeze(child);Object.freeze(item);}
+ return item;
+}
+export const guDefinitions:Readonly<Record<string,GuDefinition>>=freeze(catalogue);
+export function definition(key:string){
+ if(!Object.hasOwn(guDefinitions,key))throw Error('GU_UNSUPPORTED');
+ return guDefinitions[key];
+}
+// The constraint is on the definition, not a blanket ban on repeated names.
+// Invoke on the complete line (including non-player ownership), never on inventory alone.
+export function checkUniqueness(items:Iterable<GuDefinition>){
+ const seen=new Set<string>();
+ for(const d of items)if(d.uniqueness==='unique-immortal'){
+  if(seen.has(d.key))throw Error('IMMORTAL_GU_DUPLICATE');
+  seen.add(d.key);
+ }
+}

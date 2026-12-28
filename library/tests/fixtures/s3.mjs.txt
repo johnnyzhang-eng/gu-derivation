@@ -1,0 +1,33 @@
+import {setup,move,rest} from './s2b.mjs';
+export * from './s2b.mjs';
+export const craft=(op,args={})=>({kind:'craft',op,...args});
+export const bond=target=>craft('bond',{target,confirm:true});
+export const feed=target=>({kind:'feed',target});
+export const study=craft('study');
+export const forge=recipe=>craft('forge',{recipe,confirm:true});
+export const stock=(target,meals)=>craft('stock',{target,meals});
+export const train=(seconds,mode='ordinary')=>({kind:'train',mode,seconds});
+export const amount=(g,asset)=>g.money('player',asset);
+export const fresh=(t,seed={},options={})=>setup(t,{...options,seed:{craftVersion:1,aptitude:6200,publicAptitude:6500,...seed}});
+export function visit(g,place){
+ const here=g.read().entities.find(e=>e.kind==='actor').location;
+ if(place===here)return;
+ if(here!=='gate')g.act(move('gate'));
+ if(place!=='gate')g.act(move(place));
+}
+export function opened(g,buy=false){
+ if(buy){
+  visit(g,'market');
+  for(const [asset,maxUnitPrice] of [['grub',8],['wine',2]]){
+   g.act({kind:'inquire',seller:'vendor',asset});
+   g.act({kind:'trade',seller:'vendor',asset,quantity:1,maxUnitPrice});
+  }
+ }
+ visit(g,'spring');g.act({kind:'awaken'});visit(g,'school');
+ for(const target of buy?['moon','grub']:['moon'])g.act({kind:'identify',target});
+ g.act(rest(900));
+ return g;
+}
+export function master(t,seed={},opts={}){
+ const g=opened(fresh(t,seed,opts));g.act(bond('moon'));g.act(feed('moon'));return g;
+}

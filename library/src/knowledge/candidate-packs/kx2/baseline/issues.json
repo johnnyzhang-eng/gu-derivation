@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "issues": [
+    {
+      "id": "kx1-issue:price",
+      "kind": "sample_boundary",
+      "title": "同场报价有三个口径",
+      "resolution": "三千和三万是两件舍利蛊各自的标价，后续估价不能作成交款。癞土蛤蟆的五百有交割记录。",
+      "assertionIds": [
+        "kx1:red-relic:asking-price",
+        "kx1:silver-relic:ask-vs-estimate",
+        "kx1:toad:sale",
+        "kx1:black-boar:price-quote",
+        "kx1:life-leaf:market-quote"
+      ]
+    },
+    {
+      "id": "kx1-issue:rank",
+      "kind": "apparent_conflict",
+      "title": "修为、真元和资质的数值不总同步",
+      "resolution": "方源的高阶修为可以持有巅峰品质真元；白凝冰压低真元作战，随后在不同场景还经历资质下降与恢复。按人、时间和属性分别取值。",
+      "assertionIds": [
+        "kx1:red-essence:quality-order",
+        "kx1:four-flavour:quality-example",
+        "kx1:bai-ning-bing:concealed-grade",
+        "kx1:bai-ning-bing:after-yin",
+        "kx1:bai-ning-bing:shang-period"
+      ]
+    },
+    {
+      "id": "kx1-issue:rewind",
+      "kind": "timeline_difference",
+      "title": "青茅山冰封前后的白凝冰",
+      "resolution": "卷一文件195记录重演前的冰封；文件198回忆该次结果；文件199的阴蛊作用属于再次重生后的结局。人物档不能跨线继承死亡状态。",
+      "assertionIds": [
+        "kx1:qingmao:freeze-before-rewind",
+        "kx1:bai-ning-bing:after-yin"
+      ]
+    },
+    {
+      "id": "kx1-issue:liquor",
+      "kind": "scope_difference",
+      "title": "酒虫同名、异转以及多条升炼路线",
+      "resolution": "一转酒虫、四味、七香、九眼分别有据；八转仙蛊酒虫只收录石磊转述。卷二的配方与传闻之间仍缺可验证的连接。",
+      "assertionIds": [
+        "kx1:liquor:rank-limit",
+        "kx1:four-flavour:fusion",
+        "kx1:seven-scent:fusion",
+        "kx1:nine-eye:fusion",
+        "kx1:liquor-r8:reported-recipe"
+      ]
+    },
+    {
+      "id": "kx1-issue:testimony",
+      "kind": "disputed_testimony",
+      "title": "议事厅的否认与未变色的竹君子",
+      "resolution": "受讯者的口供、旁观者所见颜色、读者所知的压制分别存放；不能把办案人员的当时认知当作案件真相。",
+      "assertionIds": [
+        "kx1:fang-yuan:disputed-testimony",
+        "kx1:bamboo-gentleman:suppression",
+        "kx1:jia-fu:succession"
+      ]
+    },
+    {
+      "id": "kx1-issue:formula",
+      "kind": "unknown",
+      "title": "一升二、精炼与合炼的通用数值",
+      "resolution": "所核对的破境历时、叶片耗元与合炼损伤均有具体条件。通用时间、精炼扣量、恢复函数和成功概率留待更多独立样本。",
+      "assertionIds": [
+        "kx1:fang-yuan:breakthrough-duration",
+        "kx1:aperture:rank-transition",
+        "kx1:four-flavour:quality-example",
+        "kx1:fusion:failed-attempt",
+        "kx1:fang-yuan:leaf-cost",
+        "kx1:white-jade:recipe-variant"
+      ]
+    },
+    {
+      "id": "kx1-issue:path",
+      "kind": "unknown",
+      "title": "部分凡蛊流派与材料表仍有空项",
+      "resolution": "能核对效果、食料或名称，不足以单凭名称判定唯一流派。隐鳞蛊的其他辅料和七种香料逐项名称尚待核对。",
+      "assertionIds": [
+        "kx1:hidden-scale:fusion",
+        "kx1:ear-grass:range",
+        "kx1:seven-scent:fusion",
+        "kx1:relic-family:path"
+      ]
+    },
+    {
+      "id": "kx1-issue:species",
+      "kind": "unknown",
+      "title": "族群天赋与生态的边界",
+      "resolution": "雪民样本证明适生环境；其先天道痕、繁衍周期未在这些段落确定。毛民天赋不提供统一成功率，胆石条件下的石人人口也不能当自然繁殖速度。",
+      "assertionIds": [
+        "kx1:snowmen:habitat",
+        "kx1:hairymen:innate-marks",
+        "kx1:rockmen:birth-interval"
+      ]
+    },
+    {
+      "id": "kx1-issue:fate",
+      "kind": "era_difference",
+      "title": "宿命蛊的完好、可毁条件与已毁时代",
+      "resolution": "龙公关于可毁条件的说法带时代及认知边界。后期已毁是另一时期的状态；本批未重建完整毁蛊过程。",
+      "assertionIds": [
+        "kx1:fate:speaker-limit",
+        "kx1:fate:destroyed-era",
+        "kx1:luck:trend"
+      ]
+    },
+    {
+      "id": "kx1-issue:marks",
+      "kind": "scope_difference",
+      "title": "异种道痕掣肘与至尊仙体的例外",
+      "resolution": "先区分普通仙窍吞并、至尊仙体容纳及至尊仙窍内的灾害，增幅或排斥不能一律换算为固定倍率。",
+      "assertionIds": [
+        "kx1:dao-marks:annexation-conflict",
+        "kx1:sovereign-body:non-conflict",
+        "kx1:sovereign-body:ecological-cost",
+        "kx1:dao-marks:amplification"
+      ]
+    },
+    {
+      "id": "kx1-issue:access",
+      "kind": "era_difference",
+      "title": "后世配方与当代可获得的知识",
+      "resolution": "方源在重生后可使用后世改法，青书并不知道方源在考虑的隐鳞蛊配方。系统收录不会向学堂或角色发放。",
+      "assertionIds": [
+        "kx1:white-jade:recipe-variant",
+        "kx1:hidden-scale:fusion"
+      ]
+    },
+    {
+      "id": "kx1-issue:route",
+      "kind": "unknown",
+      "title": "商路与河流精确尺度",
+      "resolution": "树屋停留、本站计划顺序和黄龙江河道属于不同记录；尚无所列各站间的路程和旅行耗时。",
+      "assertionIds": [
+        "kx1:jia-caravan:qingmao-itinerary",
+        "kx1:huanglong:course"
+      ]
+    },
+    {
+      "id": "kx1-issue:mastery",
+      "kind": "unknown",
+      "title": "特殊机制的概率和触发条件",
+      "resolution": "春秋蝉一次发动失败、一次清除天意与方源连运后的气象有各自情境。尚不能推定统一重生概率、天意介入频率或气运换算公式。",
+      "assertionIds": [
+        "kx1:spring-autumn-r6:failure",
+        "kx1:spring-autumn-r6:heaven-will",
+        "kx1:luck:linked-observation",
+        "kx1:immortal-gu:uniqueness"
+      ]
+    }
+  ]
+}

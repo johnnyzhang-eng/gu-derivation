@@ -1,0 +1,250 @@
+import {products} from './recipes.ts';
+import {trainingLimit,recordPractice,type PracticeRecord} from './training-session.ts';
+import {advanceCare,careLimit,type CareNotice} from './gu-care.ts';
+import {checkedActionText} from './action-numbers.ts';
+import {instanceAction,isGuId,receive} from './gu-instances.ts';
+import {validateCraftOrder,type CraftAction} from './craft-orders.ts';
+import {careOrder,actOnCraft,recordWorkbook,checkCraftLedger,validateCraft,craftBook} from './craft.ts';
+import {verifyPathAction,validatePathState,checkPathLedger,actOnPath,type PathAction} from './path.ts';
+import type {LivingAction} from './living-orders.ts';
+import {advanceHealth,limitTime} from './living-health.ts';
+import {closeCounter} from './living-identity.ts';
+import {actOnLiving,checkLivingLedger,livingRules,restInjury,validateLivelihood} from './livelihood.ts';
+import {turnClone} from './memory.ts';
+import {validateLiquorPostings} from './liquor.ts';
+import {firstRank} from './practice.ts';
+import type {Lesson} from './lessons.ts';
+import {localAction,advanceLocal} from './qingmao.ts';
+import {hash} from 'node:crypto';
+import {localRules} from './rules.ts';
+export type Json=null|boolean|number|string|Json[]|{[key:string]:Json};
+// The on-disk representation is unchanged. Most keys and short prose need no
+// escaping. Delegate all controls, escapes and surrogate pairs to JSON itself.
+function quoted(s:string){return /["\\\x00-\x1f\ud800-\udfff]/.test(s)?JSON.stringify(s):'"'+s+'"';}
+export function canonical(x:unknown):string{
+ if(typeof x==='string')return quoted(x);
+ if(typeof x==='number'){if(!Number.isSafeInteger(x))throw Error('UNSAFE_NUMBER');return String(x);}
+ if(x===null||typeof x==='boolean')return String(x);
+ if(Array.isArray(x)){
+  let out='[';
+  for(let i=0,n=x.length;i<n;i++){if(i)out+=',';if(i in x)out+=canonical(x[i]);}
+  return out+']';
+ }
+ if(typeof x==='object'&&Object.getPrototypeOf(x)===Object.prototype){
+  const keys=Object.keys(x);
+  // Most parsed records are already sorted. Integer-like keys are always
+  // enumerated numerically by JS and still need the original lexical order.
+  for(let i=1;i<keys.length;i++)if(keys[i]<keys[i-1]){keys.sort();break;}
+  let out='{';
+  for(let i=0;i<keys.length;i++){
+   if(i)out+=',';
+   const k=keys[i];out+=quoted(k)+':'+canonical((x as Record<string,unknown>)[k]);
+  }
+  return out+'}';
+ }
+ throw Error('INVALID_JSON');
+}
+export const digest=(x:unknown)=>hash('sha256',canonical(x),'hex');
+export const clone=<T>(x:T):T=>JSON.parse(canonical(x));
+export const integer=(x:number,min=0)=>{if(!Number.isSafeInteger(x)||x<min)throw Error('INVALID_INTEGER');return x;};
+export const key=(owner:string,asset:string)=>JSON.stringify([owner,asset]);
+export type Entity={id:string;kind:'actor'|'npc'|'location'|'item'|'gu'|'asset';name:string;location:string|null};
+export type Component={entity:string;type:string;visibility:'public'|'owner'|'secret';value:Json};
+export type Balance={owner:string;asset:string;amount:number};
+export type State={meta:{worldId:string;revision:number;tick:number;rng:number;rulesHash:string};entities:Record<string,Entity>;components:Record<string,Component>;balances:Record<string,Balance>};
+export type Effect={table:'entities'|'components'|'balances'|'meta';key:string;before:Json;after:Json;beforeHash:string;afterHash:string};
+export type Posting={owner:string;asset:string;delta:number;reason:string};
+export type PracticeAction={kind:'train';mode:'ordinary'|'retreat'|'stone'|'refined';seconds:number;maxUnits?:number}|{kind:'absorb';seconds:number}|{kind:'openStone'}|{kind:'breakthrough';aid?:'stone';maxStones?:number}|{kind:'distil';seconds:number;target?:string}|{kind:'channel'|'cast';target:string;emergency?:true;confirm?:true};
+export type AtomicAction=CraftAction|PracticeAction|PathAction|LivingAction|{kind:'interact';approach:'observe'|'investigate'|'persuade'|'plan';target?:string;goal:string;utterance?:string}|{kind:'observe'|'learn'|'talk'|'identify'|'awaken'|'cultivate'|'refine'|'feed'|'explore';target?:string}|{kind:'move';to:string}|{kind:'inquire';seller:string;asset:string;quantity?:number}|{kind:'trade';seller:string;asset:string;quantity:number;maxUnitPrice:number}|{kind:'rest';seconds:number;asleep?:true};
+export type Action=AtomicAction|{kind:'plan';steps:AtomicAction[]};
+export type Command={requestId:string;baseRevision:number;action:Action;causalParents?:string[]};
+export type WorldSeed={worldId:string;playerId:string;seed:number;entities:Entity[];components:Component[];balances:Balance[];memoryLayout?:'npc-pages-v1'};
+export type Outcome={message:string;instances?:string[];care?:CareNotice[];practice?:PracticeRecord;interrupted?:string;draw:number|null;quote:{seller:string;asset:string;price:number}|null};
+export function componentKey(entity:string,type:string){return key(entity,type);}
+export function validateState(s:State){
+  integer(s.meta.tick);integer(s.meta.revision);integer(s.meta.rng,1);if(s.meta.rng>0xffffffff)throw Error('INVALID_RNG');
+  for(const [id,e]of Object.entries(s.entities)){if(id!==e.id||!['actor','npc','location','item','gu','asset'].includes(e.kind)||!e.name)throw Error('ENTITY_INVALID');if(e.location&&s.entities[e.location]?.kind!=='location')throw Error('LOCATION_INVALID');}
+  for(const [k,c]of Object.entries(s.components)){if(k!==componentKey(c.entity,c.type)||!s.entities[c.entity]||!['public','owner','secret'].includes(c.visibility))throw Error('COMPONENT_INVALID');canonical(c.value);}
+  for(const e of Object.values(s.entities))if(e.kind==='actor'){validatePathState(s,e.id);validateLivelihood(s,e.id);validateCraft(s,e.id);}
+  for(const entry of Object.values(s.components).filter(c=>c.type==='practice.balance')){
+  const c=s.components[componentKey(entry.entity,'cultivation')]?.value as any;
+  if(!c?.awakened)continue;
+  const held=['essence','fine','bronze'].reduce((n,asset)=>n+(s.balances[key(entry.entity,asset)]?.amount??0),0);
+  if(!Number.isSafeInteger(c.essenceCapacity)||held>c.essenceCapacity)throw Error('SEA_CAPACITY_INVALID');
+ }
+ for(const [k,b]of Object.entries(s.balances)){if(k!==key(b.owner,b.asset)||!s.entities[b.owner]||!['asset','item','gu'].includes(s.entities[b.asset]?.kind))throw Error('BALANCE_INVALID');integer(b.amount);}
+}
+export function diff(before:State,after:State):Effect[]{
+  const out:Effect[]=[];
+  for(const table of ['entities','components','balances','meta'] as const){
+    for(const k of [...new Set([...Object.keys(before[table]),...Object.keys(after[table])])].sort()){
+      const b=(before[table] as any)[k]??null,a=(after[table] as any)[k]??null;
+      if(canonical(b)!==canonical(a))out.push({table,key:k,before:b,after:a,beforeHash:digest(b),afterHash:digest(a)});
+    }
+  }return out;
+}
+export function replay(s:State,effects:Effect[]){
+  const out=clone(s);
+  for(const e of effects){if(!['entities','components','balances','meta'].includes(e.table)||e.key==='__proto__')throw Error('EFFECT_INVALID');const record=out[e.table] as any;const before=record[e.key]??null;if(digest(before)!==e.beforeHash||digest(e.before)!==e.beforeHash||digest(e.after)!==e.afterHash)throw Error('EFFECT_HASH_MISMATCH');if(e.after===null)delete record[e.key];else record[e.key]=clone(e.after);}
+  validateState(out);return out;
+}
+const immortalAssets=['immortal6','immortal7','immortal8','immortal9'];
+const sourceAssets:Record<string,string[]>={'craft.product':Object.keys(products),'craft.harvest':['petals','heartgrass','sand','resin','mash','wine'],'herb.harvest':['herb'],'living.harvest':['ration'],'path.origin':immortalAssets,'essence.recovery':['essence'],'stone.recovery':['essence'],'gu.distil':['fine'],'quality.settle':['essence'],'bronze.retain':['bronze']};
+const sinkAssets:Record<string,string[]>={'craft.input':Object.keys(products),'craft.release':Object.keys(products),'craft.broken':['tinder'],'craft.forge':['essence','sand','resin'],'craft.use':['essence'],'craft.brew':['mash'],'craft.nurse':['resin'],'craft.feed':['petals','wine','resin','heartgrass'],'craft.meal':['petals','wine','resin'],'herb.medicine':['herb'],'living.food':['ration'],'path.prepare':['essence'],'path.ascend':['essence','fine','bronze'],'path.upkeep':immortalAssets,'path.disaster':immortalAssets,'path.research':immortalAssets,feeding:['petals','wine'],refinement:['essence'],cultivation:['essence','fine'],'stone.open':['coin'],'stone.reserve':['coin'],breakthrough:['essence'],'gu.channel':['essence'],'gu.distil':['essence'],'quality.settle':['fine'],'bronze.retain':['essence'],'bronze.displace':['bronze']};
+export function validateResolution(before:State,after:State,postings:Posting[]){
+ validateState(after);if(after.meta.worldId!==before.meta.worldId||after.meta.rulesHash!==before.meta.rulesHash||after.meta.revision!==before.meta.revision+1||after.meta.tick<before.meta.tick)throw Error('RESOLUTION_SCOPE_INVALID');
+ const changes=new Map<string,number>(),totals=new Map<string,number>();
+ for(const p of postings){
+ if(!Number.isSafeInteger(p.delta)||typeof p.owner!=='string'||typeof p.asset!=='string'||typeof p.reason!=='string'||!p.reason
+  ||(!Object.hasOwn(after.entities,p.owner)&&!['@source','@sink'].includes(p.owner))
+  ||!['asset','item','gu'].includes(after.entities[p.asset]?.kind))throw Error('POSTING_INVALID');
+ if(p.owner==='@source'&&(!Object.hasOwn(sourceAssets,p.reason)||!sourceAssets[p.reason].includes(p.asset)||p.delta>=0))throw Error('INVALID_SOURCE');
+ if(p.owner==='@sink'&&(!Object.hasOwn(sinkAssets,p.reason)||!sinkAssets[p.reason]?.includes(p.asset)||p.delta<=0))throw Error('INVALID_SINK');const k=key(p.owner,p.asset);const sum=(changes.get(k)??0)+p.delta,total=(totals.get(p.asset)??0)+p.delta;if(!Number.isSafeInteger(sum)||!Number.isSafeInteger(total))throw Error('POSTING_OVERFLOW');changes.set(k,sum);totals.set(p.asset,total);}
+ for(const actor of Object.values(after.entities).filter(e=>e.kind==='actor')){
+  checkPathLedger(before,after,actor.id,postings);
+  const backlash=checkCraftLedger(before,after,actor.id,postings);
+  checkLivingLedger(before,after,actor.id,postings,backlash);
+  validateLiquorPostings(postings,actor.id);
+  const bronze=postings.filter(p=>p.owner===actor.id&&p.reason==='bronze.retain');
+  if(bronze.reduce((n,p)=>n+p.delta,0)!==0||bronze.some(p=>!(p.asset==='essence'&&p.delta<0||p.asset==='bronze'&&p.delta>0)))throw Error('BRONZE_CONVERSION_INVALID');
+  const displaced=postings.filter(p=>p.owner===actor.id&&p.reason==='bronze.displace').reduce((n,p)=>n-p.delta,0);
+  const incoming=postings.filter(p=>p.owner===actor.id&&['essence.recovery','stone.recovery'].includes(p.reason)).reduce((n,p)=>n+p.delta,0);
+  if(displaced<0||displaced>incoming)throw Error('BRONZE_DISPLACEMENT_INVALID');
+  const reserve=(s:State)=>Number((s.components[componentKey(actor.id,'cultivation')]?.value as any)?.stoneReserve??0);
+  const converted=postings.filter(p=>p.owner===actor.id).reduce((sum,p)=>sum+((p.reason==='stone.open'||p.reason==='stone.reserve')?-p.delta*firstRank.stoneCharge:p.reason==='stone.recovery'?-p.delta:0),0);
+  if(reserve(before)+converted!==reserve(after))throw Error('STONE_RESERVE_MISMATCH');
+ }
+ if([...totals.values()].some(v=>v!==0))throw Error('RESOURCE_CREATED');
+ for(const k of new Set([...Object.keys(before.balances),...Object.keys(after.balances),...changes.keys()]))if(!['@source','@sink'].includes(JSON.parse(k)[0])&&(after.balances[k]?.amount??0)-(before.balances[k]?.amount??0)!==(changes.get(k)??0))throw Error('LEDGER_EFFECT_MISMATCH');
+}
+function exactKeys(value:any,keys:string[]){if(!value||typeof value!=='object'||Array.isArray(value)||Object.keys(value).some(k=>!keys.includes(k)))throw Error('INVALID_COMMAND_FIELDS');}
+export function validateCommand(c:Command){
+ exactKeys(c,['requestId','baseRevision','action','causalParents']);if(typeof c.requestId!=='string'||!c.requestId||c.requestId.length>100)throw Error('REQUEST_ID_INVALID');integer(c.baseRevision);if(c.causalParents&&(!Array.isArray(c.causalParents)||c.causalParents.length>32||c.causalParents.some(x=>typeof x!=='string')))throw Error('CAUSAL_INVALID');
+ const a=c.action;if(!a||typeof a.kind!=='string')throw Error('ACTION_INVALID');
+ if(a.kind==='move'&&!Object.hasOwn(a,'to')||(a.kind==='inquire'||a.kind==='trade')&&(!Object.hasOwn(a,'seller')||!Object.hasOwn(a,'asset')))throw Error('INVALID_TARGET');
+ for(const field of ['target','to','asset','seller'] as const)if(field in a){
+  const id=(a as Record<string,unknown>)[field];
+  if(typeof id!=='string'||!id||id.length>101)throw Error('INVALID_TARGET');
+ }
+ switch(a.kind){
+ case 'train':case 'distil':case 'absorb':exactKeys(a,a.kind==='train'?['kind','seconds','mode','maxUnits']:a.kind==='distil'?['kind','seconds','target']:['kind','seconds']);
+  if(a.kind==='train'&&a.maxUnits!==undefined&&(!Number.isSafeInteger(a.maxUnits)||a.maxUnits<0))throw Error('PRACTICE_BUDGET');
+  integer(a.seconds,1);if(a.seconds>localRules.maxAdvanceSeconds)throw Error('ADVANCE_LIMIT');if(a.kind==='train'&&!['ordinary','retreat','stone','refined'].includes(a.mode))throw Error('TRAINING_MODE');break;
+ case 'craft':validateCraftOrder(a);break;
+ case 'path':exactKeys(a,['kind','op','confirm']);verifyPathAction(a);break;
+ case 'living':
+  if(a.op==='work'){
+   exactKeys(a,['kind','op','job','hours']);
+   if(!['light','heavy'].includes(a.job)||!Number.isSafeInteger(a.hours)||a.hours<1||a.hours>livingRules.hoursPerDay)throw Error('LIVING_ORDER');
+  }else if(a.op==='remind'){
+   exactKeys(a,['kind','op','hour']);
+   if(!Number.isSafeInteger(a.hour)||a.hour<0||a.hour>23)throw Error('LIVING_ORDER');
+  }else if(a.op==='meal'||a.op==='clinic'){
+   exactKeys(a,['kind','op','maxPrice']);integer(a.maxPrice,1);
+  }else if(a.op==='sellHerb'){
+   exactKeys(a,['kind','op','quantity','minPrice']);integer(a.quantity,1);integer(a.minPrice,1);
+   if(a.quantity>3)throw Error('LIVING_ORDER');
+  }else if(['forage','pick','quoteHerb','dress','cancelReminder','enrol','showBadge','hideBadge','reservePeak'].includes(a.op))exactKeys(a,['kind','op']);
+  else throw Error('LIVING_ORDER');
+  break;
+ case 'openStone':exactKeys(a,['kind']);break;
+ case 'breakthrough':exactKeys(a,['kind','aid','maxStones']);if(a.aid!==undefined&&a.aid!=='stone'||a.maxStones!==undefined&&(a.aid!=='stone'||!Number.isInteger(a.maxStones)||a.maxStones<0||a.maxStones>10))throw Error('BREAKTHROUGH_ASSIST_INVALID');break;
+ case 'cast':case 'channel':
+  if('emergency' in a||'confirm' in a){
+   if(a.kind!=='channel'||a.emergency!==true||a.confirm!==true)throw Error('EMERGENCY_CONFIRM');
+   exactKeys(a,['kind','target','emergency','confirm']);
+  }else exactKeys(a,['kind','target']);if(a.target!=='moon'&&!isGuId(a.target))throw Error('GU_UNSUPPORTED');break;
+ case 'plan':exactKeys(a,['kind','steps']);if(!Array.isArray(a.steps)||a.steps.length<1||a.steps.length>6)throw Error('PLAN_LIMIT');for(const step of a.steps){if(step?.kind==='channel'&&step.emergency)throw Error('EMERGENCY_CONFIRM');if(step?.kind==='craft'||step?.kind==='train'&&step.maxUnits!==undefined)throw Error('CRAFT_STANDALONE');if(step?.kind==='living')throw Error('LIVING_STANDALONE');if(step?.kind==='path')throw Error('PATH_CONFIRM_REQUIRED');if((step as any)?.kind==='plan')throw Error('NESTED_PLAN');validateCommand({requestId:c.requestId,baseRevision:c.baseRevision,action:step});}break;case 'interact':exactKeys(a,['kind','approach','target','goal','utterance']);if(!['observe','investigate','persuade','plan'].includes(a.approach)||typeof a.goal!=='string'||a.goal.length<1||a.goal.length>1500||(a.utterance!==undefined&&(typeof a.utterance!=='string'||a.utterance.length>500)))throw Error('INTERACTION_INVALID');break;case 'observe':case 'learn':case 'talk':case 'identify':case 'awaken':case 'cultivate':case 'refine':case 'feed':case 'explore':exactKeys(a,['kind','target']);break;case 'move':exactKeys(a,['kind','to']);break;case 'inquire':exactKeys(a,['kind','seller','asset','quantity']);if(a.quantity!==undefined)integer(a.quantity,1);break;case 'trade':exactKeys(a,['kind','seller','asset','quantity','maxUnitPrice']);integer(a.quantity,1);integer(a.maxUnitPrice,1);break;case 'rest':exactKeys(a,['kind','seconds','asleep']);if('asleep' in a&&a.asleep!==true)throw Error('INVALID_COMMAND_FIELDS');integer(a.seconds,1);if(a.seconds>localRules.maxAdvanceSeconds)throw Error('ADVANCE_LIMIT');break;default:throw Error('NEEDS_ADJUDICATION: extensible proposal handler required');}
+}
+/** Server-side observer. Called on each real, validated atomic result before any write. */
+export type CheckPlayerSpend=(actor:string,step:AtomicAction,elapsed:number,postings:readonly Posting[],before?:State,after?:State)=>void;
+export function adjudicate(before:State,actor:string,command:Command,lessons:Lesson[]=[],checkSpend?:CheckPlayerSpend,afterStep?:(state:State,before:State,postings:Posting[],action:AtomicAction)=>void):{state:State;postings:Posting[];outcome:Outcome}{
+ validateCommand(command);
+ if(command.action.kind==='plan'){
+  if(craftBook(before,actor)&&command.action.steps.some(a=>a.kind==='refine'||a.kind==='feed'))throw Error('CRAFT_STANDALONE');
+  let current=turnClone(before);const postings:Posting[]=[];const messages:string[]=[];let draw:number|null=null;let quote:Outcome['quote']=null;
+  let interrupted:string|undefined;const care:CareNotice[]=[];
+  for(const [index,step] of command.action.steps.entries()){
+   current.meta.revision=before.meta.revision;
+   const r=adjudicate(current,actor,{...command,action:step},lessons,checkSpend,afterStep);
+   interrupted=r.outcome.interrupted;care.push(...r.outcome.care??[]);
+   if(interrupted&&index<command.action.steps.length-1)throw Error('LIVING_INTERRUPTED_PLAN');
+   current=r.state;postings.push(...r.postings);messages.push(r.outcome.message);
+   draw=r.outcome.draw??draw;quote=r.outcome.quote??quote;
+  }
+  return {state:current,postings,outcome:{message:messages.join('；'),draw,quote,...(care.length?{care}:{}),...(interrupted?{interrupted}:{})}};
+ }
+ const state=turnClone(before),me=state.entities[actor];if(!me||me.kind!=='actor')throw Error('ACTOR_INVALID');
+ if(command.action.kind==='interact'){
+  checkedActionText(command.action.goal);
+  if(command.action.utterance!==undefined)checkedActionText(command.action.utterance);
+ }
+ const resolved=instanceAction(before,actor,command.action);
+ const limitCare=careLimit(before,actor,limitTime(before,actor,resolved));
+ const session=trainingLimit(before,actor,limitCare.order);
+ const a=session.order,postings:Posting[]=[];let seconds=0;
+ const outcome:Outcome={message:'',draw:null,quote:null};
+ if('target' in a&&isGuId(a.target))outcome.instances=[a.target];
+ const comp=(id:string,type:string)=>state.components[componentKey(id,type)];
+ const balance=(owner:string,asset:string)=>state.balances[key(owner,asset)]?.amount??0;
+ const transfer=(from:string,to:string,asset:string,amount:number)=>{integer(amount,1);if(balance(from,asset)<amount)throw Error('INSUFFICIENT_RESOURCE');for(const [owner,delta]of [[from,-amount],[to,amount]] as [string,number][]){const next=balance(owner,asset)+delta;integer(next);state.balances[key(owner,asset)]={owner,asset,amount:next};postings.push({owner,asset,delta,reason:'trade'});}};
+ const merchant=(seller:string,asset:string)=>{const e=state.entities[seller];if(!e||e.kind!=='npc'||e.location!==me.location)throw Error('SELLER_NOT_PRESENT');const catalog=comp(seller,'market.catalog')?.value as any;const quote=catalog?.[asset];if(!quote||!state.entities[asset])throw Error('NOT_FOR_SALE');integer(quote.unitPrice,1);if(state.entities[quote.currency]?.kind!=='asset'||asset===quote.currency)throw Error('CURRENCY_INVALID');return quote;};
+ const craft=careOrder(state,actor,a);
+ if(craft){
+  const result=actOnCraft(state,actor,craft,postings);seconds=result.seconds;outcome.message=result.message;
+  if(craft.kind==='craft'&&craft.op==='study')recordWorkbook(state,actor);
+  const lot=craftBook(state,actor)?.lastLot;
+  if(lot&&lot.revision===before.meta.revision+1)outcome.draw=lot.roll;
+ }else if(a.kind==='living'){
+  const result=actOnLiving(state,actor,a,postings);seconds=result.seconds;outcome.message=result.message;
+ }else if(a.kind==='path'){const result=actOnPath(state,actor,a,postings);seconds=result.seconds;outcome.message=result.message;}
+ else if(['distil','train','absorb','openStone','breakthrough','channel','cast','interact','observe','learn','talk','identify','awaken','cultivate','refine','feed','explore'].includes(a.kind)){
+  const result=localAction(state,actor,a,postings,lessons);seconds=result.seconds;outcome.message=result.message;
+ }else if(a.kind==='move'){
+  closeCounter(state,actor);
+  const routes=comp(me.location!,'location.routes')?.value;if(!Array.isArray(routes)||!routes.includes(a.to)||state.entities[a.to]?.kind!=='location')throw Error('ROUTE_INVALID');me.location=a.to;seconds=localRules.moveSeconds;outcome.message='已移动至'+state.entities[a.to].name;
+ }else if(a.kind==='inquire'){
+  const q=merchant(a.seller,a.asset);seconds=localRules.inquireSeconds;
+  state.components[componentKey(actor,'quote:'+a.seller+':'+a.asset)]={entity:actor,type:'quote:'+a.seller+':'+a.asset,visibility:'owner',value:{seller:a.seller,asset:a.asset,price:q.unitPrice,currency:q.currency,expiresTick:integer(state.meta.tick+600)}};
+  outcome.quote={seller:a.seller,asset:a.asset,price:q.unitPrice};outcome.message=`${state.entities[a.seller].name}报出${state.entities[a.asset].name}单价：${q.unitPrice}${state.entities[q.currency].name}${a.quantity?'，'+a.quantity+({petals:'片',grub:'只',moon:'只',wine:'坛'}[a.asset]??'件')+'共'+integer(q.unitPrice*a.quantity,1)+'元石':''}。已询价，未购买`;
+ }else if(a.kind==='trade'){
+  const q=merchant(a.seller,a.asset),known=comp(actor,'quote:'+a.seller+':'+a.asset)?.value as any;
+  if(!known||known.expiresTick<state.meta.tick||known.price!==q.unitPrice||q.unitPrice>a.maxUnitPrice)throw Error('QUOTE_NOT_AUTHORIZED');
+  const total=integer(q.unitPrice*a.quantity,1);transfer(actor,a.seller,q.currency,total);transfer(a.seller,actor,a.asset,a.quantity);
+  const acquired=receive(state,actor,a.seller,a.asset,a.quantity);if(acquired.length)outcome.instances=acquired;
+  seconds=localRules.tradeSeconds;outcome.message='交易完成';
+ }else if(a.kind==='rest'){
+  seconds=a.seconds;
+  // C/1 keeps its original draw. C/2 passive rest has no chance event, so
+  // splitting it cannot reroll the next exploration.
+  if(!comp(actor,'living.health')){
+   let r=state.meta.rng;r^=r<<13;r^=r>>>17;r^=r<<5;state.meta.rng=r>>>0;outcome.draw=state.meta.rng%3+1;
+  }
+  const fatigue=comp(actor,'actor.fatigue');
+  if(fatigue){
+   if(typeof fatigue.value!=='number')throw Error('FATIGUE_INVALID');
+   const carry=Number(comp(actor,'rest.seconds')?.value??0)+seconds;
+   fatigue.value=Math.max(0,integer(fatigue.value)-Math.floor(carry/60));
+   const left=comp(actor,'living.health')&&!fatigue.value?0:carry%60;
+   state.components[componentKey(actor,'rest.seconds')]={entity:actor,type:'rest.seconds',visibility:'owner',value:left};
+  }
+  outcome.message='休息完成（按游戏秒恢复疲劳，真元依场景计时规则结算）'+restInjury(state,actor,seconds);
+ }
+ if(seconds>limitCare.max)throw Error('GU_MEAL_PENDING');
+ if(seconds===limitCare.max)outcome.interrupted='GU_NEEDS_FEED';
+ state.meta.tick=integer(state.meta.tick+seconds);
+ const health=advanceHealth(before,state,actor,command.action);
+ if(health?.interrupted)outcome.interrupted=health.interrupted;
+ if(health&&!outcome.interrupted){
+  const requested=a.kind==='cultivate'?300:
+   a.kind==='absorb'||a.kind==='distil'||a.kind==='train'?a.seconds:0;
+  if(seconds<requested)outcome.interrupted='PRACTICE_STOP';
+ }
+ if(health?.message)outcome.message+=health.message;
+ advanceCare(state,actor,before.meta.tick,postings,outcome);
+ recordPractice(before,state,actor,command.action,postings,session.dark,limitCare.max,outcome);
+ const exerted=craft?.kind==='refine'||craft?.kind==='craft'&&['press','bond','forge','use'].includes(craft.op);
+ advanceLocal(state,actor,before.meta.tick,postings,!exerted&&!['path','distil','train','cultivate','absorb','breakthrough','channel','cast'].includes(a.kind));
+ state.meta.revision=integer(state.meta.revision+1);afterStep?.(state,before,postings,command.action);validateState(state);
+ checkSpend?.(actor,command.action,state.meta.tick-before.meta.tick,postings,before,state);return {state,postings,outcome};
+}

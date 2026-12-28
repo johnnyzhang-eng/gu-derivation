@@ -1,0 +1,3164 @@
+{
+  "schemaVersion": 1,
+  "corpusHash": "e2801188971b9ea79a223ef01d8eaacd60f135b7b9dc43699e6db8ea97656725",
+  "offsetConvention": "原始 UTF-8，字节从 0 起、前闭后开。行从 1 起、含首尾，保留原换行。",
+  "spans": [
+    {
+      "id": "ev:1.99.50-53",
+      "documentId": "gu-zhen-ren-main/v1/c99",
+      "volume": 1,
+      "fileNumber": 99,
+      "headingNumber": 99,
+      "title": "第九十九节：是人不是神",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第99章.txt",
+      "startByte": 5776,
+      "endByte": 6182,
+      "lineStart": 50,
+      "lineEnd": 53,
+      "fileHash": "662eb9f3e4057357a91ae17c256c435c3e7ba13fc2c6ebeccaf48ec6c5121511",
+      "hash": "670696ff99cdecbe3588204f123fd87cbddc495dae3754fad80e690fb46cf9fe",
+      "chunks": [
+        {
+          "chunkId": "fdb1eb3c34b4a96a4a1a1f8639ed9ea137220729d834f61c46ec59614e9d70d9",
+          "hash": "9961f6fd5cac9b79e4f5fdab65e1c0f5b3c40b42a419a4332cc2808704d7d964"
+        },
+        {
+          "chunkId": "ba20ea4d36b2cf9b2323178763d8e54fe11adf4dff65a6899b609a96898db5b0",
+          "hash": "a87139922caedd348f448b8113ba04e523546eac27f921d698f997acf80ea28a"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.98.28",
+      "documentId": "gu-zhen-ren-main/v1/c98",
+      "volume": 1,
+      "fileNumber": 98,
+      "headingNumber": 98,
+      "title": "第九十八节：炼蛊的艰难",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第98章.txt",
+      "startByte": 3714,
+      "endByte": 3883,
+      "lineStart": 28,
+      "lineEnd": 28,
+      "fileHash": "f394c6d1965f917bd79331473a662907cf0add18a98cdf218f27543a4c2dd3aa",
+      "hash": "9e26c5ec3d5719231c3556f684de4318c68d6ff1c90ae0695b84f967ee5f7dfc",
+      "chunks": [
+        {
+          "chunkId": "46ee1cc5a7b2e7730089d12113696c7708375377824f08a4f903b539ee74eb59",
+          "hash": "15aa45ba15872a05ceeaa6c6c9f573bda3af8fce9301ad58e42a013cde329307"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.98.30-34",
+      "documentId": "gu-zhen-ren-main/v1/c98",
+      "volume": 1,
+      "fileNumber": 98,
+      "headingNumber": 98,
+      "title": "第九十八节：炼蛊的艰难",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第98章.txt",
+      "startByte": 3977,
+      "endByte": 4582,
+      "lineStart": 30,
+      "lineEnd": 34,
+      "fileHash": "f394c6d1965f917bd79331473a662907cf0add18a98cdf218f27543a4c2dd3aa",
+      "hash": "f41ca7fc8f30bed0bdc0e717c68b5a40392d0025ac0ea43e5e87e7f831a09b06",
+      "chunks": [
+        {
+          "chunkId": "46ee1cc5a7b2e7730089d12113696c7708375377824f08a4f903b539ee74eb59",
+          "hash": "15aa45ba15872a05ceeaa6c6c9f573bda3af8fce9301ad58e42a013cde329307"
+        },
+        {
+          "chunkId": "622e60b1c281d9c53b63000c196130886296712489b4efe09435f99651c709a3",
+          "hash": "7c573ca2d0967c057bd477d799878f07ae7cd79b3fe99514db3bb9edac005dd9"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.98.32-35",
+      "documentId": "gu-zhen-ren-main/v1/c98",
+      "volume": 1,
+      "fileNumber": 98,
+      "headingNumber": 98,
+      "title": "第九十八节：炼蛊的艰难",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第98章.txt",
+      "startByte": 4318,
+      "endByte": 4670,
+      "lineStart": 32,
+      "lineEnd": 35,
+      "fileHash": "f394c6d1965f917bd79331473a662907cf0add18a98cdf218f27543a4c2dd3aa",
+      "hash": "60aeb25c50b605aa50f77130cb68e7e071188ddff429941aec3861443f8f0cc4",
+      "chunks": [
+        {
+          "chunkId": "622e60b1c281d9c53b63000c196130886296712489b4efe09435f99651c709a3",
+          "hash": "7c573ca2d0967c057bd477d799878f07ae7cd79b3fe99514db3bb9edac005dd9"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.98.48-51",
+      "documentId": "gu-zhen-ren-main/v1/c98",
+      "volume": 1,
+      "fileNumber": 98,
+      "headingNumber": 98,
+      "title": "第九十八节：炼蛊的艰难",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第98章.txt",
+      "startByte": 6734,
+      "endByte": 7566,
+      "lineStart": 48,
+      "lineEnd": 51,
+      "fileHash": "f394c6d1965f917bd79331473a662907cf0add18a98cdf218f27543a4c2dd3aa",
+      "hash": "e8e7ee4ad7e8deecc0e8d9a05613055d5d5c70f17c0386349fc34a234c0cb5f9",
+      "chunks": [
+        {
+          "chunkId": "c27f8bf2b70df9453f67b736f6c367d00e862d6903178194f8550835d2855418",
+          "hash": "10c7512f90a9832026e5b6e87931ba31469659548eea12b7427917b707aedf9c"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.30-33",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 2783,
+      "endByte": 3336,
+      "lineStart": 30,
+      "lineEnd": 33,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "11e6c2210088437c8f147001b76db13e6fffad1a09ce6f1a1f584c0369666905",
+      "chunks": [
+        {
+          "chunkId": "e10ca034d3d30f1968fb2de3fc54fc1f62cd0f054e043bcbef73442114de9074",
+          "hash": "337cb91e83cbd157a1990540ad018d7411df5e256218816bdeea93ebe9dcac06"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.128.29-32",
+      "documentId": "gu-zhen-ren-main/v1/c128",
+      "volume": 1,
+      "fileNumber": 128,
+      "headingNumber": 128,
+      "title": "第一百二十八节：严冬不肃杀，何以见阳春！",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第128章.txt",
+      "startByte": 2650,
+      "endByte": 3008,
+      "lineStart": 29,
+      "lineEnd": 32,
+      "fileHash": "8085062c018e092fc3a42d0accd4fd4dcf5372fdcd85a02c4f1c3532d16f783d",
+      "hash": "a714017594b1db1c56975b4f2d8e188b94dfba8a6b322608892ea8c6e8d5f11f",
+      "chunks": [
+        {
+          "chunkId": "4cf957e0c05643f6707a3e4654143d81a602401f127ab8c60b0ab4c8d39d2317",
+          "hash": "f95a65d2b7dc70d6b8cfc1d333033b1b21fe74a8628c0ce9770207f38affe182"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.121.76-80",
+      "documentId": "gu-zhen-ren-main/v1/c121",
+      "volume": 1,
+      "fileNumber": 121,
+      "headingNumber": 121,
+      "title": "第一百二十一节：四味酒虫",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第121章.txt",
+      "startByte": 8406,
+      "endByte": 9191,
+      "lineStart": 76,
+      "lineEnd": 80,
+      "fileHash": "6d6dcd2941cadea6f9171fecdb2582b79ced36243f47a59e872adf1f04ac9278",
+      "hash": "99e5a435f54fd38a5c0c39e467419f22502e0bbb3dd91ed457050f7d5cac1848",
+      "chunks": [
+        {
+          "chunkId": "1a5ce239b8bc350204691e20fd7dc52d30ee324bc4ee6d47a87b20647b302036",
+          "hash": "bd483afce5846c28d9e9c1585f307a02e463801fe257897cb1ea227587bfb8ed"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.126.78",
+      "documentId": "gu-zhen-ren-main/v1/c126",
+      "volume": 1,
+      "fileNumber": 126,
+      "headingNumber": 126,
+      "title": "第一百二十六节：木魅之殇",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第126章.txt",
+      "startByte": 8054,
+      "endByte": 8514,
+      "lineStart": 78,
+      "lineEnd": 78,
+      "fileHash": "fdd43ce7a77ba9d13a5d985b883e7a31b13fd10a63033a199e656c5911725bbf",
+      "hash": "be897f716327492f7cefff0a4912ef1b2dd08b0e71953cf2ad4af64caccf46a3",
+      "chunks": [
+        {
+          "chunkId": "97bf335e897b5a95cdf50108beae01ef48a82e0166df710ed90d7dcaf10fa73a",
+          "hash": "e2b5277885f84b1ee57d5f880aeb372c6be2fd754628e21834b55f16b5f1dc60"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.57.70-73",
+      "documentId": "gu-zhen-ren-main/v1/c57",
+      "volume": 1,
+      "fileNumber": 57,
+      "headingNumber": 57,
+      "title": "第五十七节：君子的谎言",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第57章.txt",
+      "startByte": 8091,
+      "endByte": 8752,
+      "lineStart": 70,
+      "lineEnd": 73,
+      "fileHash": "ab9493b4727b75007687aca11c6e11d2327a79704c8ef148d9a3174181d93951",
+      "hash": "689b5892b8c906cff8133b4062c4f5ac3a9641202fd9f35548d694d4fc4d25d8",
+      "chunks": [
+        {
+          "chunkId": "0816672aa33408ae46ffec937ceba73ec8c35985547863bde12b23bdac0f392b",
+          "hash": "a64f5256e702f333b55e2e8e3584db122c50f019938abade8333eb65a13bd809"
+        },
+        {
+          "chunkId": "fea83175262d49810b6d65501cef9402774aa29f4179c842b67d11b15bf8f8b7",
+          "hash": "188c68799c37a32566a349e2ada3c88eb921ce74958cac046bc86610619c6ef5"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.105.10-12",
+      "documentId": "gu-zhen-ren-main/v1/c105",
+      "volume": 1,
+      "fileNumber": 105,
+      "headingNumber": 105,
+      "title": "第一百零五节：我会输得很惨",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第105章.txt",
+      "startByte": 1143,
+      "endByte": 1923,
+      "lineStart": 10,
+      "lineEnd": 12,
+      "fileHash": "d91ab60adf26f6d15e5acf352ef70831fa36030b4d8efb68ece22d3089443223",
+      "hash": "0c1cc0873e763cc1626e791b91390c798a9d1c76181fdeddcd75b48483bc59ee",
+      "chunks": [
+        {
+          "chunkId": "89ef440064e1cdab4199d8b22298e739df73e5131a92792fe4275ec0479c0d48",
+          "hash": "becb299ca202d02ba432e29ff85a714a3b725b7e47f50836bf5c0bd505b44a36"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.127.17-18",
+      "documentId": "gu-zhen-ren-main/v2/c127",
+      "volume": 2,
+      "fileNumber": 127,
+      "headingNumber": 127,
+      "title": "第一百二十七节：九眼酒虫",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第127章.txt",
+      "startByte": 1894,
+      "endByte": 2211,
+      "lineStart": 17,
+      "lineEnd": 18,
+      "fileHash": "ead5e7081b5a17211b58e406786f8f7b5f1cd9955b25e1cf9b844466d498a04e",
+      "hash": "c02f3de11b6553738f3a43635e115f8a587285f6757046ada07e80e4baa3b84a",
+      "chunks": [
+        {
+          "chunkId": "0d8334c9f8d23998ba7b94a850f08692d94c46cffb110f0265e1a36c253918fb",
+          "hash": "c717494ec44274a5778d20fbec16d0fc689c1b85d28e33171fb02712ba054455"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.42.59",
+      "documentId": "gu-zhen-ren-main/v1/c42",
+      "volume": 1,
+      "fileNumber": 42,
+      "headingNumber": 42,
+      "title": "第四十二节：竟然真的开出了蛊？！",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第42章.txt",
+      "startByte": 7177,
+      "endByte": 7433,
+      "lineStart": 59,
+      "lineEnd": 59,
+      "fileHash": "e85cc4d40054c40d8a43b34a1ea37c8156c6589abe229763a60acfb989457a3f",
+      "hash": "12bd7208a70783a0728d4edd0fd39067f9f4a8c3c4d69b501cf02c3b70c4ce7f",
+      "chunks": [
+        {
+          "chunkId": "d9602c4d5ac1627fc5a5cf53dcb8482307348411dd4d68d6ce92392a77c11e76",
+          "hash": "ab33de10bda47898237b79269a54a369760eea381730af1d557b19ef8e611920"
+        }
+      ]
+    },
+    {
+      "id": "ev:3.17.87-89",
+      "documentId": "gu-zhen-ren-main/v3/c17",
+      "volume": 3,
+      "fileNumber": 17,
+      "headingNumber": 17,
+      "title": "第十七节：幽魂魔尊",
+      "path": "data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第17章.txt",
+      "startByte": 9899,
+      "endByte": 10184,
+      "lineStart": 87,
+      "lineEnd": 89,
+      "fileHash": "4258a308982ceb7ab2b33786cb5520e57d445373aaec63a4e9580ce6828569ef",
+      "hash": "c0bf612f84264d453ff2079fc66db32006d62e42d1c6251a5516bb667f98bb6f",
+      "chunks": [
+        {
+          "chunkId": "dcaf5dfd8f4d2e684942627f0c284b83e365c8329c41566f0b50d0bb46440de8",
+          "hash": "05f31d666c3b1eac219029127f56bd779fe5ed0af7f4b2dadac1e4b904f4647f"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.33.47-50",
+      "documentId": "gu-zhen-ren-main/v1/c33",
+      "volume": 1,
+      "fileNumber": 33,
+      "headingNumber": 33,
+      "title": "第三十三节：你骂吧",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第33章.txt",
+      "startByte": 5950,
+      "endByte": 6500,
+      "lineStart": 47,
+      "lineEnd": 50,
+      "fileHash": "889c1e96dfe18923d2ecd59c4ac2847157c8a4d230c556358fc29d5c8348bed1",
+      "hash": "168f34d838877d3ba025a71483d2922249aa65f1e82c2dc975f0e9d27944c15b",
+      "chunks": [
+        {
+          "chunkId": "b1991cc0da61a45a34b9fb45bee1f15503af50defc0c69533500c5d68ffc2398",
+          "hash": "daf745b36034732b1b81b5f3fa8ed15f2ed9f1bdcede04f62aad5848ea689cb3"
+        },
+        {
+          "chunkId": "0dc4a4f72a539f496f2fca16267d9566cd914c43c427917157efca2acd709d94",
+          "hash": "18397576ad36d67ac9d4f51ffc0ef0d11be54894cec701f7de1d1b8dbe7a4112"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.55.19-22",
+      "documentId": "gu-zhen-ren-main/v1/c55",
+      "volume": 1,
+      "fileNumber": 55,
+      "headingNumber": 55,
+      "title": "第五十五节：要的就是你这番话",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第55章.txt",
+      "startByte": 2061,
+      "endByte": 2620,
+      "lineStart": 19,
+      "lineEnd": 22,
+      "fileHash": "3f7d03d5e828d621181ed39df5a94c9ce76b65100566afc9090b54b1ec3f6ce7",
+      "hash": "e3ffb65d89c9ee00c169c8fbb13a3e561704984962f36a583ac8af0dd8c48c90",
+      "chunks": [
+        {
+          "chunkId": "9aecea04a66ea9b43a285c6b4602230244a1cb342383b185e17ac24f90d379f2",
+          "hash": "006d1d6b6a60995d58271155de26a8556aa7346e608e239c17be7d8b9c8bf454"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.145.26-30",
+      "documentId": "gu-zhen-ren-main/v1/c145",
+      "volume": 1,
+      "fileNumber": 145,
+      "headingNumber": 145,
+      "title": "第一百四十五节：都鼓励牺牲",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第145章.txt",
+      "startByte": 2695,
+      "endByte": 3438,
+      "lineStart": 26,
+      "lineEnd": 30,
+      "fileHash": "9370305437b177fa544e81feb821608e6a05c26968b067474da2c4fddb5841f7",
+      "hash": "68fb739bcb12360a129169ff957f2580415ebf18e7bab603b2a001c329b8d332",
+      "chunks": [
+        {
+          "chunkId": "ec1fa7029e47fd548c92c123fa037b26734f7a4d5b5637385cc7929a1d1e1e9e",
+          "hash": "acadc6298ac3d236b8e6a3eb3cd24899d7679d3cd029f632ed0e29581e856df0"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.111.9-11",
+      "documentId": "gu-zhen-ren-main/v1/c111",
+      "volume": 1,
+      "fileNumber": 111,
+      "headingNumber": 111,
+      "title": "第一百一十一节：元石不过身外物",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第111章.txt",
+      "startByte": 893,
+      "endByte": 1148,
+      "lineStart": 9,
+      "lineEnd": 11,
+      "fileHash": "881d0bd27aa9de8abfe5540a212c381cbd0b2e8835afe1af26716d73a452517e",
+      "hash": "e3f78d4d5207dd476669fee8439d08d95db9c0996db4e8831e053a24669adb8f",
+      "chunks": [
+        {
+          "chunkId": "e01cf4f190e478f5c235ee6b5ec94f7311972f6f0165fda987967507e5fccb5f",
+          "hash": "fc1135eae595d74908298c9e34bd818108c0beaad15db50628359897fd0264f1"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.135.35-42",
+      "documentId": "gu-zhen-ren-main/v1/c135",
+      "volume": 1,
+      "fileNumber": 135,
+      "headingNumber": 135,
+      "title": "第一百三十五节：北冥冰魄，十绝天资",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第135章.txt",
+      "startByte": 4432,
+      "endByte": 5901,
+      "lineStart": 35,
+      "lineEnd": 42,
+      "fileHash": "5eee6f03d59fb3fe802af1beb4583466b86b6e67f572bd5c7454c018f0592104",
+      "hash": "dad6d48c68c9bee771aae2c456dd7604a346ac4ddd2c02c19e6ed16dd92a427b",
+      "chunks": [
+        {
+          "chunkId": "5ad7ea8e2c9d95950825ddfffd8862f9e1bab159f248f9c62be580409b34c377",
+          "hash": "33dd408bc4abb52568113f52a5615e098e51702e53192e728018a59e96560c54"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.135.41-45",
+      "documentId": "gu-zhen-ren-main/v1/c135",
+      "volume": 1,
+      "fileNumber": 135,
+      "headingNumber": 135,
+      "title": "第一百三十五节：北冥冰魄，十绝天资",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第135章.txt",
+      "startByte": 5305,
+      "endByte": 6897,
+      "lineStart": 41,
+      "lineEnd": 45,
+      "fileHash": "5eee6f03d59fb3fe802af1beb4583466b86b6e67f572bd5c7454c018f0592104",
+      "hash": "80a87ce58d3982f39ca7181cc828db5cdab7e2bed87c0a4a5e1e26aff82d26b4",
+      "chunks": [
+        {
+          "chunkId": "5ad7ea8e2c9d95950825ddfffd8862f9e1bab159f248f9c62be580409b34c377",
+          "hash": "33dd408bc4abb52568113f52a5615e098e51702e53192e728018a59e96560c54"
+        },
+        {
+          "chunkId": "e2647335d76bee2b96d890af4a61d747d89e296bf29edc42060ca9e0be6d3d66",
+          "hash": "e0640a1cb7b239273a554d6bfd8df7dd085734743f4310f486b2b8ea5e294d40"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.98.41-46",
+      "documentId": "gu-zhen-ren-main/v1/c98",
+      "volume": 1,
+      "fileNumber": 98,
+      "headingNumber": 98,
+      "title": "第九十八节：炼蛊的艰难",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第98章.txt",
+      "startByte": 5518,
+      "endByte": 6697,
+      "lineStart": 41,
+      "lineEnd": 46,
+      "fileHash": "f394c6d1965f917bd79331473a662907cf0add18a98cdf218f27543a4c2dd3aa",
+      "hash": "e70b919e1b10c1626240715af60eb5621b481a7d8dafe6a9bb706cba61bf536d",
+      "chunks": [
+        {
+          "chunkId": "622e60b1c281d9c53b63000c196130886296712489b4efe09435f99651c709a3",
+          "hash": "7c573ca2d0967c057bd477d799878f07ae7cd79b3fe99514db3bb9edac005dd9"
+        },
+        {
+          "chunkId": "c27f8bf2b70df9453f67b736f6c367d00e862d6903178194f8550835d2855418",
+          "hash": "10c7512f90a9832026e5b6e87931ba31469659548eea12b7427917b707aedf9c"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.138.39-45",
+      "documentId": "gu-zhen-ren-main/v1/c138",
+      "volume": 1,
+      "fileNumber": 138,
+      "headingNumber": 138,
+      "title": "第一百三十八节：居然有人追着白凝冰杀？",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第138章.txt",
+      "startByte": 4121,
+      "endByte": 5229,
+      "lineStart": 39,
+      "lineEnd": 45,
+      "fileHash": "44fba62e46fb6451f9a0cd6ae935ef7c894bf199afad322a84b4d808db9a7c74",
+      "hash": "1bd54df21abca401c508acebf5df34f161c05740f1f3a27e8b4e060b2fc4c31c",
+      "chunks": [
+        {
+          "chunkId": "90ff83a93ca039e07d9e7349e11393f5b8ab4a6d3d7e23b29214ff8a4a61a4d1",
+          "hash": "dfd056111e2ab414212c5bb034d1c3dabe4c144519157c7d390bcdd349e143a4"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.154.31-37",
+      "documentId": "gu-zhen-ren-main/v1/c154",
+      "volume": 1,
+      "fileNumber": 154,
+      "headingNumber": 154,
+      "title": "第一百五十四节：气得吐血",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第154章.txt",
+      "startByte": 3411,
+      "endByte": 4579,
+      "lineStart": 31,
+      "lineEnd": 37,
+      "fileHash": "dc1cc6c57ee511053f1c5474cf1e8762f95e1ce74966e7dd2e6db7fab213e73f",
+      "hash": "ea7281512d656a0f02448987e721947c9ba37ba70ea7603259d48fe25349afbc",
+      "chunks": [
+        {
+          "chunkId": "e83e2735a4fcd8d96c20f4aa4fdc4fe4e2ac45bc2a8b489075794cfac5edfced",
+          "hash": "a0afcfbdfbe3003bf934920298be94d1e797c2fec0c48d969845f064330c180f"
+        },
+        {
+          "chunkId": "24f391e3c75a34820f5eea29e07c345f830052e7adfd82bab66a1c258b636de9",
+          "hash": "86691a3060e1b6d066ad3bb9f94b4f34f7ad716a3f2d1a33cc68463d04f55d9b"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.55.5-8",
+      "documentId": "gu-zhen-ren-main/v1/c55",
+      "volume": 1,
+      "fileNumber": 55,
+      "headingNumber": 55,
+      "title": "第五十五节：要的就是你这番话",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第55章.txt",
+      "startByte": 373,
+      "endByte": 935,
+      "lineStart": 5,
+      "lineEnd": 8,
+      "fileHash": "3f7d03d5e828d621181ed39df5a94c9ce76b65100566afc9090b54b1ec3f6ce7",
+      "hash": "d3bd50078ed1b8eb074cfc2c8092bd6dc095606da6a3908595f27ea4a2d638ae",
+      "chunks": [
+        {
+          "chunkId": "c91ec212ff8a0c650037d7084db128f4757c34822523fd63becc4ea568821361",
+          "hash": "cc24a60e63f987c08a0d6420e627fe8c8f243f7f9bc50cfa9937a6feeffa42e3"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.45-48",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 4535,
+      "endByte": 5013,
+      "lineStart": 45,
+      "lineEnd": 48,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "ff51035f70e119656821051882c4e8003bcb12c6fe4fa3fd47d8d07e13494491",
+      "chunks": [
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.45.15-17",
+      "documentId": "gu-zhen-ren-main/v1/c45",
+      "volume": 1,
+      "fileNumber": 45,
+      "headingNumber": 45,
+      "title": "第四十五节：洞心机，已在瓮中不自觉",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第45章.txt",
+      "startByte": 1742,
+      "endByte": 2285,
+      "lineStart": 15,
+      "lineEnd": 17,
+      "fileHash": "ee037bceda0d0cd89d935f04bdc962a04ecd94829ae6882ff770677e71ffdfa8",
+      "hash": "ed6cff3472d7d59d67c1752fbc6bd6ceec94c0f331ee6c7b9738eac7d2a6bae3",
+      "chunks": [
+        {
+          "chunkId": "24898582d130954fbc60a8a44386d351c2fca540be46da9a0f7a4699d501c08a",
+          "hash": "faf4872c0fd14d145c1d509c2f46d823c8b3c44b0d51922870dd390ff1d67b13"
+        },
+        {
+          "chunkId": "41277ea8dc1f3f2fe3a85b89b4bd6c897f7df2bf6323c4a71d48ec2ec49351d6",
+          "hash": "a86bd558bda29cbe88a61c73e749642af1c802cd6b192fe1f8554931cf42dc02"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.44.62-63",
+      "documentId": "gu-zhen-ren-main/v1/c44",
+      "volume": 1,
+      "fileNumber": 44,
+      "headingNumber": 44,
+      "title": "第四十四节：猴儿酒，酒虫机缘不相让",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第44章.txt",
+      "startByte": 7057,
+      "endByte": 7539,
+      "lineStart": 62,
+      "lineEnd": 63,
+      "fileHash": "9ab552a7cfdd70cb8c013389e001413fcde83c6dfea08bc9b54be43d7048947d",
+      "hash": "11c3fa4d9e13be137d080f53349286114b7dc9aa2a6e4fae65079bd3bcab9347",
+      "chunks": [
+        {
+          "chunkId": "66d3cc60380e1a31760740eb58747f973d544c2369eee62c4f62eb10fbd19d60",
+          "hash": "b4ca87c1ead948c2b72c63aba7d94d85173e07da76e7ea9d73c1e7f0d0480c7d"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.111.8-13",
+      "documentId": "gu-zhen-ren-main/v1/c111",
+      "volume": 1,
+      "fileNumber": 111,
+      "headingNumber": 111,
+      "title": "第一百一十一节：元石不过身外物",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第111章.txt",
+      "startByte": 742,
+      "endByte": 1420,
+      "lineStart": 8,
+      "lineEnd": 13,
+      "fileHash": "881d0bd27aa9de8abfe5540a212c381cbd0b2e8835afe1af26716d73a452517e",
+      "hash": "78d549b6e7d227caaa59db17fdd2bfceba7217635cdd1c2fdb557c69a34d20ba",
+      "chunks": [
+        {
+          "chunkId": "e01cf4f190e478f5c235ee6b5ec94f7311972f6f0165fda987967507e5fccb5f",
+          "hash": "fc1135eae595d74908298c9e34bd818108c0beaad15db50628359897fd0264f1"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.45.23-25",
+      "documentId": "gu-zhen-ren-main/v1/c45",
+      "volume": 1,
+      "fileNumber": 45,
+      "headingNumber": 45,
+      "title": "第四十五节：洞心机，已在瓮中不自觉",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第45章.txt",
+      "startByte": 2515,
+      "endByte": 3001,
+      "lineStart": 23,
+      "lineEnd": 25,
+      "fileHash": "ee037bceda0d0cd89d935f04bdc962a04ecd94829ae6882ff770677e71ffdfa8",
+      "hash": "943158a40fe7216fbac8ad45a6fed6f7c8d5e6b44ec26199b09154eb80dbf4f6",
+      "chunks": [
+        {
+          "chunkId": "41277ea8dc1f3f2fe3a85b89b4bd6c897f7df2bf6323c4a71d48ec2ec49351d6",
+          "hash": "a86bd558bda29cbe88a61c73e749642af1c802cd6b192fe1f8554931cf42dc02"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.45.30-35",
+      "documentId": "gu-zhen-ren-main/v1/c45",
+      "volume": 1,
+      "fileNumber": 45,
+      "headingNumber": 45,
+      "title": "第四十五节：洞心机，已在瓮中不自觉",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第45章.txt",
+      "startByte": 3407,
+      "endByte": 4229,
+      "lineStart": 30,
+      "lineEnd": 35,
+      "fileHash": "ee037bceda0d0cd89d935f04bdc962a04ecd94829ae6882ff770677e71ffdfa8",
+      "hash": "f0847f8f619c69087121b64ee8647319f1343c9faf7aa13eb73412f148519e6c",
+      "chunks": [
+        {
+          "chunkId": "41277ea8dc1f3f2fe3a85b89b4bd6c897f7df2bf6323c4a71d48ec2ec49351d6",
+          "hash": "a86bd558bda29cbe88a61c73e749642af1c802cd6b192fe1f8554931cf42dc02"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.43.17-19",
+      "documentId": "gu-zhen-ren-main/v1/c43",
+      "volume": 1,
+      "fileNumber": 43,
+      "headingNumber": 43,
+      "title": "第四十三节：最后的第六块紫金石",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第43章.txt",
+      "startByte": 1711,
+      "endByte": 2119,
+      "lineStart": 17,
+      "lineEnd": 19,
+      "fileHash": "d2d809654a04cf6ff38940a63e055a866471302a2993b1602ab25c128e1a6a91",
+      "hash": "31c4205856604e23a45382ecbe569bff64bbfa37cb7976b949db42e6f6e9cbca",
+      "chunks": [
+        {
+          "chunkId": "cf684329cbd9de01196eb9f3a15af0448a936bd6ce6f3fa06040a91f5b41555d",
+          "hash": "e0b6f53534c7cf313c2287824b5837088a945859f6fb397120560bd3393a5a3e"
+        },
+        {
+          "chunkId": "a6d682cfa0ea578ff00f256b3adaaf028fb097bede9ef3a41ef17225bd9959c6",
+          "hash": "d4b845883ff84b0ed1b99c4bbff4e851065a5a38374853f996a0a72a1972817d"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.124.55-64",
+      "documentId": "gu-zhen-ren-main/v1/c124",
+      "volume": 1,
+      "fileNumber": 124,
+      "headingNumber": 124,
+      "title": "第一百二十四节：我不需要理解",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第124章.txt",
+      "startByte": 7299,
+      "endByte": 8122,
+      "lineStart": 55,
+      "lineEnd": 64,
+      "fileHash": "3d81927bc391d888e45c9e83f839f2dec4d728144b9dc703c6b569603bb1d43a",
+      "hash": "1e5e8188c5769b3d5cff6b9152a3ca429799acd4dd2c709dc64e9bffdf3ef194",
+      "chunks": [
+        {
+          "chunkId": "aa5bb7de0f8c17d14ec922a2284248d013778ce9d56fb544eceb11423f83ce48",
+          "hash": "1d01aea29a75ce0b38554ba6c1e63a91bae27a4d2648fc1ee6c4e717e192b876"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.124.57-64",
+      "documentId": "gu-zhen-ren-main/v1/c124",
+      "volume": 1,
+      "fileNumber": 124,
+      "headingNumber": 124,
+      "title": "第一百二十四节：我不需要理解",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第124章.txt",
+      "startByte": 7439,
+      "endByte": 8122,
+      "lineStart": 57,
+      "lineEnd": 64,
+      "fileHash": "3d81927bc391d888e45c9e83f839f2dec4d728144b9dc703c6b569603bb1d43a",
+      "hash": "ebb436fe020fa10b97215b354ab5c0ba7eab107c7f3fe7aa6b68e7cb4e8ceba8",
+      "chunks": [
+        {
+          "chunkId": "aa5bb7de0f8c17d14ec922a2284248d013778ce9d56fb544eceb11423f83ce48",
+          "hash": "1d01aea29a75ce0b38554ba6c1e63a91bae27a4d2648fc1ee6c4e717e192b876"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.1.2-5",
+      "documentId": "gu-zhen-ren-main/v2/c1",
+      "volume": 2,
+      "fileNumber": 1,
+      "headingNumber": 1,
+      "title": "第一节：黄龙江上竹筏倾",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第1章.txt",
+      "startByte": 34,
+      "endByte": 554,
+      "lineStart": 2,
+      "lineEnd": 5,
+      "fileHash": "5d2d5d751d8ce3f41d8b75bc6fc8e1f13e4a4212f1d370112fe60770e3ec960a",
+      "hash": "e31a8c7446d6c5df2f2e284c34c6462938f27ef6694333ecb10a87ea24bc153a",
+      "chunks": [
+        {
+          "chunkId": "e9e0faa7ecad6ac8f658ab2e8b6211bfb2d390d084eda6a86e86ac884e642150",
+          "hash": "5b0e19c996434173be312d1a56cfe7d8a38392c94ef2e7180520b070918c80c5"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.39.5-8",
+      "documentId": "gu-zhen-ren-main/v1/c39",
+      "volume": 1,
+      "fileNumber": 39,
+      "headingNumber": 39,
+      "title": "第三十九节：蛤蟆商队",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第39章.txt",
+      "startByte": 214,
+      "endByte": 818,
+      "lineStart": 5,
+      "lineEnd": 8,
+      "fileHash": "085d706c15673a719e07530aa4922df1658191533382d935bdc4ff3528e8ab6e",
+      "hash": "c4cc656680b9c872d6cebbb25eff146802c96d12f614305d38ff1c409f525e22",
+      "chunks": [
+        {
+          "chunkId": "405ef606748f6b8a1dc01b5b2da9e30b9e96adbcd993d3884a4dcfc482b97c26",
+          "hash": "015e42efa61797a114e1a6bb220460bbcbb2bb14895f6c09ff1038ed9a7e42b3"
+        }
+      ]
+    },
+    {
+      "id": "ev:4.201.17-21",
+      "documentId": "gu-zhen-ren-main/v4/c201",
+      "volume": 4,
+      "fileNumber": 201,
+      "headingNumber": 201,
+      "title": "第二百零一节：血魔解体，破钟得臂",
+      "path": "data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第201章.txt",
+      "startByte": 1999,
+      "endByte": 2685,
+      "lineStart": 17,
+      "lineEnd": 21,
+      "fileHash": "67604cd96d442eea068390ab44df866ab760c19cd8c1d5cd22b320eeb896e3f7",
+      "hash": "3e33caacd98ffb3c10941446350c0d2219261041f407bad899137e1ce17ae301",
+      "chunks": [
+        {
+          "chunkId": "271a53eb494e7eee992cf272c1f0b7fe30043452ece6c1f824cd871c81d9bbae",
+          "hash": "336a70d7e3dd037c1363abedc1497346d837d7490c0a1fac813f6410848fe250"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.164.59-66",
+      "documentId": "gu-zhen-ren-main/v5/c164",
+      "volume": 5,
+      "fileNumber": 164,
+      "headingNumber": 164,
+      "title": "第一百六十四节：意外惊喜",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第164章.txt",
+      "startByte": 6484,
+      "endByte": 7701,
+      "lineStart": 59,
+      "lineEnd": 66,
+      "fileHash": "1c417d801ccbe9694ecd3c32a1a4bb606cb1d51f0d5c7bab52fb0550da4f04ad",
+      "hash": "abaefbdb0154ae7278afc279c3d775e2ef5ebfacc409d54e8d5465a3de471bf1",
+      "chunks": [
+        {
+          "chunkId": "97bfab40a10f2ad043bd6584009a11e49d7030284de9b2ca26244ef85a92016c",
+          "hash": "b3f6517c1605b5e0e75af0ea4f53f55f69e905cc98be4249ac84efaf41bfed13"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.81.86-92",
+      "documentId": "gu-zhen-ren-main/v2/c81",
+      "volume": 2,
+      "fileNumber": 81,
+      "headingNumber": 81,
+      "title": "第八十一节：剑影蛊",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第81章.txt",
+      "startByte": 9610,
+      "endByte": 11303,
+      "lineStart": 86,
+      "lineEnd": 92,
+      "fileHash": "220fd83eae190649a4ebeda1bb73680cf26486491ab1a12f67196116dac316f3",
+      "hash": "84f0f8e57ccbcb27f60d7a6753551f384b4614df9385d28321393fd7e4a5c6b6",
+      "chunks": [
+        {
+          "chunkId": "553b4e11e349b489ab0cbc02320d8957017ca0fff8fc0f7c5820afb19f93b347",
+          "hash": "f62d29ed2a53cc8a92b4fa0ea0d810145d7b051bca71350c054671906eae1456"
+        },
+        {
+          "chunkId": "40f7803e3852d60b260be516a42bfaccfccadfa06258d53c7f3ae16ac204feeb",
+          "hash": "fe09d67508c6b286bd2ab3cce9412c969c1eecb44db2579418e42bfaccde6245"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.184.43-47",
+      "documentId": "gu-zhen-ren-main/v2/c184",
+      "volume": 2,
+      "fileNumber": 184,
+      "headingNumber": 184,
+      "title": "第一百八十四节：宇宙奥义，红莲魔尊",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第184章.txt",
+      "startByte": 6531,
+      "endByte": 7208,
+      "lineStart": 43,
+      "lineEnd": 47,
+      "fileHash": "1b591b8cb33aff6807c5349a6aa31ab3cc8cd1662e403dbf7d6ab93ba9e36adb",
+      "hash": "5f826d790d6c44e4ae41c50700eead6b9a961fe42d133e165f641bb47fcd88ef",
+      "chunks": [
+        {
+          "chunkId": "64e08542660ef2c27b699bf79310f39353e98705bb7db83acb8cad206f7403d0",
+          "hash": "43eba352a69544cc6d47e1a7c44dbc359c23fa4045a02b32067d2f18ce90a3fe"
+        }
+      ]
+    },
+    {
+      "id": "ev:3.7.78-85",
+      "documentId": "gu-zhen-ren-main/v3/c7",
+      "volume": 3,
+      "fileNumber": 7,
+      "headingNumber": 7,
+      "title": "第七节：我喜欢你的恐惧",
+      "path": "data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第7章.txt",
+      "startByte": 9023,
+      "endByte": 9838,
+      "lineStart": 78,
+      "lineEnd": 85,
+      "fileHash": "214e40265c3e5599934ff5ddcfa40a4ba31ecf4947c2d8a54dea6764b2cbebef",
+      "hash": "489a50db97d4fc1db407737e5b4dd103c52c109039e93fe557dc4b9cf5f4783b",
+      "chunks": [
+        {
+          "chunkId": "21c9ed52dedce3cef82defede8c6b616b4177ba6acd39b1f507652f3b12cdf48",
+          "hash": "65093a16df55a4e009730b0504d81fa0a134dae11ee9b51a83e2e09547f6c025"
+        }
+      ]
+    },
+    {
+      "id": "ev:4.211.38-42",
+      "documentId": "gu-zhen-ren-main/v4/c211",
+      "volume": 4,
+      "fileNumber": 211,
+      "headingNumber": 212,
+      "title": "第二百一十二节：自然炼蛊法",
+      "path": "data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第211章.txt",
+      "startByte": 3748,
+      "endByte": 4551,
+      "lineStart": 38,
+      "lineEnd": 42,
+      "fileHash": "f2e6b5b3145d31a0d46c7a955a3c76bd73440d02045c8af6eda9cbcf78928c9b",
+      "hash": "bea28fe64bf2c559d815707b6149e23380fb46267fa88bf6de610ad09cab0efb",
+      "chunks": [
+        {
+          "chunkId": "552febac69bb7f6d7cda3cc081372b10a804135c88012302fa061b38a49386fa",
+          "hash": "df4d0e941736030b1306a37b4c76e8a29f7d4344322b05d0e4d854fb836e201e"
+        },
+        {
+          "chunkId": "762fda15a6b49f8c0e0997795a009e2411ccecb2ddba3615f8e957c45b0bf5f4",
+          "hash": "7c17a3c93201921e9ad9d3695ec219d4e0b513d4decf5d5e05aa8fe6014aa9ba"
+        }
+      ]
+    },
+    {
+      "id": "ev:6.275.34-38",
+      "documentId": "gu-zhen-ren-main/v6/c275",
+      "volume": 6,
+      "fileNumber": 275,
+      "headingNumber": 275,
+      "title": "第二百七十五节：太美了",
+      "path": "data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第275章.txt",
+      "startByte": 3984,
+      "endByte": 4703,
+      "lineStart": 34,
+      "lineEnd": 38,
+      "fileHash": "aeb2cb5662b994e6e4a52eb34dcba6a768e4c6a763cc1f764853644e1bd00d0e",
+      "hash": "e631ce1356da829fc33f51b4cf083d10a2fd0b5f6adb6511af21f6c13cd07a7f",
+      "chunks": [
+        {
+          "chunkId": "faad66506ea5d2420e0285e9456448acf11a8f0ade77f58959aeea6a2b5e1271",
+          "hash": "d02574aa16bc4cbc5c3effd62e57ccd690ecf9a6ae6e45478cf99f73736c8bbd"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.565.55-60",
+      "documentId": "gu-zhen-ren-main/v5/c565",
+      "volume": 5,
+      "fileNumber": 565,
+      "headingNumber": 568,
+      "title": "第五百六十八节：雪晶阵",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第565章.txt",
+      "startByte": 6780,
+      "endByte": 7770,
+      "lineStart": 55,
+      "lineEnd": 60,
+      "fileHash": "eb670fb45b982fd4d954015f2007848a8f1506114df7e7207d7a4f3b58c80d01",
+      "hash": "0a5be07db139a9f9b559ee7c5ab1871ec324c2c29d38474a73f35b852e5f7374",
+      "chunks": [
+        {
+          "chunkId": "e1fd44b6d3601116f9540add6b919169dbd1876be40bcd87f59bfcb93eec2781",
+          "hash": "32cc14def03adf218c97509ad031421d9b4dd9d8331e5f11c03a8d3cc7729e8f"
+        }
+      ]
+    },
+    {
+      "id": "ev:4.321.11-19",
+      "documentId": "gu-zhen-ren-main/v4/c321",
+      "volume": 4,
+      "fileNumber": 321,
+      "headingNumber": 322,
+      "title": "第三百二十二节：再重生鬼脸红莲！",
+      "path": "data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第321章.txt",
+      "startByte": 841,
+      "endByte": 1528,
+      "lineStart": 11,
+      "lineEnd": 19,
+      "fileHash": "05ae40bce2eb2ce5283e950b59051ff5cb8c70d7886cf8ea2fbdbd648393a3b0",
+      "hash": "16d6282886a71462ea3ed0361d5b93a850fbae66d4a5bc515ec99a5326531bfd",
+      "chunks": [
+        {
+          "chunkId": "1440ce19e6e4914a0bead0cd63bae28c6759f42acd49e7b4ebc65e2a735225bc",
+          "hash": "72aeacfb3e02fd1de96acf1a14de88b6df08f1ceb5d9fe69bd55aa202329ee17"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.943.105-111",
+      "documentId": "gu-zhen-ren-main/v5/c943",
+      "volume": 5,
+      "fileNumber": 943,
+      "headingNumber": 949,
+      "title": "第九百四十九节：红莲之死",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第943章.txt",
+      "startByte": 8768,
+      "endByte": 9762,
+      "lineStart": 105,
+      "lineEnd": 111,
+      "fileHash": "8b27f59d11aa9528a877461cc083ad9dd73023c48117b6a47490d39b8576d2f4",
+      "hash": "ff6e254eeadba61d45e0a0c6b39b9181d964d2098c1951d8c6a6ef1a71cb2e5b",
+      "chunks": [
+        {
+          "chunkId": "062c00974b03048634c41ec19493804c7c735e4ccd8294f70ecb8560769770d5",
+          "hash": "2e572fc25f38a4e5a732cecfcd568dcf71d20a0389eb30a1ed70b3ff7c50a7c4"
+        }
+      ]
+    },
+    {
+      "id": "ev:4.32.68-76",
+      "documentId": "gu-zhen-ren-main/v4/c32",
+      "volume": 4,
+      "fileNumber": 32,
+      "headingNumber": 32,
+      "title": "第三十二节：九龙护棺运",
+      "path": "data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第32章.txt",
+      "startByte": 8587,
+      "endByte": 9604,
+      "lineStart": 68,
+      "lineEnd": 76,
+      "fileHash": "ae98e49e9bd439a1950a8af72b3699d2bf13bf394a2a47ac8bcf8ef605fecfb9",
+      "hash": "8a6e1a0e3bdf939dd67242c3a9c564fa19b9bc2a4d73a3ab035fede6adf82630",
+      "chunks": [
+        {
+          "chunkId": "b0bf17f35c98841a765d1cbd4179e7450dda62992b2b75cda8d0ccd30e7ed450",
+          "hash": "d52fed662ddffc4a805666a6b7638488b98af018c8a1ef02eba5336e0f601bd3"
+        }
+      ]
+    },
+    {
+      "id": "ev:4.198.45-48",
+      "documentId": "gu-zhen-ren-main/v4/c198",
+      "volume": 4,
+      "fileNumber": 198,
+      "headingNumber": 198,
+      "title": "第一百九十八节：血道魔威",
+      "path": "data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第198章.txt",
+      "startByte": 5417,
+      "endByte": 6120,
+      "lineStart": 45,
+      "lineEnd": 48,
+      "fileHash": "1d23555e219372376f63c8a0e8d73679d259fd260f4ea748a88bc07222c43a53",
+      "hash": "e4114915b5a6f6457f11d1baef42bb05186ca71c0caf0ba6b8286e31a7eb3459",
+      "chunks": [
+        {
+          "chunkId": "013cc62e2b4c4ff171fae1c7288f42186b026c3134fd6fefa6c0d28c9ceaaf88",
+          "hash": "e3d84fe98d27515df64934e2b55001b84d78967fa34556b685962e3a267dbb9f"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.170.15-18",
+      "documentId": "gu-zhen-ren-main/v5/c170",
+      "volume": 5,
+      "fileNumber": 170,
+      "headingNumber": 170,
+      "title": "第一百七十节：求人",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第170章.txt",
+      "startByte": 1970,
+      "endByte": 2817,
+      "lineStart": 15,
+      "lineEnd": 18,
+      "fileHash": "99af7ea5b22390a5c7c6ab4426332d1db632d801b2fc4df1213572b203187abd",
+      "hash": "eddabde5b1eb30245950b2a6815a1c5822ccebb7c93fefa5550341c216a97667",
+      "chunks": [
+        {
+          "chunkId": "24ba896bcaf54c85234feea894ba7aac0b20dd6a020d4b3eb927676205737563",
+          "hash": "8f3c6da5f96f6af4fc5f256a6bc6540ea6e4c136f4831ebae5f0c915e0df4c87"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.123.49-51",
+      "documentId": "gu-zhen-ren-main/v1/c123",
+      "volume": 1,
+      "fileNumber": 123,
+      "headingNumber": 123,
+      "title": "第一百二十三节：天地我在独行",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第123章.txt",
+      "startByte": 6495,
+      "endByte": 6852,
+      "lineStart": 49,
+      "lineEnd": 51,
+      "fileHash": "b5146580fe63db9c3895c94d56e0c99e8d3dd28add45373c99fd86cea0085c8d",
+      "hash": "8f70865af62b6ddef94b1f2417e26cd0679613929601648a57186d8a80ae234f",
+      "chunks": [
+        {
+          "chunkId": "8b934078c5900c76c86e5bb7c9ae42eb6accfe448f23c9ab6c42b1b3ff85165f",
+          "hash": "505467cc049d7502fa6371836e9198648d0e812f36630489903f581bcddee3e7"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.99.43-47",
+      "documentId": "gu-zhen-ren-main/v1/c99",
+      "volume": 1,
+      "fileNumber": 99,
+      "headingNumber": 99,
+      "title": "第九十九节：是人不是神",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第99章.txt",
+      "startByte": 4896,
+      "endByte": 5534,
+      "lineStart": 43,
+      "lineEnd": 47,
+      "fileHash": "662eb9f3e4057357a91ae17c256c435c3e7ba13fc2c6ebeccaf48ec6c5121511",
+      "hash": "0804072ddab81437d4870b0fa60e5754aa2f29d3d8df3ac1d95b75df77387e81",
+      "chunks": [
+        {
+          "chunkId": "fdb1eb3c34b4a96a4a1a1f8639ed9ea137220729d834f61c46ec59614e9d70d9",
+          "hash": "9961f6fd5cac9b79e4f5fdab65e1c0f5b3c40b42a419a4332cc2808704d7d964"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.100.50-53",
+      "documentId": "gu-zhen-ren-main/v1/c100",
+      "volume": 1,
+      "fileNumber": 100,
+      "headingNumber": 100,
+      "title": "第一百节：白玉蛊",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第100章.txt",
+      "startByte": 4921,
+      "endByte": 5351,
+      "lineStart": 50,
+      "lineEnd": 53,
+      "fileHash": "3e37f7d8a9233e166d165fb60aa4f81752b96d9cf1499249fc647769be1f8cec",
+      "hash": "2b23c03e74c9268dbe4425c71b49ad91b44e24485dfae12afea2396220c11cb5",
+      "chunks": [
+        {
+          "chunkId": "81963e5f3545e9e3d5f6b57281b063c1f4eca8451a5e3b6fed8c8201e676bc0c",
+          "hash": "084a76d0d350e3c204b2a4c4b6563fe4f20b55b766a90efe663ff1e6d036cc41"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.100.12-16",
+      "documentId": "gu-zhen-ren-main/v1/c100",
+      "volume": 1,
+      "fileNumber": 100,
+      "headingNumber": 100,
+      "title": "第一百节：白玉蛊",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第100章.txt",
+      "startByte": 1037,
+      "endByte": 1648,
+      "lineStart": 12,
+      "lineEnd": 16,
+      "fileHash": "3e37f7d8a9233e166d165fb60aa4f81752b96d9cf1499249fc647769be1f8cec",
+      "hash": "e21e1c85591f3d6670a724b375c5521fbe3e752f0b5dd0d55843ed067ad4de47",
+      "chunks": [
+        {
+          "chunkId": "0b3fff93b49b23173927897aa89c26fb4592689ab82eb7d7125353d063969b0f",
+          "hash": "926e19dfee32504ec19788ed29c2aa82be2518b3bfc6f5d54bd7045befab262e"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.99.53",
+      "documentId": "gu-zhen-ren-main/v1/c99",
+      "volume": 1,
+      "fileNumber": 99,
+      "headingNumber": 99,
+      "title": "第九十九节：是人不是神",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第99章.txt",
+      "startByte": 6139,
+      "endByte": 6182,
+      "lineStart": 53,
+      "lineEnd": 53,
+      "fileHash": "662eb9f3e4057357a91ae17c256c435c3e7ba13fc2c6ebeccaf48ec6c5121511",
+      "hash": "d0e7326b477039604c86bcdef10aa378cc782b7f9e86c144d6d8de2890055541",
+      "chunks": [
+        {
+          "chunkId": "ba20ea4d36b2cf9b2323178763d8e54fe11adf4dff65a6899b609a96898db5b0",
+          "hash": "a87139922caedd348f448b8113ba04e523546eac27f921d698f997acf80ea28a"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.100.51-55",
+      "documentId": "gu-zhen-ren-main/v1/c100",
+      "volume": 1,
+      "fileNumber": 100,
+      "headingNumber": 100,
+      "title": "第一百节：白玉蛊",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第100章.txt",
+      "startByte": 5033,
+      "endByte": 5662,
+      "lineStart": 51,
+      "lineEnd": 55,
+      "fileHash": "3e37f7d8a9233e166d165fb60aa4f81752b96d9cf1499249fc647769be1f8cec",
+      "hash": "58a0be7a9bf53a5d77dec58acf091683ba501a06285dcfbb82526c54912d41c9",
+      "chunks": [
+        {
+          "chunkId": "81963e5f3545e9e3d5f6b57281b063c1f4eca8451a5e3b6fed8c8201e676bc0c",
+          "hash": "084a76d0d350e3c204b2a4c4b6563fe4f20b55b766a90efe663ff1e6d036cc41"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.100.51-54",
+      "documentId": "gu-zhen-ren-main/v1/c100",
+      "volume": 1,
+      "fileNumber": 100,
+      "headingNumber": 100,
+      "title": "第一百节：白玉蛊",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第100章.txt",
+      "startByte": 5033,
+      "endByte": 5508,
+      "lineStart": 51,
+      "lineEnd": 54,
+      "fileHash": "3e37f7d8a9233e166d165fb60aa4f81752b96d9cf1499249fc647769be1f8cec",
+      "hash": "528705e097cb8ca221b74b7118da9ab2648a195823b5dde8ce42edc8720cc142",
+      "chunks": [
+        {
+          "chunkId": "81963e5f3545e9e3d5f6b57281b063c1f4eca8451a5e3b6fed8c8201e676bc0c",
+          "hash": "084a76d0d350e3c204b2a4c4b6563fe4f20b55b766a90efe663ff1e6d036cc41"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.64.69-72",
+      "documentId": "gu-zhen-ren-main/v1/c64",
+      "volume": 1,
+      "fileNumber": 64,
+      "headingNumber": 64,
+      "title": "第六十四节：暗事好做，明事难成",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第64章.txt",
+      "startByte": 7427,
+      "endByte": 7731,
+      "lineStart": 69,
+      "lineEnd": 72,
+      "fileHash": "7788b4418bb377940e663857724543b926ab57ba3694d85f4812dfa7b4832703",
+      "hash": "6e4744f506b16b947e2f2b868a894e6b5415a32b7bb3f14474de8c976f907bbe",
+      "chunks": [
+        {
+          "chunkId": "502232a9c0ad2a02e16550fc6a87d7c97eda106c19185b9b8db2a4e05ec90e24",
+          "hash": "151382f8098ba2e5ce4218ecd0b9a54039abfb2fd3eea4ee15cc90191627d1e2"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.70.57-63",
+      "documentId": "gu-zhen-ren-main/v1/c70",
+      "volume": 1,
+      "fileNumber": 70,
+      "headingNumber": 70,
+      "title": "第七十节：使用白豕蛊",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第70章.txt",
+      "startByte": 6332,
+      "endByte": 7308,
+      "lineStart": 57,
+      "lineEnd": 63,
+      "fileHash": "394c81bc54bad9cc7911836f4820a4561b30f42a9e50090eb9090859128a5912",
+      "hash": "cfb0995d0b75c3a03c1bbc1a688128e21c87cff19e7a47c1dc489551b94c85de",
+      "chunks": [
+        {
+          "chunkId": "99cb2b66cde7cbe57d2db2bbf4434a80f906ce563a17a48c3072a3ba74b2f518",
+          "hash": "8756e42cb0f2c3a9e31a5aab48e7681c8369f33881f175ff88d5b499b7019f72"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.100.17-20",
+      "documentId": "gu-zhen-ren-main/v1/c100",
+      "volume": 1,
+      "fileNumber": 100,
+      "headingNumber": 100,
+      "title": "第一百节：白玉蛊",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第100章.txt",
+      "startByte": 1648,
+      "endByte": 2045,
+      "lineStart": 17,
+      "lineEnd": 20,
+      "fileHash": "3e37f7d8a9233e166d165fb60aa4f81752b96d9cf1499249fc647769be1f8cec",
+      "hash": "a2c46c98bf8880defd05c4b1234c6f7384fcf973a9f942c836852164a81fe515",
+      "chunks": [
+        {
+          "chunkId": "0b3fff93b49b23173927897aa89c26fb4592689ab82eb7d7125353d063969b0f",
+          "hash": "926e19dfee32504ec19788ed29c2aa82be2518b3bfc6f5d54bd7045befab262e"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.100.50-52",
+      "documentId": "gu-zhen-ren-main/v1/c100",
+      "volume": 1,
+      "fileNumber": 100,
+      "headingNumber": 100,
+      "title": "第一百节：白玉蛊",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第100章.txt",
+      "startByte": 4921,
+      "endByte": 5242,
+      "lineStart": 50,
+      "lineEnd": 52,
+      "fileHash": "3e37f7d8a9233e166d165fb60aa4f81752b96d9cf1499249fc647769be1f8cec",
+      "hash": "a27d87e24a9dab8a6524fe29a377de9270792188bb4e116874011f09e94ef59b",
+      "chunks": [
+        {
+          "chunkId": "81963e5f3545e9e3d5f6b57281b063c1f4eca8451a5e3b6fed8c8201e676bc0c",
+          "hash": "084a76d0d350e3c204b2a4c4b6563fe4f20b55b766a90efe663ff1e6d036cc41"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.98.30-35",
+      "documentId": "gu-zhen-ren-main/v1/c98",
+      "volume": 1,
+      "fileNumber": 98,
+      "headingNumber": 98,
+      "title": "第九十八节：炼蛊的艰难",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第98章.txt",
+      "startByte": 3977,
+      "endByte": 4670,
+      "lineStart": 30,
+      "lineEnd": 35,
+      "fileHash": "f394c6d1965f917bd79331473a662907cf0add18a98cdf218f27543a4c2dd3aa",
+      "hash": "f8c8d170dc583c357396580b33a6f182f6a9fb76439388c24e195b8d92284573",
+      "chunks": [
+        {
+          "chunkId": "46ee1cc5a7b2e7730089d12113696c7708375377824f08a4f903b539ee74eb59",
+          "hash": "15aa45ba15872a05ceeaa6c6c9f573bda3af8fce9301ad58e42a013cde329307"
+        },
+        {
+          "chunkId": "622e60b1c281d9c53b63000c196130886296712489b4efe09435f99651c709a3",
+          "hash": "7c573ca2d0967c057bd477d799878f07ae7cd79b3fe99514db3bb9edac005dd9"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.12-19",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 740,
+      "endByte": 1537,
+      "lineStart": 12,
+      "lineEnd": 19,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "d003a54f072aa1565fc907b469057639b222d0cdecbd5449c1458d486f102930",
+      "chunks": [
+        {
+          "chunkId": "d030e2540327a0f919b5c3aa1baf0adc8cb37b6319d4929fda5e31fa8f33c3f0",
+          "hash": "e8b2a0c42b0fa6794bd417edcf7da13bbeebf76929057b1da85b32e4de23a945"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.98.46-51",
+      "documentId": "gu-zhen-ren-main/v1/c98",
+      "volume": 1,
+      "fileNumber": 98,
+      "headingNumber": 98,
+      "title": "第九十八节：炼蛊的艰难",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第98章.txt",
+      "startByte": 6369,
+      "endByte": 7566,
+      "lineStart": 46,
+      "lineEnd": 51,
+      "fileHash": "f394c6d1965f917bd79331473a662907cf0add18a98cdf218f27543a4c2dd3aa",
+      "hash": "d6068522e4c4ac47d759a3994a489bf3053a921b8808a1367e260a9cebaade80",
+      "chunks": [
+        {
+          "chunkId": "c27f8bf2b70df9453f67b736f6c367d00e862d6903178194f8550835d2855418",
+          "hash": "10c7512f90a9832026e5b6e87931ba31469659548eea12b7427917b707aedf9c"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.107.58-59",
+      "documentId": "gu-zhen-ren-main/v1/c107",
+      "volume": 1,
+      "fileNumber": 107,
+      "headingNumber": 107,
+      "title": "第一百零七节：熟能生巧掂元石，酒肆当中恶客来",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第107章.txt",
+      "startByte": 7029,
+      "endByte": 7310,
+      "lineStart": 58,
+      "lineEnd": 59,
+      "fileHash": "f7eda1d66829659613ecc7e7a9098ebd24b0493646bab0082f0081b314604c2c",
+      "hash": "40057790a73a93ed291de5e76992eeb366ad13e51eed633b1813ba9ea99cc673",
+      "chunks": [
+        {
+          "chunkId": "b48e2de20ed8da7a2fcc94f60adde4910a7a5a0208970bb68576ee8be9f8ddd4",
+          "hash": "d55425bde842dff8c065f9ec1227ad09c6484267fe5fb6f6de098fcfb1871d70"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.28-38",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 2541,
+      "endByte": 3917,
+      "lineStart": 28,
+      "lineEnd": 38,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "ae6a0f6b59b5c35379e8bcc03cc9300057bf6032dca45a0c3b861fa81c64b976",
+      "chunks": [
+        {
+          "chunkId": "e10ca034d3d30f1968fb2de3fc54fc1f62cd0f054e043bcbef73442114de9074",
+          "hash": "337cb91e83cbd157a1990540ad018d7411df5e256218816bdeea93ebe9dcac06"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.40-48",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 4005,
+      "endByte": 5013,
+      "lineStart": 40,
+      "lineEnd": 48,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "1c0261e5fe34e805f15e242fe5dfb463c8a6eb270ecae59b3ebfa276963ea98b",
+      "chunks": [
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.37-43",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 3672,
+      "endByte": 4456,
+      "lineStart": 37,
+      "lineEnd": 43,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "4f141a8abea26d3b7f9b4e379bff3e7e7826cd31e149db745c8aed2a4c34da68",
+      "chunks": [
+        {
+          "chunkId": "e10ca034d3d30f1968fb2de3fc54fc1f62cd0f054e043bcbef73442114de9074",
+          "hash": "337cb91e83cbd157a1990540ad018d7411df5e256218816bdeea93ebe9dcac06"
+        },
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.48-50",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 4841,
+      "endByte": 5420,
+      "lineStart": 48,
+      "lineEnd": 50,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "8b5c1d2d177cbf816a4d5655885514e8e7bdb68a953edc1c4c72cc05ffac5cec",
+      "chunks": [
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.128.33-37",
+      "documentId": "gu-zhen-ren-main/v1/c128",
+      "volume": 1,
+      "fileNumber": 128,
+      "headingNumber": 128,
+      "title": "第一百二十八节：严冬不肃杀，何以见阳春！",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第128章.txt",
+      "startByte": 3008,
+      "endByte": 3424,
+      "lineStart": 33,
+      "lineEnd": 37,
+      "fileHash": "8085062c018e092fc3a42d0accd4fd4dcf5372fdcd85a02c4f1c3532d16f783d",
+      "hash": "6804d60fd9ece8860df4b73cab834231dc4b3010c207eb64da0dc5e8116e7927",
+      "chunks": [
+        {
+          "chunkId": "4cf957e0c05643f6707a3e4654143d81a602401f127ab8c60b0ab4c8d39d2317",
+          "hash": "f95a65d2b7dc70d6b8cfc1d333033b1b21fe74a8628c0ce9770207f38affe182"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.128.47-50",
+      "documentId": "gu-zhen-ren-main/v1/c128",
+      "volume": 1,
+      "fileNumber": 128,
+      "headingNumber": 128,
+      "title": "第一百二十八节：严冬不肃杀，何以见阳春！",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第128章.txt",
+      "startByte": 4810,
+      "endByte": 5282,
+      "lineStart": 47,
+      "lineEnd": 50,
+      "fileHash": "8085062c018e092fc3a42d0accd4fd4dcf5372fdcd85a02c4f1c3532d16f783d",
+      "hash": "cb7423d7facd775a895312132d59fe80e352ca7b4a0d0ca40f858813a9910aa5",
+      "chunks": [
+        {
+          "chunkId": "611640e807089117f95aea1d45c5be74d58e383c7a4416e799f1d7f22fefeb3a",
+          "hash": "e0b4fcc4f9e88b83b35bdbcac6679647550db5e9102eeab60f8616b8b04e36d8"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.138.58-59",
+      "documentId": "gu-zhen-ren-main/v1/c138",
+      "volume": 1,
+      "fileNumber": 138,
+      "headingNumber": 138,
+      "title": "第一百三十八节：居然有人追着白凝冰杀？",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第138章.txt",
+      "startByte": 6603,
+      "endByte": 7019,
+      "lineStart": 58,
+      "lineEnd": 59,
+      "fileHash": "44fba62e46fb6451f9a0cd6ae935ef7c894bf199afad322a84b4d808db9a7c74",
+      "hash": "f7d2a7aeb69b085bedd6a8eb77b63e41efbeae23e7edc7087fa4235db95ab99f",
+      "chunks": [
+        {
+          "chunkId": "75002de5b4e028c65d4a55b269c6b1b81325c1a72df0af7264e54d2b7b1f4117",
+          "hash": "d6ea2884f7c469d5b83d2602969381f843a716a571fbb9122482ae6190c6f698"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.121.72-80",
+      "documentId": "gu-zhen-ren-main/v1/c121",
+      "volume": 1,
+      "fileNumber": 121,
+      "headingNumber": 121,
+      "title": "第一百二十一节：四味酒虫",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第121章.txt",
+      "startByte": 7967,
+      "endByte": 9191,
+      "lineStart": 72,
+      "lineEnd": 80,
+      "fileHash": "6d6dcd2941cadea6f9171fecdb2582b79ced36243f47a59e872adf1f04ac9278",
+      "hash": "2273d6a775500cb435e908127514f2bcb19ba9178fc4e819db9e763ab62faf3f",
+      "chunks": [
+        {
+          "chunkId": "1a5ce239b8bc350204691e20fd7dc52d30ee324bc4ee6d47a87b20647b302036",
+          "hash": "bd483afce5846c28d9e9c1585f307a02e463801fe257897cb1ea227587bfb8ed"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.123.69-71",
+      "documentId": "gu-zhen-ren-main/v1/c123",
+      "volume": 1,
+      "fileNumber": 123,
+      "headingNumber": 123,
+      "title": "第一百二十三节：天地我在独行",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第123章.txt",
+      "startByte": 8534,
+      "endByte": 8969,
+      "lineStart": 69,
+      "lineEnd": 71,
+      "fileHash": "b5146580fe63db9c3895c94d56e0c99e8d3dd28add45373c99fd86cea0085c8d",
+      "hash": "3da053fb4924118a4e8ec2a7022a01e74ef34335f42c7c347eecb322a6022a50",
+      "chunks": [
+        {
+          "chunkId": "515f576ec4660af864591b710a10d04928f76ab13c8dd03091702cbfa5a2850a",
+          "hash": "ad7e1ee0dec15f10f6ba931a498d1a6ee3fb9fb0b8cd0e959772e8e0282f29d0"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.126.69-78",
+      "documentId": "gu-zhen-ren-main/v1/c126",
+      "volume": 1,
+      "fileNumber": 126,
+      "headingNumber": 126,
+      "title": "第一百二十六节：木魅之殇",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第126章.txt",
+      "startByte": 7073,
+      "endByte": 8514,
+      "lineStart": 69,
+      "lineEnd": 78,
+      "fileHash": "fdd43ce7a77ba9d13a5d985b883e7a31b13fd10a63033a199e656c5911725bbf",
+      "hash": "4b44bba4065fefcd20d12a99fa8f789c3601bc5c757cafb92e3eeac9120b080c",
+      "chunks": [
+        {
+          "chunkId": "97bf335e897b5a95cdf50108beae01ef48a82e0166df710ed90d7dcaf10fa73a",
+          "hash": "e2b5277885f84b1ee57d5f880aeb372c6be2fd754628e21834b55f16b5f1dc60"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.126.85-87",
+      "documentId": "gu-zhen-ren-main/v1/c126",
+      "volume": 1,
+      "fileNumber": 126,
+      "headingNumber": 126,
+      "title": "第一百二十六节：木魅之殇",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第126章.txt",
+      "startByte": 9162,
+      "endByte": 9639,
+      "lineStart": 85,
+      "lineEnd": 87,
+      "fileHash": "fdd43ce7a77ba9d13a5d985b883e7a31b13fd10a63033a199e656c5911725bbf",
+      "hash": "0aa3196b5f2a5157c8cc7351753b1f6c8b471494a7f5eb5e819856c73ff51c18",
+      "chunks": [
+        {
+          "chunkId": "7be71c449790d03b73b5df4ff2dbe1b9694534c7709d19a6142d27ece8f675e6",
+          "hash": "b40f4c5ddaf682215eac5c2d674f9263e658658b4ff4d0f3cd6ca53138dbd612"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.126.78-82",
+      "documentId": "gu-zhen-ren-main/v1/c126",
+      "volume": 1,
+      "fileNumber": 126,
+      "headingNumber": 126,
+      "title": "第一百二十六节：木魅之殇",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第126章.txt",
+      "startByte": 8054,
+      "endByte": 8830,
+      "lineStart": 78,
+      "lineEnd": 82,
+      "fileHash": "fdd43ce7a77ba9d13a5d985b883e7a31b13fd10a63033a199e656c5911725bbf",
+      "hash": "c53593514ff1c09e9b3bc216d6e5bad5dae5c9e9ac73a4749fc04661b34f4a42",
+      "chunks": [
+        {
+          "chunkId": "97bf335e897b5a95cdf50108beae01ef48a82e0166df710ed90d7dcaf10fa73a",
+          "hash": "e2b5277885f84b1ee57d5f880aeb372c6be2fd754628e21834b55f16b5f1dc60"
+        },
+        {
+          "chunkId": "7be71c449790d03b73b5df4ff2dbe1b9694534c7709d19a6142d27ece8f675e6",
+          "hash": "b40f4c5ddaf682215eac5c2d674f9263e658658b4ff4d0f3cd6ca53138dbd612"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.57.50-55",
+      "documentId": "gu-zhen-ren-main/v1/c57",
+      "volume": 1,
+      "fileNumber": 57,
+      "headingNumber": 57,
+      "title": "第五十七节：君子的谎言",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第57章.txt",
+      "startByte": 5884,
+      "endByte": 6907,
+      "lineStart": 50,
+      "lineEnd": 55,
+      "fileHash": "ab9493b4727b75007687aca11c6e11d2327a79704c8ef148d9a3174181d93951",
+      "hash": "9c31206be2eff6d410e693e5edd241473807277bdbbe957956d4ef7d6d3317d2",
+      "chunks": [
+        {
+          "chunkId": "f430c86b6169ba9a5e068309b4d718fa273b706d51f00c2c28ec8ba4d74ad698",
+          "hash": "82eae9f7667fc33d70378e8cc3174216e79052623dc62bb036065845cab0444d"
+        },
+        {
+          "chunkId": "0816672aa33408ae46ffec937ceba73ec8c35985547863bde12b23bdac0f392b",
+          "hash": "a64f5256e702f333b55e2e8e3584db122c50f019938abade8333eb65a13bd809"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.57.70-72",
+      "documentId": "gu-zhen-ren-main/v1/c57",
+      "volume": 1,
+      "fileNumber": 57,
+      "headingNumber": 57,
+      "title": "第五十七节：君子的谎言",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第57章.txt",
+      "startByte": 8091,
+      "endByte": 8634,
+      "lineStart": 70,
+      "lineEnd": 72,
+      "fileHash": "ab9493b4727b75007687aca11c6e11d2327a79704c8ef148d9a3174181d93951",
+      "hash": "36e4bf15e53a5215e5e43118dacb88633e10914d6614efe548507e0628f19b52",
+      "chunks": [
+        {
+          "chunkId": "0816672aa33408ae46ffec937ceba73ec8c35985547863bde12b23bdac0f392b",
+          "hash": "a64f5256e702f333b55e2e8e3584db122c50f019938abade8333eb65a13bd809"
+        },
+        {
+          "chunkId": "fea83175262d49810b6d65501cef9402774aa29f4179c842b67d11b15bf8f8b7",
+          "hash": "188c68799c37a32566a349e2ada3c88eb921ce74958cac046bc86610619c6ef5"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.57.56-62",
+      "documentId": "gu-zhen-ren-main/v1/c57",
+      "volume": 1,
+      "fileNumber": 57,
+      "headingNumber": 57,
+      "title": "第五十七节：君子的谎言",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第57章.txt",
+      "startByte": 6907,
+      "endByte": 7619,
+      "lineStart": 56,
+      "lineEnd": 62,
+      "fileHash": "ab9493b4727b75007687aca11c6e11d2327a79704c8ef148d9a3174181d93951",
+      "hash": "6a5ea38c1977258f30e24a767e59fababf2129532f5bb70f79d66a860fcc39ad",
+      "chunks": [
+        {
+          "chunkId": "0816672aa33408ae46ffec937ceba73ec8c35985547863bde12b23bdac0f392b",
+          "hash": "a64f5256e702f333b55e2e8e3584db122c50f019938abade8333eb65a13bd809"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.57.63-68",
+      "documentId": "gu-zhen-ren-main/v1/c57",
+      "volume": 1,
+      "fileNumber": 57,
+      "headingNumber": 57,
+      "title": "第五十七节：君子的谎言",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第57章.txt",
+      "startByte": 7619,
+      "endByte": 8054,
+      "lineStart": 63,
+      "lineEnd": 68,
+      "fileHash": "ab9493b4727b75007687aca11c6e11d2327a79704c8ef148d9a3174181d93951",
+      "hash": "16bd46af58fdc7fc2b512387b7313cfed2216697f29e16f62b78875f156b7239",
+      "chunks": [
+        {
+          "chunkId": "0816672aa33408ae46ffec937ceba73ec8c35985547863bde12b23bdac0f392b",
+          "hash": "a64f5256e702f333b55e2e8e3584db122c50f019938abade8333eb65a13bd809"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.105.35-42",
+      "documentId": "gu-zhen-ren-main/v1/c105",
+      "volume": 1,
+      "fileNumber": 105,
+      "headingNumber": 105,
+      "title": "第一百零五节：我会输得很惨",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第105章.txt",
+      "startByte": 5275,
+      "endByte": 6138,
+      "lineStart": 35,
+      "lineEnd": 42,
+      "fileHash": "d91ab60adf26f6d15e5acf352ef70831fa36030b4d8efb68ece22d3089443223",
+      "hash": "6c79a4573582eec59402cdd1c3dd720d870779f5a0019ff9415d7885cba83f50",
+      "chunks": [
+        {
+          "chunkId": "313a1f81c8fb7e99e7a8f9f015f94e2de38dcfaea8f02bf3f27712009a3b4186",
+          "hash": "ec45556d9fc65b3aa762eeb4e60f82352db9c9803e436122676d5767b202d2d2"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.127.30-34",
+      "documentId": "gu-zhen-ren-main/v2/c127",
+      "volume": 2,
+      "fileNumber": 127,
+      "headingNumber": 127,
+      "title": "第一百二十七节：九眼酒虫",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第127章.txt",
+      "startByte": 3311,
+      "endByte": 3967,
+      "lineStart": 30,
+      "lineEnd": 34,
+      "fileHash": "ead5e7081b5a17211b58e406786f8f7b5f1cd9955b25e1cf9b844466d498a04e",
+      "hash": "b88605ea13df2fdc6575e939a97ea555768e3c171ef9adaaaa89481d4ecb4618",
+      "chunks": [
+        {
+          "chunkId": "ca07dabccf1a2c76f3977272ef8e2107209c7f367525da85bff14a224634d92e",
+          "hash": "64e723240b3a1fe27b4fc72f9eb824b47cfc1e6913f7f00938aae838f76b5837"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.105.26",
+      "documentId": "gu-zhen-ren-main/v1/c105",
+      "volume": 1,
+      "fileNumber": 105,
+      "headingNumber": 105,
+      "title": "第一百零五节：我会输得很惨",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第105章.txt",
+      "startByte": 4045,
+      "endByte": 4295,
+      "lineStart": 26,
+      "lineEnd": 26,
+      "fileHash": "d91ab60adf26f6d15e5acf352ef70831fa36030b4d8efb68ece22d3089443223",
+      "hash": "1268d3dc5cca9794066acf9d1b57c0c17003b8347534fcb995b6942c6f0536c5",
+      "chunks": [
+        {
+          "chunkId": "e8f391851ca8e120143c49b036f5e389aa06f3821053b8550451d4401a612161",
+          "hash": "dd5c744ff1b2487f069b6a940689e40944b91217c1e907d86ab7bf345708cedf"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.105.35-36",
+      "documentId": "gu-zhen-ren-main/v1/c105",
+      "volume": 1,
+      "fileNumber": 105,
+      "headingNumber": 105,
+      "title": "第一百零五节：我会输得很惨",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第105章.txt",
+      "startByte": 5275,
+      "endByte": 5499,
+      "lineStart": 35,
+      "lineEnd": 36,
+      "fileHash": "d91ab60adf26f6d15e5acf352ef70831fa36030b4d8efb68ece22d3089443223",
+      "hash": "e58d83a42d86fcdc518c8ca7ac1f4504cb621bf82b0f2cb01541637a83e26954",
+      "chunks": [
+        {
+          "chunkId": "313a1f81c8fb7e99e7a8f9f015f94e2de38dcfaea8f02bf3f27712009a3b4186",
+          "hash": "ec45556d9fc65b3aa762eeb4e60f82352db9c9803e436122676d5767b202d2d2"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.127.30-35",
+      "documentId": "gu-zhen-ren-main/v2/c127",
+      "volume": 2,
+      "fileNumber": 127,
+      "headingNumber": 127,
+      "title": "第一百二十七节：九眼酒虫",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第127章.txt",
+      "startByte": 3311,
+      "endByte": 4079,
+      "lineStart": 30,
+      "lineEnd": 35,
+      "fileHash": "ead5e7081b5a17211b58e406786f8f7b5f1cd9955b25e1cf9b844466d498a04e",
+      "hash": "066ff1994c3f40a398b0365f9575db4af7c74bc5f004fcb0b0890067da846623",
+      "chunks": [
+        {
+          "chunkId": "ca07dabccf1a2c76f3977272ef8e2107209c7f367525da85bff14a224634d92e",
+          "hash": "64e723240b3a1fe27b4fc72f9eb824b47cfc1e6913f7f00938aae838f76b5837"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.127.25-32",
+      "documentId": "gu-zhen-ren-main/v2/c127",
+      "volume": 2,
+      "fileNumber": 127,
+      "headingNumber": 127,
+      "title": "第一百二十七节：九眼酒虫",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第127章.txt",
+      "startByte": 2844,
+      "endByte": 3779,
+      "lineStart": 25,
+      "lineEnd": 32,
+      "fileHash": "ead5e7081b5a17211b58e406786f8f7b5f1cd9955b25e1cf9b844466d498a04e",
+      "hash": "3c824da498158d1d230974c2b80296d8ebe60e1f7d694e9914a60663a25bf25a",
+      "chunks": [
+        {
+          "chunkId": "ca07dabccf1a2c76f3977272ef8e2107209c7f367525da85bff14a224634d92e",
+          "hash": "64e723240b3a1fe27b4fc72f9eb824b47cfc1e6913f7f00938aae838f76b5837"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.127.35-39",
+      "documentId": "gu-zhen-ren-main/v2/c127",
+      "volume": 2,
+      "fileNumber": 127,
+      "headingNumber": 127,
+      "title": "第一百二十七节：九眼酒虫",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第127章.txt",
+      "startByte": 3967,
+      "endByte": 4626,
+      "lineStart": 35,
+      "lineEnd": 39,
+      "fileHash": "ead5e7081b5a17211b58e406786f8f7b5f1cd9955b25e1cf9b844466d498a04e",
+      "hash": "a27553c43e74747afa73e393aed0927f4167e7625b756a078d7bb39e3a9527f6",
+      "chunks": [
+        {
+          "chunkId": "ca07dabccf1a2c76f3977272ef8e2107209c7f367525da85bff14a224634d92e",
+          "hash": "64e723240b3a1fe27b4fc72f9eb824b47cfc1e6913f7f00938aae838f76b5837"
+        },
+        {
+          "chunkId": "248531def22eee4b185300b11e3762eac9979c54b229fad37b3994741faae400",
+          "hash": "6c8183748d1c14ad97a397b0356c2bebe26eaf6905a744f2c750bde6cc599b9e"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.127.44-45",
+      "documentId": "gu-zhen-ren-main/v2/c127",
+      "volume": 2,
+      "fileNumber": 127,
+      "headingNumber": 127,
+      "title": "第一百二十七节：九眼酒虫",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第127章.txt",
+      "startByte": 5059,
+      "endByte": 5265,
+      "lineStart": 44,
+      "lineEnd": 45,
+      "fileHash": "ead5e7081b5a17211b58e406786f8f7b5f1cd9955b25e1cf9b844466d498a04e",
+      "hash": "f85c80668326cd4c25763b93cfd954f5a3aac8f66fbb9dc3020d6bfc9da067f2",
+      "chunks": [
+        {
+          "chunkId": "248531def22eee4b185300b11e3762eac9979c54b229fad37b3994741faae400",
+          "hash": "6c8183748d1c14ad97a397b0356c2bebe26eaf6905a744f2c750bde6cc599b9e"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.42.59-60",
+      "documentId": "gu-zhen-ren-main/v1/c42",
+      "volume": 1,
+      "fileNumber": 42,
+      "headingNumber": 42,
+      "title": "第四十二节：竟然真的开出了蛊？！",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第42章.txt",
+      "startByte": 7177,
+      "endByte": 7569,
+      "lineStart": 59,
+      "lineEnd": 60,
+      "fileHash": "e85cc4d40054c40d8a43b34a1ea37c8156c6589abe229763a60acfb989457a3f",
+      "hash": "48c735e886a5f044f819deffa9656cb4287c2d80f8e1028d6393b152e6b66753",
+      "chunks": [
+        {
+          "chunkId": "d9602c4d5ac1627fc5a5cf53dcb8482307348411dd4d68d6ce92392a77c11e76",
+          "hash": "ab33de10bda47898237b79269a54a369760eea381730af1d557b19ef8e611920"
+        }
+      ]
+    },
+    {
+      "id": "ev:3.17.84-89",
+      "documentId": "gu-zhen-ren-main/v3/c17",
+      "volume": 3,
+      "fileNumber": 17,
+      "headingNumber": 17,
+      "title": "第十七节：幽魂魔尊",
+      "path": "data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第17章.txt",
+      "startByte": 9470,
+      "endByte": 10184,
+      "lineStart": 84,
+      "lineEnd": 89,
+      "fileHash": "4258a308982ceb7ab2b33786cb5520e57d445373aaec63a4e9580ce6828569ef",
+      "hash": "5110998b349b414d70fd2a05ea319ece7bfa18e45d7fd14b5292832244a34274",
+      "chunks": [
+        {
+          "chunkId": "dcaf5dfd8f4d2e684942627f0c284b83e365c8329c41566f0b50d0bb46440de8",
+          "hash": "05f31d666c3b1eac219029127f56bd779fe5ed0af7f4b2dadac1e4b904f4647f"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.92.41-45",
+      "documentId": "gu-zhen-ren-main/v1/c92",
+      "volume": 1,
+      "fileNumber": 92,
+      "headingNumber": 92,
+      "title": "第九十二节：未来遥遥在望",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第92章.txt",
+      "startByte": 4717,
+      "endByte": 5262,
+      "lineStart": 41,
+      "lineEnd": 45,
+      "fileHash": "3d9dd8682bd53ebaf8a9af98b1ba4c8076cebb7d3b8889300329f79906099ef4",
+      "hash": "1e4f04c5eaf816f58a258ebc80751e20ca297ff5ab161152621202dcc98d8dd8",
+      "chunks": [
+        {
+          "chunkId": "9d237d893042fea99b5b11d67263a4e0f8b67540d79df6e4799c5b0cce0e3d44",
+          "hash": "b4cfbd49017e3fffb0a3962c3f5edb7d491e0a3aa06e0de2ea16ba29b72c65cf"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.92.34-46",
+      "documentId": "gu-zhen-ren-main/v1/c92",
+      "volume": 1,
+      "fileNumber": 92,
+      "headingNumber": 92,
+      "title": "第九十二节：未来遥遥在望",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第92章.txt",
+      "startByte": 3981,
+      "endByte": 5386,
+      "lineStart": 34,
+      "lineEnd": 46,
+      "fileHash": "3d9dd8682bd53ebaf8a9af98b1ba4c8076cebb7d3b8889300329f79906099ef4",
+      "hash": "9256304a7867fee54c624a38f5873970b8f6b2d2c63a50e4910c333a7dc23eb4",
+      "chunks": [
+        {
+          "chunkId": "97af4465d71ed85d71025cb576a8dd183e6ec05f1dc1819c939b0651fdea1443",
+          "hash": "1b5c9facf08649cb46623df2239af7f83144d9e688293b74d84bd403a719738a"
+        },
+        {
+          "chunkId": "9d237d893042fea99b5b11d67263a4e0f8b67540d79df6e4799c5b0cce0e3d44",
+          "hash": "b4cfbd49017e3fffb0a3962c3f5edb7d491e0a3aa06e0de2ea16ba29b72c65cf"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.92.35-39",
+      "documentId": "gu-zhen-ren-main/v1/c92",
+      "volume": 1,
+      "fileNumber": 92,
+      "headingNumber": 92,
+      "title": "第九十二节：未来遥遥在望",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第92章.txt",
+      "startByte": 4000,
+      "endByte": 4695,
+      "lineStart": 35,
+      "lineEnd": 39,
+      "fileHash": "3d9dd8682bd53ebaf8a9af98b1ba4c8076cebb7d3b8889300329f79906099ef4",
+      "hash": "105e134164d3829c554ba21295f39cec642ed98fa74dcca49d7d6c1121a98fed",
+      "chunks": [
+        {
+          "chunkId": "97af4465d71ed85d71025cb576a8dd183e6ec05f1dc1819c939b0651fdea1443",
+          "hash": "1b5c9facf08649cb46623df2239af7f83144d9e688293b74d84bd403a719738a"
+        },
+        {
+          "chunkId": "9d237d893042fea99b5b11d67263a4e0f8b67540d79df6e4799c5b0cce0e3d44",
+          "hash": "b4cfbd49017e3fffb0a3962c3f5edb7d491e0a3aa06e0de2ea16ba29b72c65cf"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.92.45-52",
+      "documentId": "gu-zhen-ren-main/v1/c92",
+      "volume": 1,
+      "fileNumber": 92,
+      "headingNumber": 92,
+      "title": "第九十二节：未来遥遥在望",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第92章.txt",
+      "startByte": 5213,
+      "endByte": 6064,
+      "lineStart": 45,
+      "lineEnd": 52,
+      "fileHash": "3d9dd8682bd53ebaf8a9af98b1ba4c8076cebb7d3b8889300329f79906099ef4",
+      "hash": "cecd0dcf70e26c4afe489fc253e5d8da8fc84007251735f7d9584210318329f3",
+      "chunks": [
+        {
+          "chunkId": "9d237d893042fea99b5b11d67263a4e0f8b67540d79df6e4799c5b0cce0e3d44",
+          "hash": "b4cfbd49017e3fffb0a3962c3f5edb7d491e0a3aa06e0de2ea16ba29b72c65cf"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.145.42",
+      "documentId": "gu-zhen-ren-main/v1/c145",
+      "volume": 1,
+      "fileNumber": 145,
+      "headingNumber": 145,
+      "title": "第一百四十五节：都鼓励牺牲",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第145章.txt",
+      "startByte": 4547,
+      "endByte": 4734,
+      "lineStart": 42,
+      "lineEnd": 42,
+      "fileHash": "9370305437b177fa544e81feb821608e6a05c26968b067474da2c4fddb5841f7",
+      "hash": "0f5c2729cdc425b1f36a5f380f56801846838654e7377f5455b3df3824f487aa",
+      "chunks": [
+        {
+          "chunkId": "634a930c0995902881c5e75326f2966df5982eac32e3f39beb956b5356d4acf1",
+          "hash": "fe1dcd630429fa30f3c1e9ebd74049fcfe722dd0ae72b513624794c9d65f3d8a"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.115.14-25",
+      "documentId": "gu-zhen-ren-main/v1/c115",
+      "volume": 1,
+      "fileNumber": 115,
+      "headingNumber": 115,
+      "title": "第一百一十五节：晋升中阶",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第115章.txt",
+      "startByte": 1117,
+      "endByte": 2221,
+      "lineStart": 14,
+      "lineEnd": 25,
+      "fileHash": "4f46d06490b453b5104c5c8a12ec01fa49a3b0fd1e23595a168a49ab23e2d045",
+      "hash": "37560a7f1ab5e691c4e330d9e4c128ea7342d42d5b18b714d1b6efd6628141ac",
+      "chunks": [
+        {
+          "chunkId": "9fae33dfa33fa604ed5f39f82cdb593d2273475063c83a8094a1f7fc124b6bc3",
+          "hash": "e773623d8e78a3c0cc8df6e4359f052f3d45c3673cfec48be67a57c6473b230a"
+        },
+        {
+          "chunkId": "92c1869eebeb5c6ca30cc65502ff7f5a5c482479abc707c473d99ba55beed09d",
+          "hash": "b82657bb671748360692c048369cbbb77ed4536458fbb40010626eb2111fc1d5"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.115.28-31",
+      "documentId": "gu-zhen-ren-main/v1/c115",
+      "volume": 1,
+      "fileNumber": 115,
+      "headingNumber": 115,
+      "title": "第一百一十五节：晋升中阶",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第115章.txt",
+      "startByte": 2418,
+      "endByte": 2932,
+      "lineStart": 28,
+      "lineEnd": 31,
+      "fileHash": "4f46d06490b453b5104c5c8a12ec01fa49a3b0fd1e23595a168a49ab23e2d045",
+      "hash": "68d3336f10af2d7da455db2512c7e9f1e9cdbdb2ffcc6a62dfabc90f0a270ba5",
+      "chunks": [
+        {
+          "chunkId": "92c1869eebeb5c6ca30cc65502ff7f5a5c482479abc707c473d99ba55beed09d",
+          "hash": "b82657bb671748360692c048369cbbb77ed4536458fbb40010626eb2111fc1d5"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.12-24",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 740,
+      "endByte": 2403,
+      "lineStart": 12,
+      "lineEnd": 24,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "5dc5d3a969202ef9d83a0630ce41617b6fd0c8cbb62760e5617531911d9e944b",
+      "chunks": [
+        {
+          "chunkId": "d030e2540327a0f919b5c3aa1baf0adc8cb37b6319d4929fda5e31fa8f33c3f0",
+          "hash": "e8b2a0c42b0fa6794bd417edcf7da13bbeebf76929057b1da85b32e4de23a945"
+        },
+        {
+          "chunkId": "e10ca034d3d30f1968fb2de3fc54fc1f62cd0f054e043bcbef73442114de9074",
+          "hash": "337cb91e83cbd157a1990540ad018d7411df5e256218816bdeea93ebe9dcac06"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.36-45",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 3533,
+      "endByte": 4635,
+      "lineStart": 36,
+      "lineEnd": 45,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "dca1bae32fcd31d5f22c5643216a731f1e5cd3e5d8fd668623fd619796baa04b",
+      "chunks": [
+        {
+          "chunkId": "e10ca034d3d30f1968fb2de3fc54fc1f62cd0f054e043bcbef73442114de9074",
+          "hash": "337cb91e83cbd157a1990540ad018d7411df5e256218816bdeea93ebe9dcac06"
+        },
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.154.83-88",
+      "documentId": "gu-zhen-ren-main/v1/c154",
+      "volume": 1,
+      "fileNumber": 154,
+      "headingNumber": 154,
+      "title": "第一百五十四节：气得吐血",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第154章.txt",
+      "startByte": 9700,
+      "endByte": 10408,
+      "lineStart": 83,
+      "lineEnd": 88,
+      "fileHash": "dc1cc6c57ee511053f1c5474cf1e8762f95e1ce74966e7dd2e6db7fab213e73f",
+      "hash": "3c244d21a9270de3f5a44c9425f02589374b0454715dd0677dc3c4a7a31e4712",
+      "chunks": [
+        {
+          "chunkId": "37b53d1ba3c7ef94a2b1214f6e21b325f76a2859ec2935d76ff017c6279fbfed",
+          "hash": "e9922d7e6189c8ace0d561991da13541b15921628c3eb4af05209e45c6d521ce"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.138.46-52",
+      "documentId": "gu-zhen-ren-main/v1/c138",
+      "volume": 1,
+      "fileNumber": 138,
+      "headingNumber": 138,
+      "title": "第一百三十八节：居然有人追着白凝冰杀？",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第138章.txt",
+      "startByte": 5229,
+      "endByte": 6046,
+      "lineStart": 46,
+      "lineEnd": 52,
+      "fileHash": "44fba62e46fb6451f9a0cd6ae935ef7c894bf199afad322a84b4d808db9a7c74",
+      "hash": "02529cae585d5fa0bd423be043eefb2e3b3f183d6f3438f995428b50f012139e",
+      "chunks": [
+        {
+          "chunkId": "90ff83a93ca039e07d9e7349e11393f5b8ab4a6d3d7e23b29214ff8a4a61a4d1",
+          "hash": "dfd056111e2ab414212c5bb034d1c3dabe4c144519157c7d390bcdd349e143a4"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.141.70-76",
+      "documentId": "gu-zhen-ren-main/v1/c141",
+      "volume": 1,
+      "fileNumber": 141,
+      "headingNumber": 141,
+      "title": "第一百四十一节：古月青书VS白凝冰（中）",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第141章.txt",
+      "startByte": 6839,
+      "endByte": 7944,
+      "lineStart": 70,
+      "lineEnd": 76,
+      "fileHash": "28d4b361306d3f58d88cb850db1d7dcf17db2344e4534e3a66759f5d67fd8e21",
+      "hash": "58978a90c56949a82d78f20156263cab338aaf0245b1f6a320385902d9023519",
+      "chunks": [
+        {
+          "chunkId": "d93ec2fd9132397a001dc6a2ca45071cab3df2c6d74950bdbc5be4d2f6a77f6b",
+          "hash": "53e2913d786595d0a59bcbb1eaa9dcc842e8e5d13c2082f03b9f8dfb20b90e65"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.135.52-56",
+      "documentId": "gu-zhen-ren-main/v1/c135",
+      "volume": 1,
+      "fileNumber": 135,
+      "headingNumber": 135,
+      "title": "第一百三十五节：北冥冰魄，十绝天资",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第135章.txt",
+      "startByte": 7359,
+      "endByte": 8198,
+      "lineStart": 52,
+      "lineEnd": 56,
+      "fileHash": "5eee6f03d59fb3fe802af1beb4583466b86b6e67f572bd5c7454c018f0592104",
+      "hash": "e4edab96b326b8f07d85191835053cd2cf7a1bae6fcd3aa74fdc153911e04fe5",
+      "chunks": [
+        {
+          "chunkId": "e2647335d76bee2b96d890af4a61d747d89e296bf29edc42060ca9e0be6d3d66",
+          "hash": "e0640a1cb7b239273a554d6bfd8df7dd085734743f4310f486b2b8ea5e294d40"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.199.19-31",
+      "documentId": "gu-zhen-ren-main/v1/c199",
+      "volume": 1,
+      "fileNumber": 199,
+      "headingNumber": 199,
+      "title": "第一百九十九节：走向各自的命运",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第199章.txt",
+      "startByte": 1923,
+      "endByte": 3835,
+      "lineStart": 19,
+      "lineEnd": 31,
+      "fileHash": "888c0baed13c925242dbf2109c5d9372187c1c2c0129c350174c4325f7467294",
+      "hash": "155df745ac4872693d6b2fac0c7da40442b591eccc7ab39e69f14b563e34ffe7",
+      "chunks": [
+        {
+          "chunkId": "84ffd8a3f46e89dd9ed9523da8fe58ea00de875698b74e6fcba240bc4aefdf8c",
+          "hash": "20408c124090c98d4f59a624b0c585bf9ab676ad7244c73f14eecf1dd3cb8f2e"
+        },
+        {
+          "chunkId": "a3990332260f2faad11e7535e3c0c39c3564ed103468f8f344171c950b5d83fe",
+          "hash": "e10009e1ade5eef433ff23f37c2e46985fb8a80c9acc0e5c0af675645904115d"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.199.33-34",
+      "documentId": "gu-zhen-ren-main/v1/c199",
+      "volume": 1,
+      "fileNumber": 199,
+      "headingNumber": 199,
+      "title": "第一百九十九节：走向各自的命运",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第199章.txt",
+      "startByte": 3962,
+      "endByte": 4396,
+      "lineStart": 33,
+      "lineEnd": 34,
+      "fileHash": "888c0baed13c925242dbf2109c5d9372187c1c2c0129c350174c4325f7467294",
+      "hash": "39be96dd0ff0770f598d49a75c90bf2140af10daff7d9ccab3e5b3355dbf6573",
+      "chunks": [
+        {
+          "chunkId": "a3990332260f2faad11e7535e3c0c39c3564ed103468f8f344171c950b5d83fe",
+          "hash": "e10009e1ade5eef433ff23f37c2e46985fb8a80c9acc0e5c0af675645904115d"
+        },
+        {
+          "chunkId": "c08b96bad2559a3b07f6f2bf1740fcc57e8f1828a7384af5c41f6babfa954b23",
+          "hash": "f4b8efb88b2badb8f20cb382f467eb68d806bf6633bc91bacd3ca7bd3829e2d4"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.127.23-26",
+      "documentId": "gu-zhen-ren-main/v2/c127",
+      "volume": 2,
+      "fileNumber": 127,
+      "headingNumber": 127,
+      "title": "第一百二十七节：九眼酒虫",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第127章.txt",
+      "startByte": 2614,
+      "endByte": 3143,
+      "lineStart": 23,
+      "lineEnd": 26,
+      "fileHash": "ead5e7081b5a17211b58e406786f8f7b5f1cd9955b25e1cf9b844466d498a04e",
+      "hash": "c6b717530a6309cc27d7dec19b61231fc94d5b3dcd8fdca33e7533b8ee892a61",
+      "chunks": [
+        {
+          "chunkId": "ca07dabccf1a2c76f3977272ef8e2107209c7f367525da85bff14a224634d92e",
+          "hash": "64e723240b3a1fe27b4fc72f9eb824b47cfc1e6913f7f00938aae838f76b5837"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.127.45-48",
+      "documentId": "gu-zhen-ren-main/v2/c127",
+      "volume": 2,
+      "fileNumber": 127,
+      "headingNumber": 127,
+      "title": "第一百二十七节：九眼酒虫",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第127章.txt",
+      "startByte": 5162,
+      "endByte": 5742,
+      "lineStart": 45,
+      "lineEnd": 48,
+      "fileHash": "ead5e7081b5a17211b58e406786f8f7b5f1cd9955b25e1cf9b844466d498a04e",
+      "hash": "c582f3a0f0d6c636b149f70fa2418c40a0dae91e5ff6d8a626f09f40bb1f9306",
+      "chunks": [
+        {
+          "chunkId": "248531def22eee4b185300b11e3762eac9979c54b229fad37b3994741faae400",
+          "hash": "6c8183748d1c14ad97a397b0356c2bebe26eaf6905a744f2c750bde6cc599b9e"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.154.31-42",
+      "documentId": "gu-zhen-ren-main/v1/c154",
+      "volume": 1,
+      "fileNumber": 154,
+      "headingNumber": 154,
+      "title": "第一百五十四节：气得吐血",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第154章.txt",
+      "startByte": 3411,
+      "endByte": 5277,
+      "lineStart": 31,
+      "lineEnd": 42,
+      "fileHash": "dc1cc6c57ee511053f1c5474cf1e8762f95e1ce74966e7dd2e6db7fab213e73f",
+      "hash": "95926ded7d2a5050b357a6d2f7a7fc4b9c92f15540f0e1955a73c4065386d79a",
+      "chunks": [
+        {
+          "chunkId": "e83e2735a4fcd8d96c20f4aa4fdc4fe4e2ac45bc2a8b489075794cfac5edfced",
+          "hash": "a0afcfbdfbe3003bf934920298be94d1e797c2fec0c48d969845f064330c180f"
+        },
+        {
+          "chunkId": "24f391e3c75a34820f5eea29e07c345f830052e7adfd82bab66a1c258b636de9",
+          "hash": "86691a3060e1b6d066ad3bb9f94b4f34f7ad716a3f2d1a33cc68463d04f55d9b"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.56.34-46",
+      "documentId": "gu-zhen-ren-main/v1/c56",
+      "volume": 1,
+      "fileNumber": 56,
+      "headingNumber": 56,
+      "title": "第五十六节：洗尽嫌疑",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第56章.txt",
+      "startByte": 5886,
+      "endByte": 7234,
+      "lineStart": 34,
+      "lineEnd": 46,
+      "fileHash": "394c9100f39bacc7c6e3b8487fd3e9ee4ffa1a4ebc2dddd4cd898a7b83b02011",
+      "hash": "2212579183b38bc712af5d1df702c43cefafb1d48584db93a8e20b9265ae116f",
+      "chunks": [
+        {
+          "chunkId": "01977a85b541c111b18cc3a37cb8a74a921c7cf98f7cf321ab96afe585fd910c",
+          "hash": "d6174250aad0f8b8fc5f1d04b92984c10200aaddcb920179a6a521b86089a39a"
+        },
+        {
+          "chunkId": "529f7e51595457b376ee8c165a153b51ee547340a8ad9a47b5f1ff1dd8f27c9e",
+          "hash": "7e319cbe4c8507305241242836f144358f139e0cb7bb96a9bb45019d03a8903a"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.55.25-30",
+      "documentId": "gu-zhen-ren-main/v1/c55",
+      "volume": 1,
+      "fileNumber": 55,
+      "headingNumber": 55,
+      "title": "第五十五节：要的就是你这番话",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第55章.txt",
+      "startByte": 2733,
+      "endByte": 3471,
+      "lineStart": 25,
+      "lineEnd": 30,
+      "fileHash": "3f7d03d5e828d621181ed39df5a94c9ce76b65100566afc9090b54b1ec3f6ce7",
+      "hash": "16557e885e7754522c13d318930ab162e3688e8a71f5e6c0ea9502b83e0cf802",
+      "chunks": [
+        {
+          "chunkId": "9aecea04a66ea9b43a285c6b4602230244a1cb342383b185e17ac24f90d379f2",
+          "hash": "006d1d6b6a60995d58271155de26a8556aa7346e608e239c17be7d8b9c8bf454"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.56.14-22",
+      "documentId": "gu-zhen-ren-main/v1/c56",
+      "volume": 1,
+      "fileNumber": 56,
+      "headingNumber": 56,
+      "title": "第五十六节：洗尽嫌疑",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第56章.txt",
+      "startByte": 2422,
+      "endByte": 3778,
+      "lineStart": 14,
+      "lineEnd": 22,
+      "fileHash": "394c9100f39bacc7c6e3b8487fd3e9ee4ffa1a4ebc2dddd4cd898a7b83b02011",
+      "hash": "7b024e6cc399a10e5ac9fa374c2f2add1229238ec3b2993376f2300826cf24c6",
+      "chunks": [
+        {
+          "chunkId": "76befc672fde401f0ad3b0c49b0696fe579a5fe3b9b3081819fe8ca3a44b1b2b",
+          "hash": "a21c2e1bf7cd70bfb39b7d48dca872c19d6c04c1b2dec408ccc54b1bb88eaafc"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.56.45-47",
+      "documentId": "gu-zhen-ren-main/v1/c56",
+      "volume": 1,
+      "fileNumber": 56,
+      "headingNumber": 56,
+      "title": "第五十六节：洗尽嫌疑",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第56章.txt",
+      "startByte": 6968,
+      "endByte": 7448,
+      "lineStart": 45,
+      "lineEnd": 47,
+      "fileHash": "394c9100f39bacc7c6e3b8487fd3e9ee4ffa1a4ebc2dddd4cd898a7b83b02011",
+      "hash": "146f3ed9a852b5334b5204f8a6442659ba3bf683f375a3fa9aae7f7575ee68da",
+      "chunks": [
+        {
+          "chunkId": "529f7e51595457b376ee8c165a153b51ee547340a8ad9a47b5f1ff1dd8f27c9e",
+          "hash": "7e319cbe4c8507305241242836f144358f139e0cb7bb96a9bb45019d03a8903a"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.42.64-71",
+      "documentId": "gu-zhen-ren-main/v1/c42",
+      "volume": 1,
+      "fileNumber": 42,
+      "headingNumber": 42,
+      "title": "第四十二节：竟然真的开出了蛊？！",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第42章.txt",
+      "startByte": 7866,
+      "endByte": 8879,
+      "lineStart": 64,
+      "lineEnd": 71,
+      "fileHash": "e85cc4d40054c40d8a43b34a1ea37c8156c6589abe229763a60acfb989457a3f",
+      "hash": "1699ac19a781629220de6b1163605a88a9cae87c5b2f6253b7b7c46542e725dd",
+      "chunks": [
+        {
+          "chunkId": "d9602c4d5ac1627fc5a5cf53dcb8482307348411dd4d68d6ce92392a77c11e76",
+          "hash": "ab33de10bda47898237b79269a54a369760eea381730af1d557b19ef8e611920"
+        },
+        {
+          "chunkId": "8428d164e0dcabee755d7de436baf93b18b3de188e1bfa85f088da07f6ecbf3d",
+          "hash": "77c027d047f5a8242371ae82c551d1db500ee5f0a54020acff4f5368d44fe459"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.45-50",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 4535,
+      "endByte": 5420,
+      "lineStart": 45,
+      "lineEnd": 50,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "4a3cd058d9018ac149f177c56b88315a7d070859d376161ee6c70f3ffc927fba",
+      "chunks": [
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.106.50-55",
+      "documentId": "gu-zhen-ren-main/v1/c106",
+      "volume": 1,
+      "fileNumber": 106,
+      "headingNumber": 106,
+      "title": "第一百零六节：半生积累成泡影，唯有本命长久存",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第106章.txt",
+      "startByte": 5140,
+      "endByte": 6040,
+      "lineStart": 50,
+      "lineEnd": 55,
+      "fileHash": "0b75258b94a0ff86901e136cec3423003c0a8b0766e6bc7884d170a5ee08009a",
+      "hash": "fbd26cd7a0b7d49b8b0909c6dc8c8997d94c506d01e5af709fcf2b9a59a34152",
+      "chunks": [
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.56.12",
+      "documentId": "gu-zhen-ren-main/v1/c56",
+      "volume": 1,
+      "fileNumber": 56,
+      "headingNumber": 56,
+      "title": "第五十六节：洗尽嫌疑",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第56章.txt",
+      "startByte": 1694,
+      "endByte": 2025,
+      "lineStart": 12,
+      "lineEnd": 12,
+      "fileHash": "394c9100f39bacc7c6e3b8487fd3e9ee4ffa1a4ebc2dddd4cd898a7b83b02011",
+      "hash": "96f75e0fc0334d15c0f23dceb191c6d3866c8bdb5978573f4c0eaa711c6cb793",
+      "chunks": [
+        {
+          "chunkId": "a1dfb1236b161bcad1c2dc592f6de69b87d88615b00948ff345bd8362596dacf",
+          "hash": "7a718e2b6ae71502951df484376a61559e0d961fdb75d7fdb439604e2385946a"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.111.80-88",
+      "documentId": "gu-zhen-ren-main/v1/c111",
+      "volume": 1,
+      "fileNumber": 111,
+      "headingNumber": 111,
+      "title": "第一百一十一节：元石不过身外物",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第111章.txt",
+      "startByte": 9541,
+      "endByte": 10846,
+      "lineStart": 80,
+      "lineEnd": 88,
+      "fileHash": "881d0bd27aa9de8abfe5540a212c381cbd0b2e8835afe1af26716d73a452517e",
+      "hash": "d7c65c71a0b4285339c40f9d318edcdacc083860cf9247f8e502471209cfe648",
+      "chunks": [
+        {
+          "chunkId": "1212d990c65d4536cfbe97a062660661703ada469907bb40ea38290b44037f3c",
+          "hash": "d29934c251c00ecf1761be3f0f0a159e3381174997ca7e40a7fdaf5b38163034"
+        },
+        {
+          "chunkId": "2d22912acac1df3276484cac5aefb50b7487aa0307ab800e6da9fb5de272497d",
+          "hash": "87a5673cf14d8d93d02721abcaa59a678bc8fd1b52f5c5b42c0605c176f7339b"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.113.49-51",
+      "documentId": "gu-zhen-ren-main/v1/c113",
+      "volume": 1,
+      "fileNumber": 113,
+      "headingNumber": 113,
+      "title": "第一百一十三节：闷声发财",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第113章.txt",
+      "startByte": 4878,
+      "endByte": 5712,
+      "lineStart": 49,
+      "lineEnd": 51,
+      "fileHash": "de82110130bdc943b87a5ccc26e27c7c60b019f12b7901503393a7e336ce299f",
+      "hash": "df6974c6fb615497d716740c2cba346030fbf5fb911e02947564a50aa8570759",
+      "chunks": [
+        {
+          "chunkId": "9d350915999fa01161c1b91b93b1857348a4492509dd3321c0a2e2eae16db871",
+          "hash": "20fc2eda0e4ffd2005be65517c09a44afbc5d00ee12d150c37db67a983482844"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.111.21-30",
+      "documentId": "gu-zhen-ren-main/v1/c111",
+      "volume": 1,
+      "fileNumber": 111,
+      "headingNumber": 111,
+      "title": "第一百一十一节：元石不过身外物",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第111章.txt",
+      "startByte": 2186,
+      "endByte": 3369,
+      "lineStart": 21,
+      "lineEnd": 30,
+      "fileHash": "881d0bd27aa9de8abfe5540a212c381cbd0b2e8835afe1af26716d73a452517e",
+      "hash": "ba98d38eb2363e1bb9d6dc4b427a01d7f6a405c34480a3a243dd9a7ae316fbce",
+      "chunks": [
+        {
+          "chunkId": "f5fa4b6e7053b1a2a055a61c52474d7e7cf928da75f4e15da6c3838a92f35ed5",
+          "hash": "61907edcbd2e2a404e3210819089d1fa92734c100f719116d7bb28e34a3c588e"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.111.41-47",
+      "documentId": "gu-zhen-ren-main/v1/c111",
+      "volume": 1,
+      "fileNumber": 111,
+      "headingNumber": 111,
+      "title": "第一百一十一节：元石不过身外物",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第111章.txt",
+      "startByte": 4408,
+      "endByte": 5450,
+      "lineStart": 41,
+      "lineEnd": 47,
+      "fileHash": "881d0bd27aa9de8abfe5540a212c381cbd0b2e8835afe1af26716d73a452517e",
+      "hash": "091b1255db61e743565367c609d7729b7a11d9fc2cc02d29a0bc0721109f6faf",
+      "chunks": [
+        {
+          "chunkId": "5a0064a6cdfff45da39cb10b850c47d1890f163b27958b1e8c1637fe89b39258",
+          "hash": "ea680824d66ae1f7fe4d7e5a25717b131608a1301456aee49aa6d5981254fa0a"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.111.14-16",
+      "documentId": "gu-zhen-ren-main/v1/c111",
+      "volume": 1,
+      "fileNumber": 111,
+      "headingNumber": 111,
+      "title": "第一百一十一节：元石不过身外物",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第111章.txt",
+      "startByte": 1420,
+      "endByte": 1783,
+      "lineStart": 14,
+      "lineEnd": 16,
+      "fileHash": "881d0bd27aa9de8abfe5540a212c381cbd0b2e8835afe1af26716d73a452517e",
+      "hash": "ed62ca9d7f4e3e87b55d69a3aca28a04002e2f5e2148aefc5d5cd02a87119be7",
+      "chunks": [
+        {
+          "chunkId": "e01cf4f190e478f5c235ee6b5ec94f7311972f6f0165fda987967507e5fccb5f",
+          "hash": "fc1135eae595d74908298c9e34bd818108c0beaad15db50628359897fd0264f1"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.43.9",
+      "documentId": "gu-zhen-ren-main/v1/c43",
+      "volume": 1,
+      "fileNumber": 43,
+      "headingNumber": 43,
+      "title": "第四十三节：最后的第六块紫金石",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第43章.txt",
+      "startByte": 872,
+      "endByte": 993,
+      "lineStart": 9,
+      "lineEnd": 9,
+      "fileHash": "d2d809654a04cf6ff38940a63e055a866471302a2993b1602ab25c128e1a6a91",
+      "hash": "8bad5e449c6adad8c118a88b53ea5ad753387eae5334e5bcd7bf28178cf06643",
+      "chunks": [
+        {
+          "chunkId": "cf684329cbd9de01196eb9f3a15af0448a936bd6ce6f3fa06040a91f5b41555d",
+          "hash": "e0b6f53534c7cf313c2287824b5837088a945859f6fb397120560bd3393a5a3e"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.123.54-58",
+      "documentId": "gu-zhen-ren-main/v1/c123",
+      "volume": 1,
+      "fileNumber": 123,
+      "headingNumber": 123,
+      "title": "第一百二十三节：天地我在独行",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第123章.txt",
+      "startByte": 6932,
+      "endByte": 7531,
+      "lineStart": 54,
+      "lineEnd": 58,
+      "fileHash": "b5146580fe63db9c3895c94d56e0c99e8d3dd28add45373c99fd86cea0085c8d",
+      "hash": "84f93e35b6c5cb20c5906279fce1c234c26945081f4c2709c2f76401325380d2",
+      "chunks": [
+        {
+          "chunkId": "8b934078c5900c76c86e5bb7c9ae42eb6accfe448f23c9ab6c42b1b3ff85165f",
+          "hash": "505467cc049d7502fa6371836e9198648d0e812f36630489903f581bcddee3e7"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.123.9",
+      "documentId": "gu-zhen-ren-main/v1/c123",
+      "volume": 1,
+      "fileNumber": 123,
+      "headingNumber": 123,
+      "title": "第一百二十三节：天地我在独行",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第123章.txt",
+      "startByte": 638,
+      "endByte": 933,
+      "lineStart": 9,
+      "lineEnd": 9,
+      "fileHash": "b5146580fe63db9c3895c94d56e0c99e8d3dd28add45373c99fd86cea0085c8d",
+      "hash": "f0f07d4f3a1522fc178a25ea9c893352ce0fc4b5d9bfbf7b614576dbc93161ec",
+      "chunks": [
+        {
+          "chunkId": "1c6c01afc2c5b97e6e9878605ce3eea0b4b9e883117faa333337ce05109dcfb2",
+          "hash": "07a6a26a330908f484befb22f417491972fb3db20beee70c4072b224596881b6"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.124.55-59",
+      "documentId": "gu-zhen-ren-main/v1/c124",
+      "volume": 1,
+      "fileNumber": 124,
+      "headingNumber": 124,
+      "title": "第一百二十四节：我不需要理解",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第124章.txt",
+      "startByte": 7299,
+      "endByte": 7595,
+      "lineStart": 55,
+      "lineEnd": 59,
+      "fileHash": "3d81927bc391d888e45c9e83f839f2dec4d728144b9dc703c6b569603bb1d43a",
+      "hash": "0404ae31a4e20bd90eb78b6bb4175f972a485c68b1d867da182f8afb1594c856",
+      "chunks": [
+        {
+          "chunkId": "aa5bb7de0f8c17d14ec922a2284248d013778ce9d56fb544eceb11423f83ce48",
+          "hash": "1d01aea29a75ce0b38554ba6c1e63a91bae27a4d2648fc1ee6c4e717e192b876"
+        }
+      ]
+    },
+    {
+      "id": "ev:2.1.15",
+      "documentId": "gu-zhen-ren-main/v2/c1",
+      "volume": 2,
+      "fileNumber": 1,
+      "headingNumber": 1,
+      "title": "第一节：黄龙江上竹筏倾",
+      "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第1章.txt",
+      "startByte": 1730,
+      "endByte": 1887,
+      "lineStart": 15,
+      "lineEnd": 15,
+      "fileHash": "5d2d5d751d8ce3f41d8b75bc6fc8e1f13e4a4212f1d370112fe60770e3ec960a",
+      "hash": "5b4e0b331beb0f6b039920a043da641fb1be8d8caefc48a5c4a8c55aa7a7c3c4",
+      "chunks": [
+        {
+          "chunkId": "e9e0faa7ecad6ac8f658ab2e8b6211bfb2d390d084eda6a86e86ac884e642150",
+          "hash": "5b0e19c996434173be312d1a56cfe7d8a38392c94ef2e7180520b070918c80c5"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.195.65-72",
+      "documentId": "gu-zhen-ren-main/v1/c195",
+      "volume": 1,
+      "fileNumber": 195,
+      "headingNumber": 195,
+      "title": "第一百九十五节：那就让我成魔",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第195章.txt",
+      "startByte": 8533,
+      "endByte": 9615,
+      "lineStart": 65,
+      "lineEnd": 72,
+      "fileHash": "7b06ed4c5843dbc5b2f4a661d69ca994a97a349b72208371d3e7ad45c7a283d5",
+      "hash": "ec39b525e570e3abcc1bd15621c5e3ee85e089cefcb92b5553c99f10f917f9f0",
+      "chunks": [
+        {
+          "chunkId": "5a0b4706d8ad3f40f148499498235c2854ad821dca685383bfe0599d5c914cb7",
+          "hash": "ec39b525e570e3abcc1bd15621c5e3ee85e089cefcb92b5553c99f10f917f9f0"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.197.72",
+      "documentId": "gu-zhen-ren-main/v1/c197",
+      "volume": 1,
+      "fileNumber": 197,
+      "headingNumber": 197,
+      "title": "第一百九十七节：改命！",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第197章.txt",
+      "startByte": 7166,
+      "endByte": 7257,
+      "lineStart": 72,
+      "lineEnd": 72,
+      "fileHash": "eb704232db1369515307d03cf99c80034906d2ff61524c6c7f194954cb514a89",
+      "hash": "83c448bf440c6783f15238d94a8ad50e8bc2d2c242aca84a60b1f619c3d17c61",
+      "chunks": [
+        {
+          "chunkId": "2c93d34e2daace13122b5f32077476b0fb4503ef7f61fa10f589012129eb3b90",
+          "hash": "95b36a99a070e69bcafcf59dba82a47fa13926db07971877591f5fd5fb4478d2"
+        }
+      ]
+    },
+    {
+      "id": "ev:1.198.69-72",
+      "documentId": "gu-zhen-ren-main/v1/c198",
+      "volume": 1,
+      "fileNumber": 198,
+      "headingNumber": 198,
+      "title": "第一百九十八节：杀人放血心狠，因祸得福手辣！",
+      "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第198章.txt",
+      "startByte": 6314,
+      "endByte": 6867,
+      "lineStart": 69,
+      "lineEnd": 72,
+      "fileHash": "c3f8a324c2226daf3e5f70ff2d6e5cd7dca09c415d66dea520e33766409f6350",
+      "hash": "7dcdee2d2ddd7d6a4002a65fe39f688f3ff9de2f9ad60cc0732b2f3851ef69f9",
+      "chunks": [
+        {
+          "chunkId": "df575e88bc87e69f5c7c72a1801e83b1de8f57427d37d1a6ab94bdab07d73e0c",
+          "hash": "475ca492be41dd92b93c9d3d40fc6c583674337a96a606d2fd1595d1774283d2"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.775.45-52",
+      "documentId": "gu-zhen-ren-main/v5/c775",
+      "volume": 5,
+      "fileNumber": 775,
+      "headingNumber": 780,
+      "title": "第七百八十节：纯梦分身",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第775章.txt",
+      "startByte": 4598,
+      "endByte": 5314,
+      "lineStart": 45,
+      "lineEnd": 52,
+      "fileHash": "7e37be969cfcc1add8c3274df74204c7b6bca86c14cc0c3fcb7dc854eb63bea6",
+      "hash": "5f0a7e7069949ff4ed30069528c1f983cd684ef4e4f24781411a2ccd22667dc4",
+      "chunks": [
+        {
+          "chunkId": "92f8b0eddd0e2fd2ed4462ca444a91620364dc4e53279cc083fe664393481d3a",
+          "hash": "934e4613c4c78a5b810c9711b5bc53854f2c08fd5d03272143e7409f8d0ba65e"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.164.59-65",
+      "documentId": "gu-zhen-ren-main/v5/c164",
+      "volume": 5,
+      "fileNumber": 164,
+      "headingNumber": 164,
+      "title": "第一百六十四节：意外惊喜",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第164章.txt",
+      "startByte": 6484,
+      "endByte": 7460,
+      "lineStart": 59,
+      "lineEnd": 65,
+      "fileHash": "1c417d801ccbe9694ecd3c32a1a4bb606cb1d51f0d5c7bab52fb0550da4f04ad",
+      "hash": "b9b638b39a043a1700d5c3985be7bb0f38dbc550659b45542fba5e6e3974fb7c",
+      "chunks": [
+        {
+          "chunkId": "97bfab40a10f2ad043bd6584009a11e49d7030284de9b2ca26244ef85a92016c",
+          "hash": "b3f6517c1605b5e0e75af0ea4f53f55f69e905cc98be4249ac84efaf41bfed13"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.164.57-66",
+      "documentId": "gu-zhen-ren-main/v5/c164",
+      "volume": 5,
+      "fileNumber": 164,
+      "headingNumber": 164,
+      "title": "第一百六十四节：意外惊喜",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第164章.txt",
+      "startByte": 6290,
+      "endByte": 7701,
+      "lineStart": 57,
+      "lineEnd": 66,
+      "fileHash": "1c417d801ccbe9694ecd3c32a1a4bb606cb1d51f0d5c7bab52fb0550da4f04ad",
+      "hash": "0d5834f1f4fa6d7aba512cb332255106060db573556c4973ce8dac801fd1ccaf",
+      "chunks": [
+        {
+          "chunkId": "97bfab40a10f2ad043bd6584009a11e49d7030284de9b2ca26244ef85a92016c",
+          "hash": "b3f6517c1605b5e0e75af0ea4f53f55f69e905cc98be4249ac84efaf41bfed13"
+        }
+      ]
+    },
+    {
+      "id": "ev:6.174.74-81",
+      "documentId": "gu-zhen-ren-main/v6/c174",
+      "volume": 6,
+      "fileNumber": 174,
+      "headingNumber": 174,
+      "title": "第一百七十四节：建设道脉",
+      "path": "data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第174章.txt",
+      "startByte": 6478,
+      "endByte": 7365,
+      "lineStart": 74,
+      "lineEnd": 81,
+      "fileHash": "cac2974b0d8e6403f2cd03e3ec2343227fa895aa7d73115c0275b0dc95baf5cb",
+      "hash": "52860753139211a4cf127e21fa5b641610d66750f5284e747fe3277f7a03caa6",
+      "chunks": [
+        {
+          "chunkId": "10b3c58f84fad11498ece329b783cf37cad34a8defe880fd65cda4478b637cd9",
+          "hash": "0a43597fc16267bc0de32fc1c0ea557428aa80076b1698edb443f541a5e725cb"
+        }
+      ]
+    },
+    {
+      "id": "ev:3.7.77-85",
+      "documentId": "gu-zhen-ren-main/v3/c7",
+      "volume": 3,
+      "fileNumber": 7,
+      "headingNumber": 7,
+      "title": "第七节：我喜欢你的恐惧",
+      "path": "data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第7章.txt",
+      "startByte": 8911,
+      "endByte": 9838,
+      "lineStart": 77,
+      "lineEnd": 85,
+      "fileHash": "214e40265c3e5599934ff5ddcfa40a4ba31ecf4947c2d8a54dea6764b2cbebef",
+      "hash": "f70e3645a06f0c5813b1b1cbddb3c7f06bc404ae8d8216950b6a066069d63b10",
+      "chunks": [
+        {
+          "chunkId": "21c9ed52dedce3cef82defede8c6b616b4177ba6acd39b1f507652f3b12cdf48",
+          "hash": "65093a16df55a4e009730b0504d81fa0a134dae11ee9b51a83e2e09547f6c025"
+        }
+      ]
+    },
+    {
+      "id": "ev:3.17.80-86",
+      "documentId": "gu-zhen-ren-main/v3/c17",
+      "volume": 3,
+      "fileNumber": 17,
+      "headingNumber": 17,
+      "title": "第十七节：幽魂魔尊",
+      "path": "data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第17章.txt",
+      "startByte": 9010,
+      "endByte": 9899,
+      "lineStart": 80,
+      "lineEnd": 86,
+      "fileHash": "4258a308982ceb7ab2b33786cb5520e57d445373aaec63a4e9580ce6828569ef",
+      "hash": "b26a27c703d3bebc0235f1e38388dd3edaff42ae2751ad1f0e38203d27ee6b16",
+      "chunks": [
+        {
+          "chunkId": "dcaf5dfd8f4d2e684942627f0c284b83e365c8329c41566f0b50d0bb46440de8",
+          "hash": "05f31d666c3b1eac219029127f56bd779fe5ed0af7f4b2dadac1e4b904f4647f"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.30.69-71",
+      "documentId": "gu-zhen-ren-main/v5/c30",
+      "volume": 5,
+      "fileNumber": 30,
+      "headingNumber": 30,
+      "title": "第三十节：三道无上真传",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第30章.txt",
+      "startByte": 8771,
+      "endByte": 9296,
+      "lineStart": 69,
+      "lineEnd": 71,
+      "fileHash": "5081907400c868e4c3a84ad62c9caac275e122297ba389c159b36c1634294117",
+      "hash": "5cc7293c3eb0789164cc189db467a5fe3b63fe0aa2d942f3685157a54173df98",
+      "chunks": [
+        {
+          "chunkId": "a9f783ea5ca286b196093d525adaafb475685da9311ca90f891d304f2d71a6fe",
+          "hash": "1333201d53ddb67b3b49bd80a936d05a0b4478aa5aa9d43f9c051f49f22e619f"
+        }
+      ]
+    },
+    {
+      "id": "ev:4.211.47-48",
+      "documentId": "gu-zhen-ren-main/v4/c211",
+      "volume": 4,
+      "fileNumber": 211,
+      "headingNumber": 212,
+      "title": "第二百一十二节：自然炼蛊法",
+      "path": "data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第211章.txt",
+      "startByte": 5542,
+      "endByte": 6027,
+      "lineStart": 47,
+      "lineEnd": 48,
+      "fileHash": "f2e6b5b3145d31a0d46c7a955a3c76bd73440d02045c8af6eda9cbcf78928c9b",
+      "hash": "bcc2fa0920a1b2c62f28db9fcd088f7156bac5fbbc7398c45b5ee2dac1d8e283",
+      "chunks": [
+        {
+          "chunkId": "762fda15a6b49f8c0e0997795a009e2411ccecb2ddba3615f8e957c45b0bf5f4",
+          "hash": "7c17a3c93201921e9ad9d3695ec219d4e0b513d4decf5d5e05aa8fe6014aa9ba"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.565.14",
+      "documentId": "gu-zhen-ren-main/v5/c565",
+      "volume": 5,
+      "fileNumber": 565,
+      "headingNumber": 568,
+      "title": "第五百六十八节：雪晶阵",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第565章.txt",
+      "startByte": 1540,
+      "endByte": 1727,
+      "lineStart": 14,
+      "lineEnd": 14,
+      "fileHash": "eb670fb45b982fd4d954015f2007848a8f1506114df7e7207d7a4f3b58c80d01",
+      "hash": "25c3cc2d4b3a2a1f88be05f1f02cd3d80cb0e08bd6f1988b3382a2eee654a67e",
+      "chunks": [
+        {
+          "chunkId": "ae15fa531d613a826c10e9d31e69f7e924a83acfe281305bbebbc639d1874bc8",
+          "hash": "3a24915402aabe6be6f828b1bbdcd7c9a83cfad4ca2cad2273f4c314200882ad"
+        }
+      ]
+    },
+    {
+      "id": "ev:4.321.11-21",
+      "documentId": "gu-zhen-ren-main/v4/c321",
+      "volume": 4,
+      "fileNumber": 321,
+      "headingNumber": 322,
+      "title": "第三百二十二节：再重生鬼脸红莲！",
+      "path": "data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第321章.txt",
+      "startByte": 841,
+      "endByte": 1728,
+      "lineStart": 11,
+      "lineEnd": 21,
+      "fileHash": "05ae40bce2eb2ce5283e950b59051ff5cb8c70d7886cf8ea2fbdbd648393a3b0",
+      "hash": "d435e805c1aced79a5386f9153d04b4b59bbcf365157824a3fde2d3267078cf5",
+      "chunks": [
+        {
+          "chunkId": "1440ce19e6e4914a0bead0cd63bae28c6759f42acd49e7b4ebc65e2a735225bc",
+          "hash": "72aeacfb3e02fd1de96acf1a14de88b6df08f1ceb5d9fe69bd55aa202329ee17"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.459.43-51",
+      "documentId": "gu-zhen-ren-main/v5/c459",
+      "volume": 5,
+      "fileNumber": 459,
+      "headingNumber": 461,
+      "title": "第四百六十一节：一抹微笑",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第459章.txt",
+      "startByte": 4041,
+      "endByte": 5007,
+      "lineStart": 43,
+      "lineEnd": 51,
+      "fileHash": "b3e41316c90260befdf017a132b05eeac2d4f438bf041f76e9f2e00168fb70c6",
+      "hash": "ac93741899a80680ba23262398008249ff39fff56d8566278eb092058358a18c",
+      "chunks": [
+        {
+          "chunkId": "c2ead7e86e538b2586f78868f0faf9d1745a138b748b3004b5795388d3d11b96",
+          "hash": "36b20c5ab20d8fb92099543f32c8105998cb1fcfeb5c6ad45bc1ad331c779b79"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.459.54-61",
+      "documentId": "gu-zhen-ren-main/v5/c459",
+      "volume": 5,
+      "fileNumber": 459,
+      "headingNumber": 461,
+      "title": "第四百六十一节：一抹微笑",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第459章.txt",
+      "startByte": 5192,
+      "endByte": 6052,
+      "lineStart": 54,
+      "lineEnd": 61,
+      "fileHash": "b3e41316c90260befdf017a132b05eeac2d4f438bf041f76e9f2e00168fb70c6",
+      "hash": "d21f6b4e0c6149091e519ce7753afdd1f3b6007d1b65e31edb7d6d75575a35c3",
+      "chunks": [
+        {
+          "chunkId": "c2ead7e86e538b2586f78868f0faf9d1745a138b748b3004b5795388d3d11b96",
+          "hash": "36b20c5ab20d8fb92099543f32c8105998cb1fcfeb5c6ad45bc1ad331c779b79"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.943.114-117",
+      "documentId": "gu-zhen-ren-main/v5/c943",
+      "volume": 5,
+      "fileNumber": 943,
+      "headingNumber": 949,
+      "title": "第九百四十九节：红莲之死",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第943章.txt",
+      "startByte": 10070,
+      "endByte": 10806,
+      "lineStart": 114,
+      "lineEnd": 117,
+      "fileHash": "8b27f59d11aa9528a877461cc083ad9dd73023c48117b6a47490d39b8576d2f4",
+      "hash": "a78d36a8f4d50df31e4d22232135fa56105c4946d1c160176ba5b483f277bda3",
+      "chunks": [
+        {
+          "chunkId": "c53b86b174028a0ec6cca8d779681d556e2859032d7b7b6c5aef01bee7b54f77",
+          "hash": "b81029aab6af8dcb4647d329f295975ba6a63f5ea95fca8dbe8eb8665abe68d1"
+        }
+      ]
+    },
+    {
+      "id": "ev:6.313.46-52",
+      "documentId": "gu-zhen-ren-main/v6/c313",
+      "volume": 6,
+      "fileNumber": 313,
+      "headingNumber": 313,
+      "title": "第三百一十三节：三尊气运反扑",
+      "path": "data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第313章.txt",
+      "startByte": 4203,
+      "endByte": 5158,
+      "lineStart": 46,
+      "lineEnd": 52,
+      "fileHash": "96b3c10ab8433775535347825525fb0abacda542c3063855f9fe19fc00b60481",
+      "hash": "ce66f6bedb376de1a284fc1fc6b67d3a10afc8f51629386a16dc1ecc49d67c0d",
+      "chunks": [
+        {
+          "chunkId": "46be06a11ecfc19d43f3615cd970ab0f2611cf55b75fc2443acdd61b734b3a1c",
+          "hash": "0a83fc72fe248dcdc8e8aa148a720f0447a184fc36697d9bab64a965d1483184"
+        }
+      ]
+    },
+    {
+      "id": "ev:6.12.33-36",
+      "documentId": "gu-zhen-ren-main/v6/c12",
+      "volume": 6,
+      "fileNumber": 12,
+      "headingNumber": 12,
+      "title": "第十二节：人道改运",
+      "path": "data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第12章.txt",
+      "startByte": 3641,
+      "endByte": 4026,
+      "lineStart": 33,
+      "lineEnd": 36,
+      "fileHash": "ec8ccf74ec9bb37776034fe22d61f54dd3ce5554fd3fe05459b90e8e6e5e7ea2",
+      "hash": "48518b074e79716e6fa610a9e7730fa5d90df37a9b049455fe4d3b55bc15eb8f",
+      "chunks": [
+        {
+          "chunkId": "7a3dbb5977ead03e7c38e15f093b9dbacc63f9dd6341fb3be06090a6e1f69fe8",
+          "hash": "f9b223e30a10f27259857877800135eed5effe2a05ea84c67fbca6d2b64c8218"
+        }
+      ]
+    },
+    {
+      "id": "ev:4.32.61-63",
+      "documentId": "gu-zhen-ren-main/v4/c32",
+      "volume": 4,
+      "fileNumber": 32,
+      "headingNumber": 32,
+      "title": "第三十二节：九龙护棺运",
+      "path": "data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第32章.txt",
+      "startByte": 7719,
+      "endByte": 8151,
+      "lineStart": 61,
+      "lineEnd": 63,
+      "fileHash": "ae98e49e9bd439a1950a8af72b3699d2bf13bf394a2a47ac8bcf8ef605fecfb9",
+      "hash": "6b6abd374c432f98ac275acd1ffd69763694e019b9f8553bd2f45f8f4e209899",
+      "chunks": [
+        {
+          "chunkId": "5e671ab0981bca97fcf9208a1c2224063182aaab324dcc9a0bbee568b81b9092",
+          "hash": "3bceafbe3a57bddd3ec7b7fb0d530cba851962970a3bb2784b148555eabcf6f0"
+        }
+      ]
+    },
+    {
+      "id": "ev:5.420.62-69",
+      "documentId": "gu-zhen-ren-main/v5/c420",
+      "volume": 5,
+      "fileNumber": 420,
+      "headingNumber": 422,
+      "title": "第四百二十二节：雪莲花精",
+      "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第420章.txt",
+      "startByte": 6100,
+      "endByte": 6870,
+      "lineStart": 62,
+      "lineEnd": 69,
+      "fileHash": "2841b1d878ed36e885abaab656e6cd87175860ff0c09d2cc77bc4f1184732f0e",
+      "hash": "f466196dd1166058fdff8d51f36c0105c86f0e57f18478b966cc8ab9045cd26f",
+      "chunks": [
+        {
+          "chunkId": "e9991f38b8a9d2ed41babcaa4a831147d7da4aaa61ff11ca1ebcef57bb2b8892",
+          "hash": "dba4e03a0ed7940a4098861169377a573e2daad91968b0bd658dc922475f4432"
+        }
+      ]
+    }
+  ]
+}

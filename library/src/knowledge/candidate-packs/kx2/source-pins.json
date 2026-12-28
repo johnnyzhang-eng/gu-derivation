@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "archives": {
+    "kx1-20261211": {
+      "name": "knowledge-expansion-01-review.zip",
+      "sha256": "fff48afcd4b61b5952a6013fca26f68f6474ef6717b4dc175bcb1a7d1e4a7c9d",
+      "verifiedFiles": 8,
+      "manifestHash": "938374df386c360028e5ecb4b6a06149a2e8494f648f6bb2c283bb41d5f62a04"
+    },
+    "kx2-20261211": {
+      "name": "knowledge-expansion-02-review.zip",
+      "sha256": "2f6749719e1879b6e456567dc4d40f30f2cadf6296308933e1a4744d090f60af",
+      "verifiedFiles": 15,
+      "manifestHash": "ca1ac8399c306a4c8ae527ca77e2a1686346e4ebc403d08e93867795970e8d44"
+    }
+  },
+  "files": {
+    "baseline/candidates.json": "5eab8073364d41922e0e22f5d0cec19fb6048dfd52501a91758079eccef4ac43",
+    "baseline/evidence.json": "0db9aa2f3ab9425b7aa519da2b27c7d21fe3309595242d655fcf29b8af0da6a8",
+    "baseline/issues.json": "502462e71bb7123adbaec4c1ab37cb9cfefc9b748b64d787792dee66ecfce389",
+    "candidates.json": "436c659703a2d2f264782099c58758cf12b6e4b096773441af4e03736609eba5",
+    "evidence.json": "8d552cb2e1bc07a496d0e450f2aaef21bd53c7c62bcd2baafba4cbfe444f1475",
+    "issues.json": "0982babaa2b0ca443ca33088c3feb971d162a1b13b77b4244cbbbe1a499d8356",
+    "interpretations.json": "25ec82ecdb6aa0e4be246e18a63af98415e1a0b44c796f75388edc4e524d919e",
+    "review.mjs": "66fee586abfb5cd30a92725df76543a2297174f01399ff973c77de859c9d56ef",
+    "validate.mjs": "c31755b4db8e14f5929f0c00ccd6f1f2606d4a66f12a173bb564ed7754a5b79b",
+    "review.test.mjs": "d629606d1dd0e983bac2d4f23b8237f67cf6d22c135b345e1ca94061f1583c08"
+  }
+}
