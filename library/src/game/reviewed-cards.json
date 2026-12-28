@@ -1,0 +1,1461 @@
+{
+  "sourceSha256": "d8c3c013ced96269dfb01c5dc933c3ae7964d633e15ff3b07de4b985a2d2fd72",
+  "cards": [
+    {
+      "id": "QM-01",
+      "title": "开窍与希望蛊",
+      "class": "A",
+      "statement": "希望蛊光流汇入体内，光团积累后开窍；这是所述开窍场景，不等于所有开窍法都相同。",
+      "conditions": [
+        "青茅山所述开窍场景",
+        "符合场景参与资格"
+      ],
+      "exceptions": [
+        "其他开窍手段另登记，不能由此排除"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c5",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第5章.txt",
+          "title": "第五节：人祖三蛊，希望开窍",
+          "fileNumber": 5,
+          "headingNumber": 5,
+          "line": 37,
+          "startByte": 4542,
+          "endByte": 4620,
+          "fileHash": "13cdc31630349a29d33253e774356763cd2640b516960b04b19d0cdbc52fb6b4",
+          "hash": "4a4c1801545251c7531c6fdc4378b76fb72400e2851f23b15ca9cfba2048c511",
+          "chunkId": "587be6db20ba6560ad6797a0504bd81c8914ae48073139dc25939504080be2fe"
+        },
+        {
+          "documentId": "gu-zhen-ren-main/v1/c5",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第5章.txt",
+          "title": "第五节：人祖三蛊，希望开窍",
+          "fileNumber": 5,
+          "headingNumber": 5,
+          "line": 56,
+          "startByte": 6481,
+          "endByte": 6505,
+          "fileHash": "13cdc31630349a29d33253e774356763cd2640b516960b04b19d0cdbc52fb6b4",
+          "hash": "2fe0ce6b03b5dde26af7be8dd4644735e52b1b5c7776c2331d9cc8dabf2f7665",
+          "chunkId": "1197f36487f0480672990889264badc052a2ab957d5425967171551203bf599c"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "创建空窍，不自动推进成其他境界",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-02",
+      "title": "常规资质四等",
+      "class": "A",
+      "statement": "通常分甲、乙、丙、丁；不是所有人都有修行资质。",
+      "conditions": [
+        "普通资质口径"
+      ],
+      "exceptions": [
+        "特殊体质/改变资质机制独立处理"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c4",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第4章.txt",
+          "title": "第四节：古月方源！",
+          "fileNumber": 4,
+          "headingNumber": 4,
+          "line": 48,
+          "startByte": 5525,
+          "endByte": 5579,
+          "fileHash": "640a401472ecc9b0ecf92f6c11831d5d2600aea77d9bf5a772955040b2c9af52",
+          "hash": "75040037ba5007da95f2911b4b67e1804de57d4fe1d0238f378e60c1ecf6d2f3",
+          "chunkId": "861e0ff7b5481f16e0853c18c6000fa87b468380b50b25dffb12e35e134ca1e1"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "验证资质标签，未知阈值不编造",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-03",
+      "title": "方源早期资质样本",
+      "class": "A",
+      "statement": "当时四成四、丙等；不能写成重生角色一律此值。",
+      "conditions": [
+        "原著该时点方源"
+      ],
+      "exceptions": [
+        "不作为所有随机/自定义主角默认值"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c6",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第6章.txt",
+          "title": "第六节：未来的路，会很精彩",
+          "fileNumber": 6,
+          "headingNumber": 6,
+          "line": 9,
+          "startByte": 722,
+          "endByte": 815,
+          "fileHash": "862e7194b2bf7bc0c1a74584fdf7eb3a3fb7a8aa8847c2a717a87f7061c2b818",
+          "hash": "2de26268ad2599f0dcb2ebc7e46a42821b0f384e803430bff0016ab3c0fbaff3",
+          "chunkId": "67ecca0fe5a3257337d75999022d804d519dfd80b4cd0895e48d068a2725f4ba"
+        }
+      ],
+      "parameters": {
+        "sampleFraction": "0.44",
+        "sampleGrade": "丙"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "提供可选原著样本",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "scoped_canon_sample"
+    },
+    {
+      "id": "QM-04",
+      "title": "表现不等于资质",
+      "class": "A",
+      "statement": "聪颖等表现不能反推资质必高，需测试。",
+      "conditions": [
+        "资质未被合法鉴定"
+      ],
+      "exceptions": [
+        "测试和伪装也须检查来源"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c6",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第6章.txt",
+          "title": "第六节：未来的路，会很精彩",
+          "line": 32,
+          "startByte": 2563,
+          "endByte": 2806,
+          "fileHash": "862e7194b2bf7bc0c1a74584fdf7eb3a3fb7a8aa8847c2a717a87f7061c2b818",
+          "hash": "e949991db1748d8518ce3ad0fba6dd52a5f6190d39ad3bfb70c556317afaedb6"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "显示未知/传闻，不由文采给甲等",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-05",
+      "title": "空窍光膜与元海",
+      "class": "A",
+      "statement": "希望蛊炸裂凝成光膜支撑空窍，内部为元海。",
+      "conditions": [
+        "所述早期凡人空窍"
+      ],
+      "exceptions": [
+        "不同阶段窍壁形态须扩展规则"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c6",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第6章.txt",
+          "title": "第六节：未来的路，会很精彩",
+          "fileNumber": 6,
+          "headingNumber": 6,
+          "line": 5,
+          "startByte": 433,
+          "endByte": 508,
+          "fileHash": "862e7194b2bf7bc0c1a74584fdf7eb3a3fb7a8aa8847c2a717a87f7061c2b818",
+          "hash": "408b5f357f6b23d2e7e6eeda727da6972b16406266db8dcfb06a974b61f18bd2",
+          "chunkId": "67ecca0fe5a3257337d75999022d804d519dfd80b4cd0895e48d068a2725f4ba"
+        },
+        {
+          "documentId": "gu-zhen-ren-main/v1/c6",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第6章.txt",
+          "title": "第六节：未来的路，会很精彩",
+          "fileNumber": 6,
+          "headingNumber": 6,
+          "line": 6,
+          "startByte": 509,
+          "endByte": 551,
+          "fileHash": "862e7194b2bf7bc0c1a74584fdf7eb3a3fb7a8aa8847c2a717a87f7061c2b818",
+          "hash": "623538a6d1b91a1eb80de757a532ad2c74026ce45491b82adf7e6f0dd29353bc",
+          "chunkId": "67ecca0fe5a3257337d75999022d804d519dfd80b4cd0895e48d068a2725f4ba"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "记录空窍与真元域",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-06",
+      "title": "初期境界真元类型",
+      "class": "A",
+      "statement": "一转青铜、二转赤铁、三转白银。",
+      "conditions": [
+        "一至三转通常真元"
+      ],
+      "exceptions": [
+        "小境界品质和特殊手段另判"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c22",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第22章.txt",
+          "title": "第二十二节：月刃飞舞",
+          "fileNumber": 22,
+          "headingNumber": 22,
+          "line": 18,
+          "startByte": 2342,
+          "endByte": 2462,
+          "fileHash": "2c140e8f4005aabc0c97606620c159a19f596e6139250f2f6e67bfacd7b79c19",
+          "hash": "37e96db9901aa9a3ad815254d4b5848ebfaac16229af1015e242d155a0d69317",
+          "chunkId": "3e52085a4d1ac9ebf731fbf11b93c6bf3921b3ac5df6e41b7dd122f25296cdae"
+        }
+      ],
+      "parameters": {
+        "1": "青铜",
+        "2": "赤铁",
+        "3": "白银"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "校验真元品质，不混用仙元",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "scoped_canon_sample"
+    },
+    {
+      "id": "QM-07",
+      "title": "自然恢复的有限样本",
+      "class": "A",
+      "statement": "该段丙等方源约每小时四分，六小时二成四；不能外推所有资质、境界。",
+      "conditions": [
+        "第十节该丙等方源状态"
+      ],
+      "exceptions": [
+        "其他资质/境界速率未由此确定",
+        "一成/四分按空窍容量计量是本版解释口径，字段不得冒充原文明确的统一计算公式"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c10",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第10章.txt",
+          "title": "第十节：天有不测风云，炼蛊别具艰辛",
+          "fileNumber": 10,
+          "headingNumber": 10,
+          "line": 47,
+          "startByte": 5617,
+          "endByte": 5827,
+          "fileHash": "fee2c2304e5e59262acb73bb3d45c147e1522e182c23969c615f98b8522e4909",
+          "hash": "0701170ad88e1c47a282bb5c20a44bcac2f0750f1df836cc33f23429db5488bd",
+          "chunkId": "778ff5f06f4f592eab66e9fd8a2db2eef371513fbd09d5c3a7cc28428a6b2a36"
+        }
+      ],
+      "parameters": {
+        "samplePerGameHour": "0.04",
+        "rounding": "未定"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "恢复不超过角色容量",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "B: fractional denominator interpreted as aperture capacity; calibrate separately"
+    },
+    {
+      "id": "QM-08",
+      "title": "元石补充",
+      "class": "A",
+      "statement": "可汲取元石中的自然元力；不是凭空补满。",
+      "conditions": [
+        "拥有元石及可吸收条件"
+      ],
+      "exceptions": [
+        "精确换算率不能由本卡统一设定"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c10",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第10章.txt",
+          "title": "第十节：天有不测风云，炼蛊别具艰辛",
+          "fileNumber": 10,
+          "headingNumber": 10,
+          "line": 48,
+          "startByte": 5828,
+          "endByte": 5891,
+          "fileHash": "fee2c2304e5e59262acb73bb3d45c147e1522e182c23969c615f98b8522e4909",
+          "hash": "bb6ea01e7017e844c11e4ef9738bbbbfa1d212858eb20932badfdf55cc45fdc5",
+          "chunkId": "778ff5f06f4f592eab66e9fd8a2db2eef371513fbd09d5c3a7cc28428a6b2a36"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "消耗持有资源后恢复",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-09",
+      "title": "元石双重用途",
+      "class": "A",
+      "statement": "元石兼具货币与修行资源属性。",
+      "conditions": [
+        "所述凡人经济环境"
+      ],
+      "exceptions": [
+        "特殊时代/货币机制另设"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c8",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第8章.txt",
+          "title": "第八节：物是人非",
+          "fileNumber": 8,
+          "headingNumber": 8,
+          "line": 34,
+          "startByte": 3864,
+          "endByte": 4032,
+          "fileHash": "110c7991db7fe11d94eb2b297fdbec320f599d0b2d816c9596a91ba853e533f4",
+          "hash": "c6455b50eac9f7fafdc10034a822477971b6773d87ffe21e97cf4efdfb47b2e2",
+          "chunkId": "cf8605ceaaf0227e88276929ee5163efbec8594a18e3759477f75eda0bfe7893"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "库存与交易使用同一资产",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-10",
+      "title": "本命蛊损毁后果",
+      "class": "A",
+      "statement": "第一只为本命蛊，性命交修；灭亡会令蛊师重创，不能推成任何蛊毁就必死。",
+      "conditions": [
+        "该蛊为本命蛊"
+      ],
+      "exceptions": [
+        "不等同所有蛊损毁都必死"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c8",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第8章.txt",
+          "title": "第八节：物是人非",
+          "fileNumber": 8,
+          "headingNumber": 8,
+          "line": 16,
+          "startByte": 1512,
+          "endByte": 1647,
+          "fileHash": "110c7991db7fe11d94eb2b297fdbec320f599d0b2d816c9596a91ba853e533f4",
+          "hash": "4d7ef9e804b51c83159cca894f1e6641545ddc73ab8a2e248f9c5a3167db75ef",
+          "chunkId": "f228f3bdda30d8d2ed5c56a378336ee1b6d6c11c63fa2a48bc157b516319e3a0"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "登记本命绑定与重创后果",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-11",
+      "title": "炼化意志抵抗",
+      "class": "A",
+      "statement": "蛊是生灵，有自身意志；炼化抹去意志，因而反抗。",
+      "conditions": [
+        "需要炼化的蛊",
+        "当前能力允许尝试"
+      ],
+      "exceptions": [
+        "有主/特殊气息等额外条件须另查"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c10",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第10章.txt",
+          "title": "第十节：天有不测风云，炼蛊别具艰辛",
+          "fileNumber": 10,
+          "headingNumber": 10,
+          "line": 27,
+          "startByte": 2921,
+          "endByte": 3161,
+          "fileHash": "fee2c2304e5e59262acb73bb3d45c147e1522e182c23969c615f98b8522e4909",
+          "hash": "d2939cb51edfa3590550c4ee9d65f9dbef94df448e6ec25f6b7dd792b427d8df",
+          "chunkId": "e0d97dba299c937f9789ae4a6d12c869a22f33cdc7834f158c48804a312c8fef"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "投入资源并允许失败/反噬",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-12",
+      "title": "炼化成本不是常数",
+      "class": "A",
+      "statement": "第11节估计意志不顽强五块，顽固则至少八块；是该人物当时估计，不是普适成功率公式。",
+      "conditions": [
+        "方源当时估计"
+      ],
+      "exceptions": [
+        "五块/至少八块不是全局炼化价目表"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c11",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第11章.txt",
+          "title": "第十一节：不过是色诱罢了",
+          "fileNumber": 11,
+          "headingNumber": 11,
+          "line": 63,
+          "startByte": 7403,
+          "endByte": 7607,
+          "fileHash": "5bfccced75dac4a2c48628c767f950e93ad7596bc76b144bdc5c15544616da94",
+          "hash": "fa79f03eba0612cbcd2239d27493957daa2a0d3847d3993b6f0d32e0cd4d77be",
+          "chunkId": "8463fb4c5923ba6164ed496c024285681e119decd7c11d52f3e79388eb59a322"
+        }
+      ],
+      "parameters": {
+        "sampleWeakWill": 5,
+        "sampleStrongWillMinimum": 8,
+        "unit": "元石"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "先形成可见估计，真实结算记录版本",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "scoped_canon_sample"
+    },
+    {
+      "id": "QM-13",
+      "title": "月光蛊基础喂养",
+      "class": "A",
+      "statement": "该场景每天早晚两顿，每顿两片月兰花瓣。",
+      "conditions": [
+        "第23节的月光蛊"
+      ],
+      "exceptions": [
+        "知心草配餐可变更花瓣量"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c23",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt",
+          "title": "第二十三节：养蛊就像养情妇",
+          "fileNumber": 23,
+          "headingNumber": 23,
+          "line": 36,
+          "startByte": 3512,
+          "endByte": 3800,
+          "fileHash": "cab51d9e6b0df057e385d2d25d89f8b90a745eeb362e73ba63e302ccbc0b407b",
+          "hash": "1f25e76a79a059bd388fd0db9b3eba7c9497a27e4ed5e2b123efb0f9c74607ea",
+          "chunkId": "c835b12d4143ee2cb0903c0f7edd905a2e4493c233811061ea2b0044d97deed1"
+        }
+      ],
+      "parameters": {
+        "mealsPerDay": 2,
+        "petalsPerMeal": 2
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "生成早晚喂养计划，扣实际库存",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "scoped_canon_sample"
+    },
+    {
+      "id": "QM-14",
+      "title": "酒虫与青竹酒",
+      "class": "A",
+      "statement": "该场景一坛供四天；坛容量未据此统一成体积单位。",
+      "conditions": [
+        "该场景酒虫、青竹酒坛"
+      ],
+      "exceptions": [
+        "坛体积未知，不能统一所有酒"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c23",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt",
+          "title": "第二十三节：养蛊就像养情妇",
+          "fileNumber": 23,
+          "headingNumber": 23,
+          "line": 36,
+          "startByte": 3512,
+          "endByte": 3800,
+          "fileHash": "cab51d9e6b0df057e385d2d25d89f8b90a745eeb362e73ba63e302ccbc0b407b",
+          "hash": "1f25e76a79a059bd388fd0db9b3eba7c9497a27e4ed5e2b123efb0f9c74607ea",
+          "chunkId": "c835b12d4143ee2cb0903c0f7edd905a2e4493c233811061ea2b0044d97deed1"
+        }
+      ],
+      "parameters": {
+        "daysPerJar": 4
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "登记饮酒周期和欠喂后果待规则",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "scoped_canon_sample"
+    },
+    {
+      "id": "QM-15",
+      "title": "知心草辅助食料",
+      "class": "A",
+      "statement": "掺一根知心草后，每顿一片花瓣即可；不能忽略辅助食料本身的消耗。",
+      "conditions": [
+        "每顿一根知心草配餐"
+      ],
+      "exceptions": [
+        "不可只减花瓣而不扣知心草"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c39",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第39章.txt",
+          "title": "第三十九节：蛤蟆商队",
+          "fileNumber": 39,
+          "headingNumber": 39,
+          "line": 57,
+          "startByte": 6761,
+          "endByte": 6914,
+          "fileHash": "085d706c15673a719e07530aa4922df1658191533382d935bdc4ff3528e8ab6e",
+          "hash": "b6e9cddab71368d890736dbbc2988d2765077625d9374404f83fb09a29d4d1f5",
+          "chunkId": "d24f0c69bcaf12d039a56203da06a0e13bfe2de98b72db9c086afa77f0901909"
+        }
+      ],
+      "parameters": {
+        "petalsPerMeal": 1,
+        "grassPerMeal": 1
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "配方替换同时扣两类资产",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "scoped_canon_sample"
+    },
+    {
+      "id": "QM-16",
+      "title": "酒虫凝练真元",
+      "class": "A",
+      "statement": "早期酒虫能把一转真元品质提升一个小境界；不是无成本提升角色大境界。",
+      "conditions": [
+        "第29节早期酒虫场景"
+      ],
+      "exceptions": [
+        "高阶适用范围/上限不可从这一句外推"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c29",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第29章.txt",
+          "title": "第二十九节：不择手段",
+          "line": 27,
+          "startByte": 2735,
+          "endByte": 2882,
+          "fileHash": "dc01b091516515db9a304c91277bafb5289dde61586efde73d39600d7e420a5d",
+          "hash": "bf34c20cd19300227ca07ee8385216bbe352bfb3191d3fca38134994107ba9eb"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "提供受约束凝练动作",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-17",
+      "title": "月刃有效距离",
+      "class": "A",
+      "statement": "第24节解释有效距离十米；不得把三转家老示范中的飞行消散距离当新人有效射程。",
+      "conditions": [
+        "第24节初学场景"
+      ],
+      "exceptions": [
+        "三转示范飞行距离不等于该有效距离"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c24",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第24章.txt",
+          "title": "第二十四节：近战蛊师",
+          "fileNumber": 24,
+          "headingNumber": 24,
+          "line": 39,
+          "startByte": 4778,
+          "endByte": 4910,
+          "fileHash": "9ce84f1602faca2bff9cb605c5e05b56bb1507501b33dd30a18e567dc22b2a0a",
+          "hash": "98a5b78b7ea535936c338c846c5c728877734e26a1982f29105994261a75f849",
+          "chunkId": "d358532d609bc4d5e4fed5be11fe583a4a5790299301020979dde0b7fa5523d0"
+        }
+      ],
+      "parameters": {
+        "effectiveMetres": 10
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "规则考虑距离，命中率另判",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "scoped_canon_sample"
+    },
+    {
+      "id": "QM-18",
+      "title": "月刃真元消耗样本",
+      "class": "A",
+      "statement": "该课一转学员每记一成；百分比口径需显式说明为原文场景参数，不泛化高阶。",
+      "conditions": [
+        "第22节一转学员口径"
+      ],
+      "exceptions": [
+        "百分比需声明分母，不套到所有境界",
+        "一成/四分按空窍容量计量是本版解释口径，字段不得冒充原文明确的统一计算公式"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c22",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第22章.txt",
+          "title": "第二十二节：月刃飞舞",
+          "fileNumber": 22,
+          "headingNumber": 22,
+          "line": 78,
+          "startByte": 9902,
+          "endByte": 9971,
+          "fileHash": "2c140e8f4005aabc0c97606620c159a19f596e6139250f2f6e67bfacd7b79c19",
+          "hash": "5fa07872d6b26d382270e878ed1f4ef8b5df195e2c58f6830c5ba72c06499c89",
+          "chunkId": "6dc550e1de6e26e574860482ed99f38ae2f757c639d2f4aef70cdfefbc3eeafd"
+        }
+      ],
+      "parameters": {
+        "fractionOfApertureCapacity": "0.10"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "不足资源时不可凭叙事发射",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "B: fractional denominator interpreted as aperture capacity; calibrate separately"
+    },
+    {
+      "id": "QM-19",
+      "title": "学堂学习",
+      "class": "A",
+      "statement": "学堂示范、实践及单独辅导；不意味着所有角色自动掌握。",
+      "conditions": [
+        "有入学/授课/观察资格"
+      ],
+      "exceptions": [
+        "示范不等于人人立刻熟练"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c22",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第22章.txt",
+          "title": "第二十二节：月刃飞舞",
+          "fileNumber": 22,
+          "headingNumber": 22,
+          "line": 53,
+          "startByte": 6730,
+          "endByte": 6775,
+          "fileHash": "2c140e8f4005aabc0c97606620c159a19f596e6139250f2f6e67bfacd7b79c19",
+          "hash": "16dd5a35716605e16bd0b977d1f05b91e01f1218542c46f0c975ebcde58fcda1",
+          "chunkId": "0101b5d252828a3f17a77dd65f8746b52a2830581b6a27f45e913c223d109bea"
+        },
+        {
+          "documentId": "gu-zhen-ren-main/v1/c22",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第22章.txt",
+          "title": "第二十二节：月刃飞舞",
+          "fileNumber": 22,
+          "headingNumber": 22,
+          "line": 54,
+          "startByte": 6776,
+          "endByte": 6977,
+          "fileHash": "2c140e8f4005aabc0c97606620c159a19f596e6139250f2f6e67bfacd7b79c19",
+          "hash": "93431eaad4f78345dfdc501d583f2df7bfc2957d4aca13e53447b936a7bb5d88",
+          "chunkId": "0101b5d252828a3f17a77dd65f8746b52a2830581b6a27f45e913c223d109bea"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "产生有来源的知识/练习事件",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-20",
+      "title": "古月山寨灵泉",
+      "class": "A",
+      "statement": "地下溶洞灵泉产大量元石，是山寨根基。",
+      "conditions": [
+        "青茅山所述时期"
+      ],
+      "exceptions": [
+        "资源归属不是玩家天然可支配"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c4",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第4章.txt",
+          "title": "第四节：古月方源！",
+          "fileNumber": 4,
+          "headingNumber": 4,
+          "line": 10,
+          "startByte": 1080,
+          "endByte": 1371,
+          "fileHash": "640a401472ecc9b0ecf92f6c11831d5d2600aea77d9bf5a772955040b2c9af52",
+          "hash": "f63a55576a5c22160871abe92a1e49ff2829b7b9409b73da15cdb6d4a01bb4ec",
+          "chunkId": "3b76c9f5acfc32e954bc19f02fab11bf93a35c500a3402b11c0ffd00f965dfa5"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "地域资源点与势力归属",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-21",
+      "title": "三家竞争场景",
+      "class": "A",
+      "statement": "青茅山早期场景涉及古月、白家、熊家三家；不从相邻叙述推精确坐标。",
+      "conditions": [
+        "早期青茅山模板"
+      ],
+      "exceptions": [
+        "历史可改变，不给原著NPC剧情保护"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c1",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第1章.txt",
+          "title": "第一节：纵身亡魔心仍不悔",
+          "line": 52,
+          "startByte": 5238,
+          "endByte": 5361,
+          "fileHash": "fa2ad7d3965f5e8726d765771695b5a6ff45fa053415a40ecaa69a2e3b607689",
+          "hash": "f9e4ae53c50551c4c931acc3ea7898350d41e3770722ebb87126fb3c068c67a1"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "场景势力模板",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-22",
+      "title": "赤城伪装样本",
+      "class": "A",
+      "statement": "公开乙等是假象，真实丙等；有赤练作假和掩护，观察者未必知道。",
+      "conditions": [
+        "原著该人物/时点"
+      ],
+      "exceptions": [
+        "不会自动成为所有NPC认知"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c4",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第4章.txt",
+          "title": "第四节：古月方源！",
+          "fileNumber": 4,
+          "headingNumber": 4,
+          "line": 68,
+          "startByte": 7984,
+          "endByte": 8110,
+          "fileHash": "640a401472ecc9b0ecf92f6c11831d5d2600aea77d9bf5a772955040b2c9af52",
+          "hash": "f072a73cac4cffbb56fdc03f3de0ad493a67000054914b3436ef7dbbf6fb3f6c",
+          "chunkId": "e143e02a32fe1e16adae94828c981b24b7e5e6d0ce89974824d9fb186c20a92a"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "分开真相、公开值与信念",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-23",
+      "title": "前世记忆有边界",
+      "class": "A",
+      "statement": "不全记得；有模糊遗忘，记得的也受地点、开启时间、修为制约。",
+      "conditions": [
+        "具有重生记忆的人物"
+      ],
+      "exceptions": [
+        "自定义前世按已确认经历登记"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c2",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第2章.txt",
+          "title": "第二节：逆光阴五百年觉悟",
+          "fileNumber": 2,
+          "headingNumber": 2,
+          "line": 25,
+          "startByte": 2562,
+          "endByte": 2814,
+          "fileHash": "411e0912a1af8941030920469ea173408b0d94de10d387f5bbbd38c7b1afb3e9",
+          "hash": "0e5882ae825303820d363804add2876bc6496c76592773921a1295eb9ef95410",
+          "chunkId": "56437376709616b59035b8305af4c48b7eb665c9dd060c99dd4ef015b9dcb2ae"
+        },
+        {
+          "documentId": "gu-zhen-ren-main/v1/c2",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第2章.txt",
+          "title": "第二节：逆光阴五百年觉悟",
+          "fileNumber": 2,
+          "headingNumber": 2,
+          "line": 27,
+          "startByte": 3050,
+          "endByte": 3167,
+          "fileHash": "411e0912a1af8941030920469ea173408b0d94de10d387f5bbbd38c7b1afb3e9",
+          "hash": "c57b3a299efafe105201150003975592e7a6704372341128539012ad0f3b7150",
+          "chunkId": "56437376709616b59035b8305af4c48b7eb665c9dd060c99dd4ef015b9dcb2ae"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "不能把全书检索直接注入前世",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-24",
+      "title": "古月继承族规场景",
+      "class": "A",
+      "statement": "该族规称十六岁的长子有继承家产资格；过继及十五岁独立牵涉资格变化，不是全世界通用法律。",
+      "conditions": [
+        "原著第9节古月家族/该时期"
+      ],
+      "exceptions": [
+        "不自动给任意角色遗产、年龄或支脉身份"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c9",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第9章.txt",
+          "title": "第九节：渐行渐远",
+          "line": 31,
+          "startByte": 3738,
+          "endByte": 3837,
+          "fileHash": "fb1504e5173bb4e90e27014a7f403970572439822434396e8db30496b7656d9d",
+          "hash": "5004fa1f0b3ce4c525a6fd4b3587f057faef5b4132eebfbdcd64675afca209c0"
+        },
+        {
+          "documentId": "gu-zhen-ren-main/v1/c9",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第9章.txt",
+          "title": "第九节：渐行渐远",
+          "line": 34,
+          "startByte": 4017,
+          "endByte": 4203,
+          "fileHash": "fb1504e5173bb4e90e27014a7f403970572439822434396e8db30496b7656d9d",
+          "hash": "c85882cba69b21fb6364b42c1692ef1b9fa5499c93d4762c3d2b9a3fe2f020da"
+        }
+      ],
+      "parameters": {
+        "ageYears": 16
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "条件触发的财产/交涉情境",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "scoped_canon_sample"
+    },
+    {
+      "id": "QM-25",
+      "title": "喂养资产结算",
+      "class": "B",
+      "statement": "由食料消耗要求推导：喂养需消耗实际食料，库存不足不得凭空满足。",
+      "conditions": [
+        "已确认喂养方案"
+      ],
+      "exceptions": [
+        "具体过期/饥饿机制待证据"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c23",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt",
+          "title": "第二十三节：养蛊就像养情妇",
+          "fileNumber": 23,
+          "headingNumber": 23,
+          "line": 36,
+          "startByte": 3512,
+          "endByte": 3800,
+          "fileHash": "cab51d9e6b0df057e385d2d25d89f8b90a745eeb362e73ba63e302ccbc0b407b",
+          "hash": "1f25e76a79a059bd388fd0db9b3eba7c9497a27e4ed5e2b123efb0f9c74607ea",
+          "chunkId": "c835b12d4143ee2cb0903c0f7edd905a2e4493c233811061ea2b0044d97deed1"
+        },
+        {
+          "documentId": "gu-zhen-ren-main/v1/c39",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第39章.txt",
+          "title": "第三十九节：蛤蟆商队",
+          "fileNumber": 39,
+          "headingNumber": 39,
+          "line": 57,
+          "startByte": 6761,
+          "endByte": 6914,
+          "fileHash": "085d706c15673a719e07530aa4922df1658191533382d935bdc4ff3528e8ab6e",
+          "hash": "b6e9cddab71368d890736dbbc2988d2765077625d9374404f83fb09a29d4d1f5",
+          "chunkId": "d24f0c69bcaf12d039a56203da06a0e13bfe2de98b72db9c086afa77f0901909"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "形成受校验资产effect",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-26",
+      "title": "随机/自定义初始角色",
+      "class": "U",
+      "statement": "主角可随机或自定义；名称、种族、资质、前世、公开伪装须由玩家确认，不能擅自套古月横天。",
+      "conditions": [
+        "建档确认"
+      ],
+      "exceptions": [
+        "特殊开局须规则包支持或明确自定义"
+      ],
+      "sources": [],
+      "parameters": {
+        "fixedDefaultProtagonist": false
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "只建立确认的身份/资产/知识",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "U"
+    },
+    {
+      "id": "QM-27",
+      "title": "报价与买卖授权",
+      "class": "C",
+      "statement": "询价不等于购买；报价是交易方认知/意图，确认前不扣款。",
+      "conditions": [
+        "有交互对象、地点、物品及报价"
+      ],
+      "exceptions": [
+        "欺骗/议价可柔性提案，硬校验库存和额度"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c8",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第8章.txt",
+          "title": "第八节：物是人非",
+          "fileNumber": 8,
+          "headingNumber": 8,
+          "line": 34,
+          "startByte": 3864,
+          "endByte": 4032,
+          "fileHash": "110c7991db7fe11d94eb2b297fdbec320f599d0b2d816c9596a91ba853e533f4",
+          "hash": "c6455b50eac9f7fafdc10034a822477971b6773d87ffe21e97cf4efdfb47b2e2",
+          "chunkId": "cf8605ceaaf0227e88276929ee5163efbec8594a18e3759477f75eda0bfe7893"
+        }
+      ],
+      "parameters": {
+        "defaultPrice": null
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "双方资产守恒、幂等提交",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "C"
+    },
+    {
+      "id": "QM-28",
+      "title": "探索耗时初始参数",
+      "class": "C",
+      "statement": "探索按路线/风险推进；先用可替换的十分钟小段，遇已感知危险或关键选择暂停。",
+      "conditions": [
+        "玩家授权探索范围"
+      ],
+      "exceptions": [
+        "不是原著固定耗时；交通/环境可覆盖"
+      ],
+      "sources": [],
+      "parameters": {
+        "suggestedSegmentGameSeconds": 600
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "调度推进，不按现实墙钟推进",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "C"
+    },
+    {
+      "id": "QM-29",
+      "title": "交涉耗时初始参数",
+      "class": "C",
+      "statement": "交涉可先按一分钟小段计时，具体复杂度修正；不会替玩家做承诺。",
+      "conditions": [
+        "玩家发起角色交涉"
+      ],
+      "exceptions": [
+        "该数值为模拟量化，不是原著公式"
+      ],
+      "sources": [],
+      "parameters": {
+        "suggestedSegmentGameSeconds": 60
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "NPC独立利益提案，关键抉择中止",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "C"
+    },
+    {
+      "id": "QM-30",
+      "title": "鉴定和知识权限",
+      "class": "C",
+      "statement": "未知物品只显示可感知字段；学习/师承/调查/交易所得情报保留来源、时效与可信度。",
+      "conditions": [
+        "后端可信授权和观察者范围"
+      ],
+      "exceptions": [
+        "全书/上帝视角不转为角色认知"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c22",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第22章.txt",
+          "title": "第二十二节：月刃飞舞",
+          "fileNumber": 22,
+          "headingNumber": 22,
+          "line": 53,
+          "startByte": 6730,
+          "endByte": 6775,
+          "fileHash": "2c140e8f4005aabc0c97606620c159a19f596e6139250f2f6e67bfacd7b79c19",
+          "hash": "16dd5a35716605e16bd0b977d1f05b91e01f1218542c46f0c975ebcde58fcda1",
+          "chunkId": "0101b5d252828a3f17a77dd65f8746b52a2830581b6a27f45e913c223d109bea"
+        },
+        {
+          "documentId": "gu-zhen-ren-main/v1/c22",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第22章.txt",
+          "title": "第二十二节：月刃飞舞",
+          "fileNumber": 22,
+          "headingNumber": 22,
+          "line": 54,
+          "startByte": 6776,
+          "endByte": 6977,
+          "fileHash": "2c140e8f4005aabc0c97606620c159a19f596e6139250f2f6e67bfacd7b79c19",
+          "hash": "93431eaad4f78345dfdc501d583f2df7bfc2957d4aca13e53447b936a7bb5d88",
+          "chunkId": "0101b5d252828a3f17a77dd65f8746b52a2830581b6a27f45e913c223d109bea"
+        },
+        {
+          "documentId": "gu-zhen-ren-main/v1/c4",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第4章.txt",
+          "title": "第四节：古月方源！",
+          "fileNumber": 4,
+          "headingNumber": 4,
+          "line": 68,
+          "startByte": 7984,
+          "endByte": 8110,
+          "fileHash": "640a401472ecc9b0ecf92f6c11831d5d2600aea77d9bf5a772955040b2c9af52",
+          "hash": "f072a73cac4cffbb56fdc03f3de0ad493a67000054914b3436ef7dbbf6fb3f6c",
+          "chunkId": "e143e02a32fe1e16adae94828c981b24b7e5e6d0ce89974824d9fb186c20a92a"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "受控字段投影，不将raw整块发给主角",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-31",
+      "title": "炼化统一概率仍未知",
+      "class": "unknown",
+      "statement": "本轮核验不能给出适用于所有蛊的精确成功率；先按明确条件与提案裁决，不发明原著百分比。",
+      "conditions": [
+        "本轮证据覆盖范围"
+      ],
+      "exceptions": [
+        "不声称全书绝无相关例外或数值"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c11",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第11章.txt",
+          "title": "第十一节：不过是色诱罢了",
+          "fileNumber": 11,
+          "headingNumber": 11,
+          "line": 63,
+          "startByte": 7403,
+          "endByte": 7607,
+          "fileHash": "5bfccced75dac4a2c48628c767f950e93ad7596bc76b144bdc5c15544616da94",
+          "hash": "fa79f03eba0612cbcd2239d27493957daa2a0d3847d3993b6f0d32e0cd4d77be",
+          "chunkId": "8463fb4c5923ba6164ed496c024285681e119decd7c11d52f3e79388eb59a322"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "不得标A概率或假装已经实现",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-32",
+      "title": "地图精确坐标仍未知",
+      "class": "unknown",
+      "statement": "这些青茅山场景证据未提供可用的完整精确坐标和统一旅行速度。",
+      "conditions": [
+        "本轮局部地图资料"
+      ],
+      "exceptions": [
+        "可用明确标原创/近似的位置与距离"
+      ],
+      "sources": [
+        {
+          "documentId": "gu-zhen-ren-main/v1/c4",
+          "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第4章.txt",
+          "title": "第四节：古月方源！",
+          "fileNumber": 4,
+          "headingNumber": 4,
+          "line": 10,
+          "startByte": 1080,
+          "endByte": 1371,
+          "fileHash": "640a401472ecc9b0ecf92f6c11831d5d2600aea77d9bf5a772955040b2c9af52",
+          "hash": "f63a55576a5c22160871abe92a1e49ff2829b7b9409b73da15cdb6d4a01bb4ec",
+          "chunkId": "3b76c9f5acfc32e954bc19f02fab11bf93a35c500a3402b11c0ffd00f965dfa5"
+        }
+      ],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "地图标近似，路线计量另设",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-33",
+      "title": "开放动作柔性裁决",
+      "class": "C",
+      "statement": "规则卡提供条件和约束，不构成永久固定动作列表；新颖行为可由AI提案映射到通用effect，再验授权、资源、因果和一致性。",
+      "conditions": [
+        "未来游戏引擎阶段",
+        "提案不直接写DB"
+      ],
+      "exceptions": [
+        "缺关键机制时澄清，不让未知绕过硬不变量"
+      ],
+      "sources": [],
+      "parameters": null,
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "硬约束＋柔性结果",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "none"
+    },
+    {
+      "id": "QM-34",
+      "title": "游戏外查询不推进",
+      "class": "C",
+      "statement": "系统/原著/管理读取不推进角色时间，也不自动授予新知识。",
+      "conditions": [
+        "明确输入模式及principal"
+      ],
+      "exceptions": [
+        "管理写入需另确认及审计"
+      ],
+      "sources": [],
+      "parameters": {
+        "gameSeconds": 0
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "phase2Effect": "隔离研究用途与角色行动",
+      "runtimeImplemented": false,
+      "review": {
+        "automatic": "receipt: docs/g1_content_acceptance_2026-12-07.json",
+        "agent": "evidence_read_and_scope_checked",
+        "human": "not_performed",
+        "date": "2026-12-07"
+      },
+      "parameterProvenance": "C"
+    }
+  ]
+}

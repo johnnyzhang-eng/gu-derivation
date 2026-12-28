@@ -1,0 +1,21 @@
+flowchart TD
+    n0["物品放在哪儿？"]:::core
+    n1["竹筒里的地图"]:::point
+    n2["大肚蛙里的工具"]:::point
+    n3["暂存的智慧蛊"]:::point
+    n4["背着战斗不便"]:::point
+    n5["取出会出声"]:::point
+    n6["到了福地就放出"]:::point
+    n7["什么场合要取舍？"]:::gap
+    n0 -->|"普通容器"| n1
+    n0 -->|"储物蛊"| n2
+    n0 -->|"仙窍"| n3
+    n1 -->|"卷一 71"| n4
+    n2 -->|"卷一 88"| n5
+    n3 -->|"卷四 2"| n6
+    n4 -.->|"查携带"| n7
+    n5 -.->|"查风险"| n7
+    n6 -.->|"查承载"| n7
+    classDef core fill:#154f51,stroke:#154f51,color:#ffffff,stroke-width:1.5px
+    classDef point fill:#eff7f5,stroke:#508679,color:#153e3a,stroke-width:1.2px
+    classDef gap fill:#fff3df,stroke:#b86a29,color:#793d13,stroke-width:1.6px,stroke-dasharray:5 3

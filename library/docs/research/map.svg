@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1236" width="1160" height="1236" role="img" aria-labelledby="title desc">
+<title id="title">蛊界资料全景图</title><desc id="desc">四个问题、十二类资料。每项列出查什么、要回答的问题和手头的线索或证据。</desc>
+<style>.sans{font-family:'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif}.serif{font-family:'Songti SC','STSong','Noto Serif CJK SC',serif}.num{font-family:Georgia,serif}</style>
+<rect width="1160" height="1236" fill="#fcfaf4"/>
+<text class="serif" x="42" y="74" font-size="53" font-weight="700" fill="#152f31" text-anchor="start" letter-spacing="3">蛊界资料全景图</text>
+<text class="sans" x="1118" y="51" font-size="23" font-weight="600" fill="#17675f" text-anchor="end" letter-spacing="2">世界考据  /  十二类资料</text>
+<text class="sans" x="1118" y="86" font-size="22" font-weight="400" fill="#526360" text-anchor="end" letter-spacing="0">从一次选择，追到它的条件和后果</text>
+<path d="M42 110H1118" fill="none" stroke="#152f31" stroke-width="2" />
+<text class="sans" x="43" y="151" font-size="22" font-weight="500" fill="#526360" text-anchor="start" letter-spacing="0">从四个问题出发</text>
+<text class="sans" x="320" y="151" font-size="22" font-weight="500" fill="#526360" text-anchor="start" letter-spacing="0">资料类别</text>
+<text class="sans" x="508" y="151" font-size="22" font-weight="500" fill="#526360" text-anchor="start" letter-spacing="0">要收集什么</text>
+<text class="sans" x="742" y="151" font-size="22" font-weight="500" fill="#526360" text-anchor="start" letter-spacing="0">举例追问</text>
+<text class="sans" x="1001" y="151" font-size="22" font-weight="500" fill="#526360" text-anchor="start" letter-spacing="0">已有依据</text>
+<path d="M42 172H1118" fill="none" stroke="#b2c0b9" stroke-width="1.3" />
+<g transform="translate(82 187) scale(.88)"><g color="#17675f" stroke-linecap="round" stroke-linejoin="round"><circle cx="122" cy="22" r="13" fill="#e6b277" stroke="none" stroke-width="1"/><path d="M8 42L56 23 96 37 150 20V76L98 98 55 82 8 99Z" fill="#fcfaf4" stroke="currentColor" stroke-width="2" /><path d="M56 23L96 37 98 98 55 82Z" fill="#dcece5" stroke="#17675f" stroke-width="1.25" /><path d="M16 69L39 41 51 55 58 46 80 68M29 54L39 51 43 55 46 50M98 62L117 43 126 53 135 41 144 51" fill="#dcece5" stroke="currentColor" stroke-width="2" /><path d="M19 83C32 76 42 79 58 68S96 89 105 75 115 72 135 63" fill="none" stroke="#17675f" stroke-width="2.5" stroke-dasharray="4 5"/><circle cx="19" cy="83" r="4" fill="#17675f" stroke="none" stroke-width="1"/><circle cx="135" cy="63" r="4" fill="#17675f" stroke="none" stroke-width="1"/><path d="M9 24H25Q26 14 33 18Q40 7 49 16H66M90 14H100M139 8H152" fill="none" stroke="#17675f" stroke-width="1.6" /></g></g>
+<text class="serif" x="152" y="317" font-size="32" font-weight="700" fill="#17675f" text-anchor="middle" letter-spacing="1">时空与出处</text>
+<text class="sans" x="152" y="352" font-size="21" font-weight="500" fill="#314849" text-anchor="middle" letter-spacing="0">何时，何地，有何凭据？</text>
+<path d="M246 277H305 M305 207H293Q278 207 278 222V332Q278 347 293 347H305" fill="none" stroke="#17675f" stroke-width="1.8" />
+<text class="num" x="320" y="215" font-size="22" font-weight="400" fill="#17675f" text-anchor="start" letter-spacing="0">01</text>
+<text class="sans" x="361" y="216" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">原著全文</text>
+<text class="sans" x="508" y="215" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">底本 · 章节 · 异文</text>
+<text class="sans" x="742" y="215" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">这句话是谁说的？</text>
+<text class="sans" x="1001" y="215" font-size="21" font-weight="600" fill="#17675f" text-anchor="start" letter-spacing="0">底本已校验</text>
+<path d="M320 242H1118" fill="none" stroke="#dce1da" stroke-width="1.1" />
+<text class="num" x="320" y="285" font-size="22" font-weight="400" fill="#17675f" text-anchor="start" letter-spacing="0">02</text>
+<text class="sans" x="361" y="286" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">地理</text>
+<text class="sans" x="508" y="285" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">五域两天·路线·秘境</text>
+<text class="sans" x="742" y="285" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">商队雨季能过山吗？</text>
+<text class="sans" x="1001" y="285" font-size="21" font-weight="600" fill="#17675f" text-anchor="start" letter-spacing="0">地点索引</text>
+<path d="M320 312H1118" fill="none" stroke="#dce1da" stroke-width="1.1" />
+<text class="num" x="320" y="355" font-size="22" font-weight="400" fill="#17675f" text-anchor="start" letter-spacing="0">03</text>
+<text class="sans" x="361" y="356" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">时间线</text>
+<text class="sans" x="508" y="355" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">年代 · 事件 · 因果</text>
+<text class="sans" x="742" y="355" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">哪件事改变了后来？</text>
+<text class="sans" x="1001" y="355" font-size="21" font-weight="600" fill="#17675f" text-anchor="start" letter-spacing="0">事件索引</text>
+<path d="M42 382H1118" fill="none" stroke="#b2c0b9" stroke-width="1.3" />
+<g transform="translate(82 397) scale(.88)"><g color="#855022" stroke-linecap="round" stroke-linejoin="round"><path d="M80 38V51H30V63M80 51H130V63M80 51V68" fill="none" stroke="#855022" stroke-width="2" /><path d="M52 40Q52 30 70 26H90Q108 30 108 40Z" fill="#f3e6cc" stroke="currentColor" stroke-width="2" /><circle cx="80" cy="18" r="12" fill="#fcfaf4" stroke="#855022" stroke-width="2"/><path d="M68 15Q83 15 87 8L92 15Q89 0 77 6Q69 8 68 15" fill="#855022" stroke="currentColor" stroke-width="2" /><path d="M76 5V1H84V5M25 19H42V34H25ZM118 19H135V34H118Z" fill="#f3e6cc" stroke="#855022" stroke-width="1.6" /><g transform="translate(30 0)"><path d="M-21 95Q-20 81 0 81Q20 81 21 95Z" fill="#f3e6cc" stroke="currentColor" stroke-width="2" /><circle cx="0" cy="73" r="9" fill="#fcfaf4" stroke="#855022" stroke-width="2"/><path d="M-9 71Q1 72 5 66L9 71Q5 63 -1 64Q-8 65 -9 71Z" fill="#855022" stroke="currentColor" stroke-width="2" /></g><g transform="translate(80 4)"><path d="M-21 95Q-20 81 0 81Q20 81 21 95Z" fill="#855022" stroke="currentColor" stroke-width="2" /><circle cx="0" cy="73" r="9" fill="#fcfaf4" stroke="#855022" stroke-width="2"/><path d="M-9 71Q1 72 5 66L9 71Q5 63 -1 64Q-8 65 -9 71Z" fill="#855022" stroke="currentColor" stroke-width="2" /></g><g transform="translate(130 0)"><path d="M-21 95Q-20 81 0 81Q20 81 21 95Z" fill="#f3e6cc" stroke="currentColor" stroke-width="2" /><circle cx="0" cy="73" r="9" fill="#fcfaf4" stroke="#855022" stroke-width="2"/><path d="M-9 71Q1 72 5 66L9 71Q5 63 -1 64Q-8 65 -9 71Z" fill="#855022" stroke="currentColor" stroke-width="2" /></g></g></g>
+<text class="serif" x="152" y="527" font-size="32" font-weight="700" fill="#855022" text-anchor="middle" letter-spacing="1">人物与社会</text>
+<text class="sans" x="152" y="562" font-size="21" font-weight="500" fill="#314849" text-anchor="middle" letter-spacing="0">谁在行动，谁知情？</text>
+<path d="M246 487H305 M305 417H293Q278 417 278 432V542Q278 557 293 557H305" fill="none" stroke="#855022" stroke-width="1.8" />
+<text class="num" x="320" y="425" font-size="22" font-weight="400" fill="#855022" text-anchor="start" letter-spacing="0">04</text>
+<text class="sans" x="361" y="426" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">人物</text>
+<text class="sans" x="508" y="425" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">身份 · 性情 · 所知</text>
+<text class="sans" x="742" y="425" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">他何时识破了伪装？</text>
+<text class="sans" x="1001" y="425" font-size="21" font-weight="600" fill="#855022" text-anchor="start" letter-spacing="0">人物索引</text>
+<path d="M320 452H1118" fill="none" stroke="#dce1da" stroke-width="1.1" />
+<text class="num" x="320" y="495" font-size="22" font-weight="400" fill="#855022" text-anchor="start" letter-spacing="0">05</text>
+<text class="sans" x="361" y="496" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">势力</text>
+<text class="sans" x="508" y="495" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">成员 · 领地 · 利益</text>
+<text class="sans" x="742" y="495" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">谁有权动用族产？</text>
+<text class="sans" x="1001" y="495" font-size="21" font-weight="600" fill="#855022" text-anchor="start" letter-spacing="0">族规样例</text>
+<path d="M320 522H1118" fill="none" stroke="#dce1da" stroke-width="1.1" />
+<text class="num" x="320" y="565" font-size="22" font-weight="400" fill="#855022" text-anchor="start" letter-spacing="0">06</text>
+<text class="sans" x="361" y="566" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">种族与生灵</text>
+<text class="sans" x="508" y="565" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">异人 · 荒兽 · 生态</text>
+<text class="sans" x="742" y="565" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">天赋属于个体还是全族？</text>
+<text class="sans" x="1001" y="565" font-size="21" font-weight="600" fill="#855022" text-anchor="start" letter-spacing="0">生灵索引</text>
+<path d="M42 592H1118" fill="none" stroke="#b2c0b9" stroke-width="1.3" />
+<g transform="translate(82 607) scale(.88)"><g color="#335e88" stroke-linecap="round" stroke-linejoin="round"><circle cx="80" cy="52" r="47" fill="none" stroke="#335e88" stroke-width="1.25"/><circle cx="80" cy="52" r="38" fill="#e0eaf4" stroke="none" stroke-width="1"/><g transform="translate(0 0) scale(1 1)"><path d="M75 53C54 28 12 9 8 20C8 41 28 65 75 57Z" fill="#fcfaf4" stroke="currentColor" stroke-width="2" /><path d="M71 58C50 73 36 92 24 79Q12 66 36 55Z" fill="#fcfaf4" stroke="currentColor" stroke-width="2" /><path d="M15 25Q41 47 72 55M43 47L31 48M60 52L55 40M33 77L57 60M76 36Q75 22 62 19" fill="none" stroke="#335e88" stroke-width="1.7" /></g><g transform="translate(160 0) scale(-1 1)"><path d="M75 53C54 28 12 9 8 20C8 41 28 65 75 57Z" fill="#fcfaf4" stroke="currentColor" stroke-width="2" /><path d="M71 58C50 73 36 92 24 79Q12 66 36 55Z" fill="#fcfaf4" stroke="currentColor" stroke-width="2" /><path d="M15 25Q41 47 72 55M43 47L31 48M60 52L55 40M33 77L57 60M76 36Q75 22 62 19" fill="none" stroke="#335e88" stroke-width="1.7" /></g><path d="M80 34C65 34 71 77 80 88C89 77 95 34 80 34Z" fill="#335e88" stroke="currentColor" stroke-width="2" /><circle cx="80" cy="35" r="6" fill="#e0eaf4" stroke="#335e88" stroke-width="2"/><path d="M74 54H86M75 62H85M77 70H83" fill="none" stroke="#e0eaf4" stroke-width="2" /></g></g>
+<text class="serif" x="152" y="737" font-size="32" font-weight="700" fill="#335e88" text-anchor="middle" letter-spacing="1">修行与能力</text>
+<text class="sans" x="152" y="772" font-size="21" font-weight="500" fill="#314849" text-anchor="middle" letter-spacing="0">能做什么，受何限制？</text>
+<path d="M246 697H305 M305 627H293Q278 627 278 642V752Q278 767 293 767H305" fill="none" stroke="#335e88" stroke-width="1.8" />
+<text class="num" x="320" y="635" font-size="22" font-weight="400" fill="#335e88" text-anchor="start" letter-spacing="0">07</text>
+<text class="sans" x="361" y="636" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">修炼体系</text>
+<text class="sans" x="508" y="635" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">资质 · 境界 · 升仙</text>
+<text class="sans" x="742" y="635" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">外援能否替代资质？</text>
+<text class="sans" x="1001" y="635" font-size="21" font-weight="600" fill="#335e88" text-anchor="start" letter-spacing="0">修炼样例</text>
+<path d="M320 662H1118" fill="none" stroke="#dce1da" stroke-width="1.1" />
+<text class="num" x="320" y="705" font-size="22" font-weight="400" fill="#335e88" text-anchor="start" letter-spacing="0">08</text>
+<text class="sans" x="361" y="706" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">蛊虫</text>
+<text class="sans" x="508" y="705" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">炼化 · 喂养 · 催动</text>
+<text class="sans" x="742" y="705" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">花瓣不够，能用什么补？</text>
+<text class="sans" x="1001" y="705" font-size="21" font-weight="600" fill="#335e88" text-anchor="start" letter-spacing="0">喂养实证</text>
+<path d="M320 732H1118" fill="none" stroke="#dce1da" stroke-width="1.1" />
+<text class="num" x="320" y="775" font-size="22" font-weight="400" fill="#335e88" text-anchor="start" letter-spacing="0">09</text>
+<text class="sans" x="361" y="776" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">流派与道痕</text>
+<text class="sans" x="508" y="775" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">造诣 · 增幅 · 互斥</text>
+<text class="sans" x="742" y="775" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">同一招为何威力不同？</text>
+<text class="sans" x="1001" y="775" font-size="21" font-weight="600" fill="#335e88" text-anchor="start" letter-spacing="0">流派索引</text>
+<path d="M42 802H1118" fill="none" stroke="#b2c0b9" stroke-width="1.3" />
+<g transform="translate(82 817) scale(.88)"><g color="#993d34" stroke-linecap="round" stroke-linejoin="round"><path d="M23 23L128 10 124 70 20 84Z" fill="#fcfaf4" stroke="currentColor" stroke-width="2" /><path d="M29 29L114 18 111 63 27 75Z" fill="#f6e1d8" stroke="#993d34" stroke-width="1.3" /><path d="M18 15L29 14 25 91 14 92ZM124 4L135 3 131 79 120 80Z" fill="#f6e1d8" stroke="currentColor" stroke-width="2" /><path d="M39 41L93 34M39 51L85 45M39 61L61 58" fill="none" stroke="#993d34" stroke-width="1.8" /><g transform="translate(76 78)"><path d="M-21 -3L-11 -14H9L20 -3 8 10 -7 12Z" fill="#fcfaf4" stroke="currentColor" stroke-width="2" /><path d="M-21 -3L-9 -1 10 -1 20 -3L8 10 -7 12Z" fill="#f6e1d8" stroke="#993d34" stroke-width="1.4" /><path d="M-9 -1L-4 -14M-9 -1L-7 12M10 -1L6 -14M10 -1L8 10" fill="none" stroke="#993d34" stroke-width="1.4" /></g><g transform="translate(112 63)"><path d="M-21 -3L-11 -14H9L20 -3 8 10 -7 12Z" fill="#fcfaf4" stroke="currentColor" stroke-width="2" /><path d="M-21 -3L-9 -1 10 -1 20 -3L8 10 -7 12Z" fill="#f6e1d8" stroke="#993d34" stroke-width="1.4" /><path d="M-9 -1L-4 -14M-9 -1L-7 12M10 -1L6 -14M10 -1L8 10" fill="none" stroke="#993d34" stroke-width="1.4" /></g><g transform="translate(130 87)"><path d="M-21 -3L-11 -14H9L20 -3 8 10 -7 12Z" fill="#fcfaf4" stroke="currentColor" stroke-width="2" /><path d="M-21 -3L-9 -1 10 -1 20 -3L8 10 -7 12Z" fill="#f6e1d8" stroke="#993d34" stroke-width="1.4" /><path d="M-9 -1L-4 -14M-9 -1L-7 12M10 -1L6 -14M10 -1L8 10" fill="none" stroke="#993d34" stroke-width="1.4" /></g></g></g>
+<text class="serif" x="152" y="947" font-size="32" font-weight="700" fill="#993d34" text-anchor="middle" letter-spacing="1">资源与机缘</text>
+<text class="sans" x="152" y="982" font-size="21" font-weight="500" fill="#314849" text-anchor="middle" letter-spacing="0">能得到什么，代价多大？</text>
+<path d="M246 907H305 M305 837H293Q278 837 278 852V962Q278 977 293 977H305" fill="none" stroke="#993d34" stroke-width="1.8" />
+<text class="num" x="320" y="845" font-size="22" font-weight="400" fill="#993d34" text-anchor="start" letter-spacing="0">10</text>
+<text class="sans" x="361" y="846" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">资源与经济</text>
+<text class="sans" x="508" y="845" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">产地 · 商路 · 物价</text>
+<text class="sans" x="742" y="845" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">一枚元石买几片花瓣？</text>
+<text class="sans" x="1001" y="845" font-size="21" font-weight="600" fill="#993d34" text-anchor="start" letter-spacing="0">成交实证</text>
+<path d="M320 872H1118" fill="none" stroke="#dce1da" stroke-width="1.1" />
+<text class="num" x="320" y="915" font-size="22" font-weight="400" fill="#993d34" text-anchor="start" letter-spacing="0">11</text>
+<text class="sans" x="361" y="916" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">杀招与传承</text>
+<text class="sans" x="508" y="915" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">杀招 · 蛊阵 · 关卡</text>
+<text class="sans" x="742" y="915" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">看到了就算拿到了吗？</text>
+<text class="sans" x="1001" y="915" font-size="21" font-weight="600" fill="#993d34" text-anchor="start" letter-spacing="0">闯关实证</text>
+<path d="M320 942H1118" fill="none" stroke="#dce1da" stroke-width="1.1" />
+<text class="num" x="320" y="985" font-size="22" font-weight="400" fill="#993d34" text-anchor="start" letter-spacing="0">12</text>
+<text class="sans" x="361" y="986" font-size="26" font-weight="600" fill="#152f31" text-anchor="start" letter-spacing="0">天地法则</text>
+<text class="sans" x="508" y="985" font-size="22" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">天意 · 宿命 · 重生</text>
+<text class="sans" x="742" y="985" font-size="21" font-weight="400" fill="#314849" text-anchor="start" letter-spacing="0">重生后谁保留记忆？</text>
+<text class="sans" x="1001" y="985" font-size="21" font-weight="600" fill="#993d34" text-anchor="start" letter-spacing="0">记忆样例</text>
+<path d="M42 1012H1118" fill="none" stroke="#152f31" stroke-width="2" />
+<text class="serif" x="42" y="1061" font-size="28" font-weight="700" fill="#152f31" text-anchor="start" letter-spacing="0">把资料串起来</text>
+<text class="sans" x="256" y="1060" font-size="24" font-weight="600" fill="#17675f" text-anchor="start" letter-spacing="0">一只月光蛊，能不能再养五天？</text>
+<text class="sans" x="149" y="1110" font-size="23" font-weight="600" fill="#335e88" text-anchor="middle" letter-spacing="0">08  蛊虫</text>
+<text class="sans" x="149" y="1146" font-size="23" font-weight="400" fill="#152f31" text-anchor="middle" letter-spacing="0">每天吃几片</text>
+<path d="M246 1124h87m-9 -8l9 8 -9 8" fill="none" stroke="#6b8279" stroke-width="2" />
+<text class="sans" x="435" y="1110" font-size="23" font-weight="600" fill="#993d34" text-anchor="middle" letter-spacing="0">10  资源与经济</text>
+<text class="sans" x="435" y="1146" font-size="23" font-weight="400" fill="#152f31" text-anchor="middle" letter-spacing="0">预算能买几片</text>
+<path d="M532 1124h87m-9 -8l9 8 -9 8" fill="none" stroke="#6b8279" stroke-width="2" />
+<text class="sans" x="721" y="1110" font-size="23" font-weight="600" fill="#17675f" text-anchor="middle" letter-spacing="0">02  地理</text>
+<text class="sans" x="721" y="1146" font-size="23" font-weight="400" fill="#152f31" text-anchor="middle" letter-spacing="0">能否赶到集市</text>
+<path d="M818 1124h87m-9 -8l9 8 -9 8" fill="none" stroke="#6b8279" stroke-width="2" />
+<text class="sans" x="1007" y="1110" font-size="23" font-weight="600" fill="#17675f" text-anchor="middle" letter-spacing="0">03  时间线</text>
+<text class="sans" x="1007" y="1146" font-size="23" font-weight="400" fill="#152f31" text-anchor="middle" letter-spacing="0">路上会不会变质</text>
+<path d="M42 1174H1118" fill="none" stroke="#b2c0b9" stroke-width="1.2" />
+<text class="sans" x="42" y="1212" font-size="21" font-weight="400" fill="#526360" text-anchor="start" letter-spacing="0">索引只指路，样例要看适用条件，实证只覆盖核过的场景。底本校验只确认文件一致。</text>
+</svg>

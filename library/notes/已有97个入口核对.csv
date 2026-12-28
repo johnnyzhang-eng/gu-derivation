@@ -1,0 +1,98 @@
+﻿编号,用途,名称,上轮状态,查找入口,本轮核对,还缺什么
+R01,中文数据,全书设定知识图谱,文件实查,https://github.com/OborozukiNoYume/reverend-insanity-knowledge-graph/tree/0cb8be293e87e1c4e7956c7382424ec89bdaa372/data,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R02,中文数据,图谱的 39 类关系,文件实查,https://github.com/OborozukiNoYume/reverend-insanity-knowledge-graph/blob/0cb8be293e87e1c4e7956c7382424ec89bdaa372/data/%E5%85%B3%E7%B3%BB%E6%B1%87%E6%80%BB.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R03,中文数据,图谱的别名与身份,文件实查,https://github.com/OborozukiNoYume/reverend-insanity-knowledge-graph/blob/0cb8be293e87e1c4e7956c7382424ec89bdaa372/data/%E5%88%AB%E5%90%8D%E8%A1%A8.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R04,中文数据,图谱的勘误与抽取教训,文件实查,https://github.com/OborozukiNoYume/reverend-insanity-knowledge-graph/blob/0cb8be293e87e1c4e7956c7382424ec89bdaa372/docs/%E7%AC%AC%E4%BA%94%E8%BD%AE%E6%B2%BB%E7%90%86%E6%8A%A5%E5%91%8A-2026-10-21.md,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R05,中文数据,逐条标章的中文 Wiki,文件实查,https://github.com/SherlockLiu140/gu-zhen-ren-wiki/tree/5500d11450eda40df38a8c13ceeddf3bbefc2ca6/wiki/entities,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R06,中文数据,中文六卷章题与行号,文件实查,https://github.com/SherlockLiu140/gu-zhen-ren-wiki/blob/5500d11450eda40df38a8c13ceeddf3bbefc2ca6/corpus/index.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R07,中文数据,第一卷蛊虫审核清单,文件实查,https://github.com/SherlockLiu140/gu-zhen-ren-wiki/blob/5500d11450eda40df38a8c13ceeddf3bbefc2ca6/wiki/audits/volume-1-gu-audit.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R08,中文数据,中文 Wiki 使用说明,文件实查,https://github.com/SherlockLiu140/gu-zhen-ren-wiki/blob/5500d11450eda40df38a8c13ceeddf3bbefc2ca6/NOTICE.md,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R09,中文数据,蛊真人资料合集 · DOCX,文件实查,https://github.com/sgswzglwlx/gu-zhenren-lore/blob/03650fdc0bcd33b0feab47c5c47d838a0ac18171/%E8%9B%8A%E7%9C%9F%E4%BA%BA%E8%B5%84%E6%96%99%E5%90%88%E9%9B%86.docx,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R10,中文数据,全景百科与战役编年,文件实查,https://github.com/wouigw/reverend-insanity-wiki/blob/87aa0b51f90444642a55e008c1a5335c191eb3a4/07_%E5%89%A7%E6%83%85%E7%BC%96%E5%B9%B4%E4%B8%8E%E6%88%98%E5%BD%B9/%E5%85%A8%E5%89%A7%E6%83%85%E5%AE%8C%E6%95%B4%E6%97%B6%E9%97%B4%E7%BA%BF%E7%BC%96%E5%B9%B4%E5%8F%B2.md,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R11,中文数据,另一份英文 Wiki 骨架,目录实查,https://github.com/Y2nn1c/reverend-insanity-wiki/tree/c99e7dc564e92997aee339709f9c4b01786d5db7,编号、名称和历史状态对上旧稿，未重访,核对具体条目
+R12,时间与事件,InkSoul 事件表,文件实查,https://github.com/heruixii/InkSoul-/blob/62d3cb47c02c44f2c71a38f7e7550778076ec229/data/novels/gu_zhen_ren___gu_zhen_ren/events.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R13,时间与事件,InkSoul 时间线,文件实查,https://github.com/heruixii/InkSoul-/blob/62d3cb47c02c44f2c71a38f7e7550778076ec229/data/novels/gu_zhen_ren___gu_zhen_ren/timeline.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R14,时间与事件,InkSoul 剧情锚点,文件实查,https://github.com/heruixii/InkSoul-/blob/62d3cb47c02c44f2c71a38f7e7550778076ec229/data/novels/gu_zhen_ren___gu_zhen_ren/canon_anchors.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R15,时间与事件,InkSoul 人物关系,文件实查,https://github.com/heruixii/InkSoul-/blob/62d3cb47c02c44f2c71a38f7e7550778076ec229/data/novels/gu_zhen_ren___gu_zhen_ren/relationships.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R16,时间与事件,InkSoul 世界书,文件实查,https://github.com/heruixii/InkSoul-/blob/62d3cb47c02c44f2c71a38f7e7550778076ec229/data/novels/gu_zhen_ren___gu_zhen_ren/worldbook.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R17,时间与事件,第一卷前三年的时间线,页面实查,https://www.reddit.com/r/ReverendInsanity/comments/18yvuie/ch_1200_timeline_first_volume3years/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R18,时间与事件,BookLink 连载历史目录,文件实查,https://booklink.me/catalog-1-2527417.html,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R19,原始回查,WebNovel 英译本目录,页面实查,https://www.webnovel.com/book/7996858406002505/catalog,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R20,原始回查,第 23 章 · 养蛊开支,公开章节,https://www.webnovel.com/book/7996858406002505/21632255436843318,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R21,原始回查,第 39 章 · 商队与知心草,公开章节,https://www.webnovel.com/book/7996858406002505/21887780774804928,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R22,原始回查,第 17 章 · 炼化与推测,团队实查,https://www.webnovel.com/pt/book/7996858406002505/21567863139657678,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R23,原始回查,起点旧书页,访问受限,https://www.qidian.com/book/2527417/,编号、名称和历史状态对上旧稿，未重访,查可用版本或记录限制
+R24,原始回查,十周年问答 · 中文整理,页面实查,https://www.bilibili.com/opus/740206823039041554,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R25,原始回查,十周年问答 · 英译帖,团队实查,https://www.reddit.com/r/ReverendInsanity/comments/zmtdnp/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R26,原始回查,起点读书 · 对话蛊真人,团队实查,https://www.bilibili.com/en/video/BV1nRdaBwEia/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R27,原始回查,WebNovel 作家学院访谈,仅检索,https://inkstone.webnovel.com/academy/article/724367629145800704,编号、名称和历史状态对上旧稿，未重访,回到原始页面确认
+R28,原始回查,英文读者访谈转录,团队实查,https://www.reddit.com/r/ReverendInsanity/comments/1goq86m/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R29,英文资料,Saga of Gu · 编校口径,页面实查,https://sagaofgu.com/editorial/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R30,英文资料,Saga of Gu · 蛊虫,文件实查,https://sagaofgu.com/gu/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R31,英文资料,Saga of Gu · 人物,文件实查,https://sagaofgu.com/characters/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R32,英文资料,Saga of Gu · 势力,文件实查,https://sagaofgu.com/factions/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R33,英文资料,Saga of Gu · 地点,文件实查,https://sagaofgu.com/locations/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R34,英文资料,Saga of Gu · 流派,文件实查,https://sagaofgu.com/paths/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R35,英文资料,Saga of Gu · 修炼,文件实查,https://sagaofgu.com/cultivation/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R36,英文资料,Saga of Gu · 材料,文件实查,https://sagaofgu.com/materials/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R37,英文资料,Saga of Gu · 杀招,文件实查,https://sagaofgu.com/moves/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R38,英文资料,Saga of Gu · 蛊屋,文件实查,https://sagaofgu.com/gu-houses/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R39,英文资料,Saga of Gu · 蛊方,文件实查,https://sagaofgu.com/recipes/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R40,英文资料,Saga of Gu · 传承,文件实查,https://sagaofgu.com/inheritances/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R41,英文资料,Saga of Gu · 篇章,文件实查,https://sagaofgu.com/arcs/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R42,英文资料,Saga of Gu · 战役,文件实查,https://sagaofgu.com/fights/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R43,英文资料,Saga of Gu · 人祖传,文件实查,https://sagaofgu.com/legends/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R44,英文资料,阵道梦境,页面实查,https://sagaofgu.com/inheritances/formation-path-dream-realm/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R45,英文资料,花酒行者遗藏,页面实查,https://sagaofgu.com/inheritances/flower-wine-monk-inheritance/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R46,英文资料,月光蛊 · 英文目录缺项,页面实查,https://sagaofgu.com/gu/moonlight-gu/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R47,英文资料,酒虫 · 演化与用途,页面实查,https://sagaofgu.com/gu/liquor-worm/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R48,英文资料,NovelWiki · 人物关系与修为,文件实查,https://novelwiki.net/reverend-insanity/characters/fang-yuan/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R49,英文资料,NovelWiki · 缺号样本,团队实查,https://novelwiki.net/reverend-insanity/summaries/chapters-2001-2100/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R50,英文资料,早期百科 · 元石,页面实查,https://reverendinsanity.com.ng/wiki/primeval-stones/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R51,英文资料,早期百科 · 酒虫,团队实查,https://reverendinsanity.com.ng/wiki/liquor-worm/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R52,英文资料,早期百科 · 人物,团队实查,https://reverendinsanity.com.ng/wiki/fang-yuan/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R53,英文资料,作者资料与后记,页面实查,https://reverendinsanity.com.ng/wiki/authors-archive/,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R54,英文资料,Fandom · 读者百科,访问受限,https://reverend-insanity.fandom.com/wiki/Reverend_Insanity_Wiki,编号、名称和历史状态对上旧稿，未重访,查可用版本或记录限制
+R55,中文专题,蛊修篇 · B站,页面实查,https://www.bilibili.com/opus/415195441992337526,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R56,中文专题,生灵、蛊虫、异人 · B站,页面实查,https://www.bilibili.com/opus/415198912323836393,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R57,中文专题,古月方源 · 人物专题,团队实查,https://bkso.baidu.com/item/%E5%8F%A4%E6%9C%88%E6%96%B9%E6%BA%90/19298036?fromModule=lemma_inlink,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R58,中文专题,巨阳仙尊 · 传承专题,团队实查,https://bkso.baidu.com/item/%E5%B7%A8%E9%98%B3%E4%BB%99%E5%B0%8A/18768021?fromModule=lemma_inlink,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R59,中文专题,蛊 · 养用炼总索引,团队实查,https://baike.baidu.com/item/%E8%9B%8A/13877051,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R60,中文专题,月光蛊 · 合炼分支,团队实查,https://bkso.baidu.com/item/%E6%9C%88%E5%85%89%E8%9B%8A/19975951?fromModule=lemma_inlink,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R61,中文专题,蛊虫百科 · 贴吧,团队实查,https://tieba.baidu.com/p/9025524799,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R62,中文专题,各流派仙蛊统计 · 贴吧,团队实查,https://tieba.baidu.com/p/8374362356,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R63,中文专题,蛊界编年史 · 贴吧,团队实查,https://tieba.baidu.com/p/7982031984,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R64,中文专题,小说总结精品索引 · 贴吧,团队实查,https://tieba.baidu.com/f/good?cid=4&ie=utf-8&kw=%E8%9B%8A%E7%9C%9F%E4%BA%BA%E5%90%A7,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R65,中文专题,流派境界来源 · 贴吧,仅检索,https://tieba.baidu.com/p/8385628108,编号、名称和历史状态对上旧稿，未重访,回到原始页面确认
+R66,中文专题,尊者传承归属 · 贴吧,仅检索,https://tieba.baidu.com/p/7964216782,编号、名称和历史状态对上旧稿，未重访,回到原始页面确认
+R67,中文专题,超星百科 · 人物资料,团队实查,http://ency.chaoxing.com/mdetail/929F9BA13C1CC97A01100A6B6BE93A50,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R68,中文专题,萌娘百科 · 作品条目,团队实查,https://mzh.moegirl.tw/%E8%9B%8A%E7%9C%9F%E4%BA%BA,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R69,中文专题,黑豕蛊 · 估值,团队实查,https://bkso.baidu.com/item/%E9%BB%91%E8%B1%95%E8%9B%8A/0?fromModule=lemma_inlink,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R70,中文专题,白豕蛊 · 估值,团队实查,https://bkso.baidu.com/item/%E7%99%BD%E8%B1%95%E8%9B%8A/20803340?fromModule=lemma_inlink,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R71,中文专题,生机叶 · 价格线索,团队实查,https://bkso.baidu.com/item/%E7%94%9F%E6%9C%BA%E5%8F%B6/0?fromModule=lemma_inlink,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R72,中文专题,癞土蛤蟆 · 食性线索,团队实查,https://bkso.baidu.com/item/%E7%99%9E%E5%9C%9F%E8%9B%A4%E8%9F%86/0?fromModule=lemma_inlink,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R73,地图与多语,世界地图三维工程,文件实查,https://github.com/abdukabirdev/reverend-insanity-map/blob/7b68b9edd78422753fc0b112b83068ca5d1bed6a/mir_gu-unity/world.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R74,地图与多语,南疆与五域地图修订帖,团队实查,https://www.reddit.com/r/noveltranslations/comments/s0gqtp/reverend_insanity_southern_border_and_gu_world_map/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R75,地图与多语,中英印尼语蛊虫目录,文件实查,https://github.com/yahyaayyasy79-collab/Reverend-Insanity-Gu-World/blob/f62196e6ba2b63d9d13422f166c8d18cb2f99265/data/gu_catalog.csv,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R76,地图与多语,中英印尼语传承目录,文件实查,https://github.com/yahyaayyasy79-collab/Reverend-Insanity-Gu-World/blob/f62196e6ba2b63d9d13422f166c8d18cb2f99265/data/inheritances.csv,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R77,地图与多语,越南语蛊虫表,团队实查,https://thuvienanime.net/co-trung-trong-co-chan-nhan/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R78,地图与多语,越南语作品索引,团队实查,https://thuvienanime.net/co-chan-nhan/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R79,地图与多语,英葡术语清单,团队实查,https://animecenterbr.com/reverend-insanity-todos-os-gu/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R80,同人机制,五域行记 · D100 跑团规则,文件实查,https://github.com/chara1233445/wuyu-xingji-d100/blob/15cd846022e040f1452e2a861fdaae38956ce10d/%E8%9B%8A%E7%9C%9F%E4%BA%BAD100%E8%A7%84%E5%88%99%E4%B9%A6.html,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R81,同人机制,青茅山开放世界策划案,文件实查,https://github.com/chenergou847/qingmaoshan-gdd/tree/b671ad9256f919921cd3d3db534509d8d934dd95,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R82,同人机制,蛊道修仙 · 饥饿与供养,文件实查,https://github.com/pgszz/-Cultivation-in-the-Gu-Realm/blob/7824364879904551346b71f100e3c52983fabaef/docs/design/%E8%9B%8A%E8%99%AB%E9%A5%A5%E9%A5%BF%E5%BA%A6%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1.md,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R83,同人机制,蛊道修仙 · 纪年与场景,文件实查,https://github.com/pgszz/-Cultivation-in-the-Gu-Realm/blob/7824364879904551346b71f100e3c52983fabaef/docs/design/%E8%BF%9C%E6%B8%B8%E7%BA%AA%E5%B9%B4.md,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R84,同人机制,重生文字模拟器 · 知识库,文件实查,https://github.com/normalSp/reborn-gu-zhenren/tree/35e01272d501506d0ccc4e4a7ae309a89703f4c9/src/canon,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R85,同人机制,重生文字模拟器 · 反例,文件实查,https://github.com/normalSp/reborn-gu-zhenren/blob/35e01272d501506d0ccc4e4a7ae309a89703f4c9/src/canon/gu-database.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R86,同人机制,重生文字模拟器 · 经济表,文件实查,https://github.com/normalSp/reborn-gu-zhenren/blob/35e01272d501506d0ccc4e4a7ae309a89703f4c9/src/canon/economy.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R87,同人机制,重生文字模拟器 · 仙蛊状态,文件实查,https://github.com/normalSp/reborn-gu-zhenren/blob/35e01272d501506d0ccc4e4a7ae309a89703f4c9/src/canon/timeline-immortal-gu-state.json,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R88,同人机制,万蛊图录,文件实查,https://github.com/zxs-1024/myriad-gu/tree/2cc600a5e58a5afb9313a01bfde9ef35b579c11e/data,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R89,同人机制,文字 MUD 的资料组织,目录实查,https://github.com/ccccshark/guzhenren-mud/tree/073ca053879b98d81c3b731c11dabb05c66dfa73/game,编号、名称和历史状态对上旧稿，未重访,核对具体条目
+R90,同人机制,角色卡更新源,目录实查,https://github.com/jiu871272-glitch/guzhenren-v2-updates/tree/d80a83e7373c3cce720ad258159555cbdf492a19,编号、名称和历史状态对上旧稿，未重访,核对具体条目
+R91,同人机制,酒馆助手更新源,目录实查,https://github.com/Faust114514/gu-card-updates/tree/e61b8e45fb329e4f5616adfd2f88678b0c91d9f7,编号、名称和历史状态对上旧稿，未重访,核对具体条目
+R92,同人机制,Omnimundia · 用户参考页,界面实查,https://omnimundia.cn/game/a3497844-61ce-491c-887d-00c3ccf1b9a7,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R93,方法与边界,InkForge · 长期记忆实验,页面实查,https://github.com/xun663/InkForge/tree/832bfe91e3b5a1b6ab442342d066e7aba2895465,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R94,方法与边界,问答检索项目,目录实查,https://github.com/husamemadH/reverend-insanity-rag/tree/10cee5c36fcac434b9f0bd702340f20085e3f8d0,编号、名称和历史状态对上旧稿，未重访,核对具体条目
+R95,方法与边界,续写人物关系图谱,文件实查,https://github.com/clarkwei-101/ReverendInsanity-Continuation/blob/19fa7e9433ef3c54c0cf9a0dc2b965c2646a02f7/%E7%9F%A5%E8%AF%86%E5%BA%93/%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE%E8%B0%B1.md,编号、名称和历史状态对上旧稿，未重访,重查版本、同源关系和适用范围
+R96,方法与边界,按进度开放关系的阅读器,团队实查,https://www.reddit.com/r/ReverendInsanity/comments/1yo9q9k/i_built_a_reader_that_tracks_where_you_are_in_ri/,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录
+R97,方法与边界,InkSoul 世界书说明,团队实查,https://github.com/heruixii/InkSoul-/blob/62d3cb47c02c44f2c71a38f7e7550778076ec229/docs/05-%E4%B8%96%E7%95%8C%E4%B9%A6/%E8%9B%8A%E7%9C%9F%E4%BA%BA%E4%B8%96%E7%95%8C%E4%B9%A6.md,编号、名称和历史状态对上旧稿，未重访,回原址核对上次记录

@@ -1,0 +1,13 @@
+flowchart TD
+    n0["感化方源"]:::core
+    n1["第 518 章"]:::point
+    n2["第 523 节"]:::point
+    n3["第 521 节"]:::point
+    n4["上下文有断点吗？"]:::gap
+    n0 -->|"B 旧仓文件"| n1
+    n0 -->|"B 正文首行"| n2
+    n0 -->|"D 外部目录"| n3
+    n1 -.->|"A C E 核衔接"| n4
+    classDef core fill:#154f51,stroke:#154f51,color:#ffffff,stroke-width:1.5px
+    classDef point fill:#eff7f5,stroke:#508679,color:#153e3a,stroke-width:1.2px
+    classDef gap fill:#fff3df,stroke:#b86a29,color:#793d13,stroke-width:1.6px,stroke-dasharray:5 3

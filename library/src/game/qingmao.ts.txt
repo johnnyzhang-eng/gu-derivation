@@ -1,0 +1,113 @@
+import {craftRules} from './craft-model.ts';
+import {definitionKey,holds,seedInstances} from './gu-instances.ts';
+import {seedCraft} from './craft.ts';
+import {seedLivelihood} from './livelihood.ts';
+import {closeCounter} from './living-identity.ts';
+import {facilities,qingmaoSites} from './facilities.ts';
+import {advanceAperture} from './path.ts';
+import {mapValue,mapWrite,finalizeAcquisitions} from './memory.ts';
+import {activeBalance,allocateSea,resolveBalance,type BalanceInput} from './balance.ts';
+import {addLiquorSeed,liquorAction} from './liquor.ts';
+import {firstRank,practiceAction} from './practice.ts';
+import {randomUUID,randomInt} from 'node:crypto';
+import {componentKey,key,integer,type State,type WorldSeed,type Posting} from './domain.ts';
+import {converse,quickTalk,rememberPlan} from './conversation.ts';
+import type {Lesson} from './lessons.ts';
+export const parameters={class:'C',recoveryPerMinute:20,refineCost:100,cultivateCost:50,refineSeconds:300,learningSeconds:120};
+const get=(s:State,id:string,type:string)=>s.components[componentKey(id,type)]?.value as any;
+const set=(s:State,id:string,type:string,value:any,visibility:'owner'|'secret'|'public'='owner')=>s.components[componentKey(id,type)]={entity:id,type,value,visibility};
+function grant(s:State,observer:string,fact:string,value:any,source:string,confidence=100,speaker?:string){mapWrite(s,observer,'knowledge',fact,{value,source,acquiredTick:s.meta.tick,eventRevision:s.meta.revision+1,confidence,lifeId:'current',scope:'current-branch',...(speaker?{speaker}:{})},s.entities[observer].kind==='npc'?'secret':'owner');}
+export function changeResource(s:State,owner:string,asset:string,delta:number,reason:string,postings:Posting[]){
+ const k=key(owner,asset),amount=integer((s.balances[k]?.amount??0)+delta);s.balances[k]={owner,asset,amount};postings.push({owner,asset,delta,reason},{owner:delta>0?'@source':'@sink',asset,delta:-delta,reason});
+}
+export function localAction(s:State,actor:string,a:any,postings:Posting[],lessons:Lesson[]=[]){
+ const params=get(s,actor,'scenario.qingmao')?.simulation??parameters;const me=s.entities[actor],at=me.location;const target=s.entities[a.target];let seconds=60,message='';
+ const present=()=>{if(!target||target.location!==at)throw Error('TARGET_NOT_PRESENT');};
+ if(get(s,actor,'cultivation')?.rank>=6&&['refine','distil','train','absorb','openStone','breakthrough','channel','cast','cultivate'].includes(a.kind))throw Error('IMMORTAL_PRACTICE_REQUIRED');
+ if(a.kind==='distil'||(a.kind==='feed'&&a.target==='grub')){
+  if(!activeBalance(s,actor))throw Error('BALANCE_RULE_REQUIRED');
+  const result=liquorAction(s,actor,a,postings);if(result)return result;
+ }
+ if(['train','absorb','openStone','breakthrough','channel','cast','cultivate'].includes(a.kind))return practiceAction(s,actor,a,postings);
+ if(a.kind==='talk'||a.kind==='interact'&&a.approach==='persuade'){
+  const conversation=a.kind==='talk'?quickTalk(s,actor,a.target):converse(s,actor,a.target,a.goal);
+  message=conversation.message;
+  grant(s,actor,'npc:'+target.id,{name:target.name,role:conversation.role},'当面交涉');
+  if(conversation.message.includes('我只听过你对外的说法')){
+   const report=mapValue(s,target.id,'knowledge','public:'+actor);
+   if(report)grant(s,actor,'heard:'+target.id+':aptitude',{speaker:target.name,publicClaim:report.value},'当面答复 · 对方称仅听过公开自述',report.confidence,target.id);
+  }
+  if(conversation.rumor)grant(s,actor,'rumor.herbs','山外可能有草药','未经证实的店家传闻',40,target.id);
+  if(a.kind==='talk'&&conversation.role==='teacher')grant(s,actor,'class.schedule','学堂授课在上午','学堂家老口述',100,target.id);
+ }
+ else if(a.kind==='interact'){
+  if(a.target){present();if(target.kind!=='npc')throw Error('NPC_REQUIRED');}
+  if(a.approach==='plan'){rememberPlan(s,actor,a.goal);message='记录了你授权的计划；未代替你执行后续关键选择';seconds=30;}
+  else if(/外形|模样|色泽|形状/.test(a.goal)&&/随身|手里|蛊虫/.test(a.goal)&&s.balances[key(actor,'moon')]?.amount){
+   const identified=mapValue(s,actor,'knowledge','identified:moon');
+   const appearance=s.entities.moon.name;
+   grant(s,actor,'observation:moon',{appearance},'亲身观察外形');
+   message=identified?'你再看了看那只已鉴定的蛊虫。':'蛊虫伏在掌心，色泽淡蓝，身形弯如月牙。只凭这点看不出它的来历。';
+  } else if(/路标|问路|道路|出口|辨路|四周的路/.test(a.goal)&&get(s,at!,'location.routes')){
+   const routes=get(s,at!,'location.routes') as string[],destinations=routes.map(id=>s.entities[id].name);
+   message='你沿眼前的路辨了辨方向。可通往'+destinations.join('、')+'。';
+   grant(s,actor,'observation:routes:'+at,{from:s.entities[at!].name,destinations},'现场辨路 · C 场景地理');
+   seconds=a.approach==='investigate'?180:60;
+  } else {grant(s,actor,'observation:'+at,{location:s.entities[at!].name,visibleNpcs:Object.values(s.entities).filter(e=>e.kind==='npc'&&e.location===at).map(e=>e.name)},'现场观察/调查，未发现其他确证');message='完成有限观察与调查，记录眼前可见信息；隐秘目的尚待进一步线索';seconds=a.approach==='investigate'?180:60;}
+ }
+ else if(a.kind==='observe'){if((get(s,actor,'cultivation')?.lightUntil??0)>s.meta.tick&&at==='trail'){
+ grant(s,actor,'trail.lightMarks','近处石面有浅痕，来历不明','借掌侧清辉亲眼观察 · C 场景');message='借着掌侧的清辉，近处石面上几道浅痕清晰可见。';
+ }if(at==='school')grant(s,actor,'school.exists',true,'亲身观察');grant(s,actor,'location:'+at,s.entities[at!].name,'观察');if(!message)message='观察了周围，记录可见信息';}
+ else if(a.kind==='learn'){if(!facilities(s,actor).includes('primer'))throw Error('SCHOOL_REQUIRED');seconds=params.learningSeconds;
+ for(const lesson of lessons)grant(s,actor,'lesson:'+lesson.id,{statement:lesson.statement,documentId:lesson.documentId,chunkId:lesson.chunkId,startByte:lesson.startByte,endByte:lesson.endByte,hash:lesson.hash,localOnly:lesson.localOnly},lesson.source);
+ grant(s,actor,'gu.moon.food','月光蛊食月兰花瓣，早晚喂养','QM-13/学堂公开讲义（C场景配置）');grant(s,actor,'cultivation.essence','真元用于催蛊，元石也可辅助修炼','QM-06/QM-08/学堂公开讲义（C场景配置）');message='从学堂获得有来源的蛊虫喂养和真元知识';}
+ else if(a.kind==='awaken'){if(!facilities(s,actor).includes('awakening')||get(s,actor,'cultivation')?.awakened)throw Error('AWAKENING_CONDITION');set(s,actor,'cultivation',{awakened:true,rank:1,aperture:'光膜',essenceCapacity:get(s,actor,'actor.private_attributes').aptitudeBasisPoints,progress:0});seconds=300;grant(s,actor,'self.aptitude',get(s,actor,'actor.private_attributes').aptitudeBasisPoints,'开窍亲历');message='完成开窍：希望蛊、光膜与元海依据QM-01/QM-05，时长为C模拟参数';}
+ else if(a.kind==='identify'){if(!facilities(s,actor).includes('reference')||!target||!['gu','item'].includes(target.kind)||!(target.kind==='gu'?holds(s,actor,target.id):s.balances[key(actor,target.id)]?.amount))throw Error('IDENTIFY_CONDITION');const definition=get(s,at!,'identification.catalog')?.[definitionKey(s,target.id)];if(!definition)throw Error('IDENTIFICATION_UNKNOWN');grant(s,actor,'identified:'+target.id,definition,'学堂公开图册比对（C模拟鉴定）');message=target.kind==='gu'?'通过图册比对鉴定知晓名称及食料':'叶片的脉络与本地草木册所载相合，标本名称已记入手记。';}
+ else if(a.kind==='refine'){if(!target||target.kind!=='gu'||!mapValue(s,actor,'knowledge','identified:'+target.id)||!get(s,actor,'cultivation')?.awakened||!s.balances[key(actor,target.id)]?.amount)throw Error('REFINE_CONDITION');if(get(s,target.id,'gu.owner'))throw Error('ALREADY_REFINED');changeResource(s,actor,'essence',-params.refineCost,'refinement',postings);set(s,target.id,'gu.owner',actor,'secret');seconds=params.refineSeconds;message='基础炼化完成；本场景C类简化条件，不代表全套炼蛊概率';}
+ else if(a.kind==='feed'){if(!target||get(s,target.id,'gu.owner')!==actor||!mapValue(s,actor,'knowledge','identified:'+target.id))throw Error('FEED_CONDITION');const last=get(s,target.id,'gu.lastFed');if(last!=null&&s.meta.tick<last+firstRank.mealInterval)throw Error('GU_ALREADY_FED');if((s.balances[key(actor,'petals')]?.amount??0)<2)throw Error('FOOD_REQUIRED');changeResource(s,actor,'petals',-2,'feeding',postings);set(s,target.id,'gu.lastFed',s.meta.tick,'secret');message='喂养月光蛊，消耗两片月兰花瓣（QM-13）';}
+ else if(a.kind==='explore'){if(!facilities(s,actor).includes('survey'))throw Error('TRAIL_REQUIRED');seconds=300;const r=s.meta.rng;const next=(Math.imul(r,1664525)+1013904223)>>>0;s.meta.rng=next||1;const fatigue=get(s,actor,'actor.fatigue')??0;set(s,actor,'actor.fatigue',fatigue+1);grant(s,actor,at+'.risk',next%2?'发现兽迹，本段探索中止':'走过一段山径，没有找到财物','探索亲历');if(get(s,actor,'craft.book')&&next%2){
+  grant(s,actor,'observation:trailDanger',{place:at,until:s.meta.tick+seconds+craftRules.trailAlert},'山径亲见新鲜兽迹 · C 类警戒');
+  message='草丛后留着新鲜兽迹。你先停下脚步，两小时内不宜在这里行功。';
+ }else message='探索结算，未凭空生成机缘或资源';}
+ else throw Error('UNSUPPORTED_LOCAL_ACTION');return {seconds,message};
+}
+export function advanceLocal(s:State,actor:string,start:number,postings:Posting[],passiveRecovery=true){
+ if(!get(s,actor,'scenario.qingmao'))return;
+ finalizeAcquisitions(s);
+ const c=get(s,actor,'cultivation');if(c?.awakened&&c.rank>=6)advanceAperture(s,actor,start,postings);
+ else if(c?.awakened&&passiveRecovery){const remainder=get(s,actor,'essence.seconds')??0;const total=remainder+s.meta.tick-start;const minutes=Math.floor(total/60);set(s,actor,'essence.seconds',total%60);const amount=s.balances[key(actor,'essence')]?.amount??0;const wanted=minutes*get(s,actor,'scenario.qingmao').simulation.recoveryPerMinute;
+ if(activeBalance(s,actor))allocateSea(s,actor,wanted,'essence.recovery',postings);
+ else {const gain=Math.min(c.essenceCapacity-amount,wanted);if(gain>0)changeResource(s,actor,'essence',gain,'essence.recovery',postings);}}
+ // V2 worlds resolve presence and learning at the actual route step in the same turn.
+ if(get(s,'gate','npc.host'))return;
+ // A trip away and back may both be inside a single long action.
+ const merchant=get(s,'vendor','npc.schedule');
+ if(merchant&&merchant.period!==Math.floor(s.meta.tick/600))closeCounter(s,actor);
+ for(const npc of Object.values(s.entities).filter(e=>e.kind==='npc')){const schedule=get(s,npc.id,'npc.schedule');if(!schedule)continue;const period=Math.floor(s.meta.tick/600),old=schedule.period; if(period!==old){npc.location=period%2===0?schedule.home:schedule.away;schedule.period=period;set(s,npc.id,'npc.schedule',schedule,'secret');grant(s,npc.id,'self.schedule',npc.location,'自身日程');}if(npc.location===s.entities[actor].location&&!mapValue(s,npc.id,'knowledge','public:'+actor))grant(s,npc.id,'public:'+actor,get(s,actor,'actor.public_claims'),'当面获知公开自述，未经真伪鉴定',60);}
+}
+export function qingmaoSeed(name='新入族的少年',options:{aptitude?:number;publicAptitude?:number;randomSeed?:number;balance?:BalanceInput;livelihood?:boolean;livingVersion?:1|2;craftVersion?:1;instanceVersion?:1}={}):WorldSeed{
+ const aptitude=options.aptitude??(3000+((options.randomSeed??Date.now())%3000));integer(aptitude,1);if(aptitude>10000)throw Error('APTITUDE_RANGE');const pub=options.publicAptitude??aptitude;integer(pub,1);if(pub>10000)throw Error('APTITUDE_RANGE');
+ const entities:any[]=[['player','actor',name,'gate'],['elder','npc','学堂家老','school'],['vendor','npc','古月寨商贩（原创）','market'],['guard','npc','族中巡守（原创）','gate'],['coin','asset','元石',null],['essence','asset','真元计量（C参数）',null],['petals','item','月兰花瓣',null],['moon','gu','淡蓝月牙状未知蛊虫',null],['sample','item','灰绿色的干叶',null]];
+ const routes:Record<string,string[]>={gate:['school','market','spring','trail'],school:['gate'],market:['gate'],spring:['gate'],trail:['gate']};for(const [id,name]of Object.entries({gate:'古月山寨入口',school:'学堂',market:'寨中交易处',spring:'地下灵泉开窍处',trail:'青茅山山径'}))entities.push([id,'location',name,null]);
+ const components:any[]=[];const add=(entity:string,type:string,value:any,visibility='secret')=>components.push({entity,type,value,visibility});for(const [id,paths]of Object.entries(routes))add(id,'location.routes',paths,'public');
+ add('player','scenario.qingmao',{version:1,practiceVersion:firstRank.version,facts:['QM-01','QM-05','QM-13','QM-19','QM-20'],simulation:{...parameters,recoveryPerMinute:Math.max(1,Math.round(aptitude*parameters.recoveryPerMinute/5000))}});add('player','actor.private_attributes',{aptitudeBasisPoints:aptitude});add('player','actor.public_claims',options.aptitude===undefined&&options.publicAptitude===undefined?{aptitude:'未鉴定'}:{aptitudeBasisPoints:pub},'public');add('player','actor.fatigue',20,'owner');add('player','cultivation',{awakened:false},'owner');add('player','knowledge',options.aptitude===undefined?{}:{'self.aptitude':{value:aptitude,source:'自定义开局确认',acquiredTick:0,eventRevision:0,confidence:100,lifeId:'current'}},'owner');add('player','memory.previous_life',{events:[]});
+ add('school','identification.catalog',{sample:{name:'青苔叶标本',source:'C 类原创 · 学堂草木册'},moon:{name:'月光蛊',rank:1,food:'月兰花瓣',source:'QM-13'}},'secret');add('moon','gu.definition',{name:'月光蛊',rank:1,food:'月兰花瓣',source:'QM-13'});add('vendor','market.catalog',{petals:{unitPrice:1,currency:'coin'}});
+ for(const [id,home,away,role]of [['elder','school','gate','teacher'],['vendor','market','gate','merchant'],['guard','gate','trail','guard']]){add(id,'npc.identity',{role,interests:'维持家族秩序/自身资源，不无条件服务玩家'});add(id,'npc.schedule',{home,away,period:0});add(id,'knowledge',{});}
+ for(const [id,sites] of Object.entries(qingmaoSites))add(id,'location.facilities',[...sites],'public');
+ if(options.balance){add('player','practice.balance',resolveBalance(options.balance),'owner');
+  for(const [id,efficiency] of Object.entries({spring:100,school:100,gate:85,market:75,trail:60}))add(id,'location.practice',{quiet:!['market','trail'].includes(id),efficiency},'public');
+ }
+ const seed:WorldSeed={worldId:randomUUID(),playerId:'player',seed:options.randomSeed||(options.craftVersion?randomInt(1,0x100000000):12345),entities:entities.map(([id,kind,name,location])=>({id,kind,name,location})),components,balances:[{owner:'player',asset:'coin',amount:20},{owner:'player',asset:'moon',amount:1},{owner:'player',asset:'sample',amount:1},{owner:'player',asset:'petals',amount:8},{owner:'player',asset:'essence',amount:0},{owner:'vendor',asset:'petals',amount:100},{owner:'vendor',asset:'coin',amount:10}]};
+ if(options.livingVersion!==undefined&&(options.livelihood!==true||![1,2].includes(options.livingVersion)))throw Error('LIVING_VERSION');
+ if(options.livelihood===true)seedLivelihood(seed,options.livingVersion);
+ if(options.balance)addLiquorSeed(seed);
+ if(options.craftVersion!==undefined){
+  if(options.craftVersion!==1||!options.balance||options.livingVersion!==2)throw Error('CRAFT_VERSION');
+  seedCraft(seed);
+ }
+ if(options.instanceVersion!==undefined){
+  if(options.instanceVersion!==1||options.craftVersion!==1)throw Error('INSTANCE_VERSION');
+  seedInstances(seed);
+ }
+ return seed;
+}

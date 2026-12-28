@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "issues": [
+    {
+      "id": "kx2-issue:fuel",
+      "kind": "scope_difference",
+      "title": "修为、真元、实际蛊效",
+      "resolution": "按蛊师、蛊虫、所用真元和当地压制四个条件取值。授课举例及个人耗量不能写成通用比例。",
+      "assertionIds": [
+        "kx2:aperture:lesson-equivalence",
+        "kx2:moonlight:senior-caster",
+        "kx2:bai-ning-bing:lower-fuel-choice",
+        "kx2:second-aperture:regional-pressure",
+        "kx2:moon-glow:monkey-fight-cost",
+        "kx2:aperture:golden-stages"
+      ]
+    },
+    {
+      "id": "kx2-issue:break",
+      "kind": "sample_boundary",
+      "title": "常规跨转和特殊冲关",
+      "resolution": "方源有独力、借他人真元、借自己的另一窍以及特殊蛊改造等不同经历。四升五与二升三的代价须逐条读取。",
+      "assertionIds": [
+        "kx2:aperture:fourth-to-fifth",
+        "kx2:aperture:third-to-fourth",
+        "kx2:second-aperture:mutual-transfer",
+        "kx2:burial-gu:third-rank-transition",
+        "kx2:relic-family:small-stage-boundary",
+        "kx2:stone-aperture:emergency-peak"
+      ]
+    },
+    {
+      "id": "kx2-issue:foreign",
+      "kind": "scope_difference",
+      "title": "他人真元何时相冲",
+      "resolution": "直接灌注、情同骨肉转送、本人双窍不是同一机制。变更真元气息、承载余量和元海异色必须分别处理。",
+      "assertionIds": [
+        "kx2:aperture:foreign-essence",
+        "kx2:clean-water:foreign-traces",
+        "kx2:kin-transfer:recipient-ownership",
+        "kx2:kin-transfer:aperture-load",
+        "kx2:second-aperture:mutual-transfer",
+        "kx2:burial-gu:residue"
+      ]
+    },
+    {
+      "id": "kx2-issue:yield",
+      "kind": "sample_boundary",
+      "title": "转送率的分母",
+      "resolution": "卷轴五档的分母是送出量，单次往返还要计两次损耗。各方的元海总容量没有在此统一换算。",
+      "assertionIds": [
+        "kx2:kin-transfer:scroll-yields",
+        "kx2:kin-transfer:round-trip"
+      ]
+    },
+    {
+      "id": "kx2-issue:wine",
+      "kind": "scope_difference",
+      "title": "酒、酒雾与逆炼材料",
+      "resolution": "饮酒、凝练真元生成的酒雾、炼制时的酒液分别消耗。用不同辅蛊逆炼会改变产物；后期酒虫的单餐定量仍缺。",
+      "assertionIds": [
+        "kx2:liquor:mist-account",
+        "kx2:liquor:provisioning",
+        "kx2:four-flavour:monkey-wine",
+        "kx2:four-flavour:reverse-outputs",
+        "kx2:four-flavour:reverse-alternatives"
+      ]
+    },
+    {
+      "id": "kx2-issue:route",
+      "kind": "era_difference",
+      "title": "九眼之后的配方边界",
+      "resolution": "卷二所述四转路线和首批八转酒虫传闻没有获核实的衔接。邀月路线是青书的介绍。七香、九眼的完整喂养表缺证。",
+      "assertionIds": [
+        "kx2:nine-eye:recipe-frontier",
+        "kx2:seven-scent:moon-summons-branch",
+        "kx2:seven-scent:silver-refinement",
+        "kx2:nine-eye:manufacturing-loss"
+      ]
+    },
+    {
+      "id": "kx2-issue:market",
+      "kind": "sample_boundary",
+      "title": "奖励、职位与市价",
+      "resolution": "按当届公告和任职名单处理。猎物兑现属于学堂补助，不能作为市场套利价格。",
+      "assertionIds": [
+        "kx2:academy:midyear-rules",
+        "kx2:academy:reward-vs-market",
+        "kx2:academy:early-promotion-prize",
+        "kx2:academy:class-offices"
+      ]
+    },
+    {
+      "id": "kx2-issue:knowledge",
+      "kind": "perspective_difference",
+      "title": "谁看得到谁的动机",
+      "resolution": "同学可见弃任；方正的内心比较、方源竞价策略、族长私下评价各有独立来源。后续人格推导另表存放。",
+      "assertionIds": [
+        "kx2:fang-yuan:declines-class-office",
+        "kx2:fang-zheng:office-comparison",
+        "kx2:jia-fu:recruitment-information",
+        "kx2:fang-yuan:engineered-bids",
+        "kx2:gu-yue-bo:assessment-of-fang-yuan"
+      ]
+    },
+    {
+      "id": "kx2-issue:branch",
+      "kind": "timeline_difference",
+      "title": "回忆、观察和推测",
+      "resolution": "采蜜与猎猪来自两个历程；雷冠头狼的日期来自前世，东门狂电狼装备敛息蛊只是方源推测。",
+      "assertionIds": [
+        "kx2:academy:exam-branch",
+        "kx2:fang-yuan:checks-divergent-history",
+        "kx2:qingmao:east-gate-breach"
+      ]
+    },
+    {
+      "id": "kx2-issue:recovery",
+      "kind": "scope_difference",
+      "title": "疗伤对象与负担",
+      "resolution": "自力更生蛊限本人，强化过的筋腱另有恢复成本。魂魄的疲劳、受伤、总量增长与狼化程度不可混作一项。",
+      "assertionIds": [
+        "kx2:self-reliance:healing-target",
+        "kx2:self-reliance:altered-tissue",
+        "kx2:guts:growth-vs-refining",
+        "kx2:wolf-soul4:strength-dilution",
+        "kx2:essence-spirit:recovery-tradeoff"
+      ]
+    },
+    {
+      "id": "kx2-issue:wolf",
+      "kind": "unknown",
+      "title": "狼魂蛊配方与魂魄承载上限",
+      "resolution": "不同转数的魂材有依据，但没有完整配料、每份魂力的控狼额度或统一成功率。",
+      "assertionIds": [
+        "kx2:wolf-soul4:refinement-material",
+        "kx2:wolf-soul4:command-burden"
+      ]
+    },
+    {
+      "id": "kx2-issue:group",
+      "kind": "scope_difference",
+      "title": "杀招、部件及拆招判断",
+      "resolution": "单蛊、组合杀招和蛊屋各有独立效果。混编兽群协同已发生，打断后的结果是战时判断。",
+      "assertionIds": [
+        "kx2:three-hearts:command",
+        "kx2:bone-chariot:mortal-gu-house",
+        "kx2:ice-storm:composition"
+      ]
+    },
+    {
+      "id": "kx2-issue:ten",
+      "kind": "scope_difference",
+      "title": "十绝资质的修炼收益",
+      "resolution": "高品质真元对北冥冰魄体既能强化温养也会使处境恶化，不能只取提升的一面。本批没有确定自爆时刻。",
+      "assertionIds": [
+        "kx2:ice-physique:passive-nourishment",
+        "kx2:nine-eye:physique-tradeoff",
+        "kx2:bai-ning-bing:lower-fuel-choice",
+        "kx2:nine-eye:transfer-combination"
+      ]
+    },
+    {
+      "id": "kx2-issue:public",
+      "kind": "perspective_difference",
+      "title": "公示征集与私人利益",
+      "resolution": "榜单证明公开要求，生机叶市场影响属于叙述提供的背景。不能据此把全部伤员或学员都设为知晓药姬动机。",
+      "assertionIds": [
+        "kx2:nine-leaf:wartime-requisition",
+        "kx2:yao-ji:leaf-market-interest"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "BT-01",
+    "documentId": "gu-zhen-ren-main/v1/c90",
+    "chunkId": "84fd4f68d898354511fd6273262698ec6a12097323c8472d50821b4e787703fe",
+    "startByte": 9175,
+    "endByte": 9304,
+    "hash": "0a84f1d3158508a00e775aad9e9e3a0cde640b407e8139f3235967aa60cab715",
+    "grade": "A",
+    "statement": "冲关需要在较短时间里集中足够的冲击力量破开晶膜。",
+    "scope": "一转巅峰冲击二转的个案描述"
+  },
+  {
+    "id": "BT-02",
+    "documentId": "gu-zhen-ren-main/v1/c90",
+    "chunkId": "84fd4f68d898354511fd6273262698ec6a12097323c8472d50821b4e787703fe",
+    "startByte": 9673,
+    "endByte": 9886,
+    "hash": "e355f5cff879d4b8fb6e607c0aefd18277a0086cf3b0293695fed1c06c9abd0b",
+    "grade": "A",
+    "statement": "角色估计通常需约五成五墨绿真元；原文明确保留特殊情况。",
+    "scope": "人物经验判断，不能当作绝对门槛"
+  },
+  {
+    "id": "BT-03",
+    "documentId": "gu-zhen-ren-main/v1/c91",
+    "chunkId": "e126822462888e55be9d2db04fed3116b032e28c10621b923a495cefdae2bd4c",
+    "startByte": 6734,
+    "endByte": 7128,
+    "hash": "afdd997109e1e3e00bf332aeb3b10b2dbbb92e44bfc5e6f761ab734d73befc46",
+    "grade": "A",
+    "statement": "以元石补充配合持续冲刷，可在资质受限时以长时间尝试突破。",
+    "scope": "方源案例，充分条件和通用耗时未给出"
+  },
+  {
+    "id": "BT-04",
+    "documentId": "gu-zhen-ren-main/v1/c92",
+    "chunkId": "9d237d893042fea99b5b11d67263a4e0f8b67540d79df6e4799c5b0cce0e3d44",
+    "startByte": 4922,
+    "endByte": 5261,
+    "hash": "7a0df5f67276645fce16ff1dacb52ccc22995dbea408a6488fea37053ab7bc64",
+    "grade": "A",
+    "statement": "晶膜被突破后生出新光膜。二转初阶赤铁真元初生时与残存青铜真元并存。",
+    "scope": "升至二转的实际过程"
+  }
+]

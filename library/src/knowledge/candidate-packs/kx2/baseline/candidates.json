@@ -1,0 +1,5194 @@
+{
+  "format": "guzhenren.candidate-batch",
+  "schemaVersion": 1,
+  "batchId": "kx1-20261211",
+  "createdAt": "2026-12-11",
+  "extractor": "Codex / local-evidence-curation-v1",
+  "corpusHash": "e2801188971b9ea79a223ef01d8eaacd60f135b7b9dc43699e6db8ea97656725",
+  "indexer": "line-byte-bigram-v1",
+  "indexFileHash": "2ce3e59ffd99b1d1c77e35829fdd1921e4e38d086c77215becaaf3614ba35f40",
+  "entities": [
+    {
+      "id": "kx-entity:white-jade",
+      "name": "白玉蛊",
+      "category": "蛊虫",
+      "rank": 2,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.99.50-53"
+      ]
+    },
+    {
+      "id": "kx-entity:jade-skin",
+      "name": "玉皮蛊",
+      "category": "蛊虫",
+      "rank": 1,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.98.28"
+      ]
+    },
+    {
+      "id": "kx-entity:white-boar",
+      "name": "白豕蛊",
+      "category": "蛊虫",
+      "rank": 1,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.98.30-34"
+      ]
+    },
+    {
+      "id": "kx-entity:moon-glow",
+      "name": "月芒蛊",
+      "category": "蛊虫",
+      "rank": 2,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.98.32-35"
+      ]
+    },
+    {
+      "id": "kx-entity:moon-raiment",
+      "name": "月霓裳",
+      "category": "蛊虫",
+      "rank": 2,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.98.48-51"
+      ]
+    },
+    {
+      "id": "kx-entity:nine-leaf",
+      "name": "九叶生机草",
+      "category": "蛊虫",
+      "rank": 2,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.106.30-33"
+      ]
+    },
+    {
+      "id": "kx-entity:ear-grass",
+      "name": "地听肉耳草",
+      "category": "蛊虫",
+      "rank": 2,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.128.29-32"
+      ]
+    },
+    {
+      "id": "kx-entity:hidden-scale",
+      "name": "隐鳞蛊",
+      "category": "蛊虫",
+      "rank": 2,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.121.76-80"
+      ]
+    },
+    {
+      "id": "kx-entity:wood-charm",
+      "name": "木魅蛊",
+      "category": "蛊虫",
+      "rank": 3,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.126.78"
+      ]
+    },
+    {
+      "id": "kx-entity:bamboo-gentleman",
+      "name": "竹君子",
+      "category": "蛊虫",
+      "rank": 4,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.57.70-73"
+      ]
+    },
+    {
+      "id": "kx-entity:liquor",
+      "name": "酒虫",
+      "category": "蛊虫",
+      "rank": 1,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.105.10-12"
+      ]
+    },
+    {
+      "id": "kx-entity:four-flavour",
+      "name": "四味酒虫",
+      "category": "蛊虫",
+      "rank": 2,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:2.127.17-18"
+      ]
+    },
+    {
+      "id": "kx-entity:seven-scent",
+      "name": "七香酒虫",
+      "category": "蛊虫",
+      "rank": 3,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:2.127.17-18"
+      ]
+    },
+    {
+      "id": "kx-entity:nine-eye",
+      "name": "九眼酒虫",
+      "category": "蛊虫",
+      "rank": 4,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:2.127.17-18"
+      ]
+    },
+    {
+      "id": "kx-entity:toad",
+      "name": "癞土蛤蟆",
+      "category": "蛊虫",
+      "rank": 2,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.42.59"
+      ]
+    },
+    {
+      "id": "kx-entity:slave-r3",
+      "name": "奴隶蛊",
+      "category": "蛊虫",
+      "rank": 3,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:3.17.87-89"
+      ]
+    },
+    {
+      "id": "kx-entity:aperture",
+      "name": "空窍",
+      "category": "修炼体系",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.33.47-50"
+      ]
+    },
+    {
+      "id": "canon:fang-yuan",
+      "name": "方源",
+      "category": "人物",
+      "rank": null,
+      "aliases": [
+        "古月方源"
+      ],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.55.19-22"
+      ]
+    },
+    {
+      "id": "kx-entity:red-essence",
+      "name": "赤铁真元",
+      "category": "修炼体系",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.145.26-30"
+      ]
+    },
+    {
+      "id": "kx-entity:red-relic",
+      "name": "赤铁舍利蛊",
+      "category": "蛊虫",
+      "rank": 2,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.111.9-11"
+      ]
+    },
+    {
+      "id": "kx-entity:extreme",
+      "name": "十绝体",
+      "category": "修炼体系",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.135.35-42"
+      ]
+    },
+    {
+      "id": "kx-entity:ice-physique",
+      "name": "北冥冰魄体",
+      "category": "修炼体系",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.135.41-45"
+      ]
+    },
+    {
+      "id": "kx-entity:fusion",
+      "name": "合炼",
+      "category": "修炼体系",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.98.41-46"
+      ]
+    },
+    {
+      "id": "kx-entity:qing-shu",
+      "name": "古月青书",
+      "category": "人物",
+      "rank": null,
+      "aliases": [
+        "青书"
+      ],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.138.39-45"
+      ]
+    },
+    {
+      "id": "kx-entity:bai-ning-bing",
+      "name": "白凝冰",
+      "category": "人物",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.135.41-45"
+      ]
+    },
+    {
+      "id": "kx-entity:yao-ji",
+      "name": "古月药姬",
+      "category": "人物",
+      "rank": null,
+      "aliases": [
+        "药姬"
+      ],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.154.31-37"
+      ]
+    },
+    {
+      "id": "kx-entity:jia-fu",
+      "name": "贾富",
+      "category": "人物",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.55.5-8"
+      ]
+    },
+    {
+      "id": "kx-entity:jia-jin-sheng",
+      "name": "贾金生",
+      "category": "人物",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.55.5-8"
+      ]
+    },
+    {
+      "id": "kx-entity:life-leaf",
+      "name": "生机叶",
+      "category": "蛊虫",
+      "rank": 1,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.106.45-48"
+      ]
+    },
+    {
+      "id": "kx-entity:black-boar",
+      "name": "黑豕蛊",
+      "category": "蛊虫",
+      "rank": 1,
+      "aliases": [
+        "黒豕蛊"
+      ],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.45.15-17",
+        "ev:1.44.62-63"
+      ]
+    },
+    {
+      "id": "kx-entity:silver-relic",
+      "name": "白银舍利蛊",
+      "category": "蛊虫",
+      "rank": 3,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.111.8-13"
+      ]
+    },
+    {
+      "id": "kx-entity:jia-caravan",
+      "name": "贾家商队",
+      "category": "势力",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.45.23-25",
+        "ev:1.45.30-35"
+      ]
+    },
+    {
+      "id": "kx-entity:stone",
+      "name": "元石",
+      "category": "资源与经济",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.43.17-19"
+      ]
+    },
+    {
+      "id": "kx-entity:qingmao-alliance",
+      "name": "青茅山三寨联盟",
+      "category": "势力",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.124.55-64"
+      ]
+    },
+    {
+      "id": "kx-entity:alliance-slope",
+      "name": "会盟坡",
+      "category": "地理",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.124.57-64"
+      ]
+    },
+    {
+      "id": "kx-entity:huanglong",
+      "name": "黄龙江",
+      "category": "地理",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:2.1.2-5"
+      ]
+    },
+    {
+      "id": "kx-entity:qingmao",
+      "name": "青茅山",
+      "category": "地理",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.39.5-8"
+      ]
+    },
+    {
+      "id": "kx-entity:relic-family",
+      "name": "舍利蛊",
+      "category": "蛊虫",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.111.9-11"
+      ]
+    },
+    {
+      "id": "kx-entity:dao-marks",
+      "name": "道痕",
+      "category": "流派与道痕",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:4.201.17-21"
+      ]
+    },
+    {
+      "id": "kx-entity:sovereign-body",
+      "name": "至尊仙体",
+      "category": "修炼体系",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:5.164.59-66"
+      ]
+    },
+    {
+      "id": "kx-entity:strength-path",
+      "name": "力道",
+      "category": "流派与道痕",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:2.81.86-92"
+      ]
+    },
+    {
+      "id": "kx-entity:space-time",
+      "name": "宇道与宙道",
+      "category": "流派与道痕",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:2.184.43-47"
+      ]
+    },
+    {
+      "id": "kx-entity:rockmen",
+      "name": "石人",
+      "category": "种族与生灵",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:3.7.78-85"
+      ]
+    },
+    {
+      "id": "kx-entity:hairymen",
+      "name": "毛民",
+      "category": "种族与生灵",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:4.211.38-42"
+      ]
+    },
+    {
+      "id": "kx-entity:merfolk",
+      "name": "鲛人",
+      "category": "种族与生灵",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:6.275.34-38"
+      ]
+    },
+    {
+      "id": "kx-entity:snowmen",
+      "name": "雪民",
+      "category": "种族与生灵",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:5.565.55-60"
+      ]
+    },
+    {
+      "id": "kx-entity:spring-autumn-r6",
+      "name": "春秋蝉",
+      "category": "蛊虫",
+      "rank": 6,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:4.321.11-19"
+      ]
+    },
+    {
+      "id": "kx-entity:fate",
+      "name": "宿命蛊",
+      "category": "蛊虫",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:5.943.105-111"
+      ]
+    },
+    {
+      "id": "kx-entity:luck",
+      "name": "气运",
+      "category": "天地法则",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:4.32.68-76"
+      ]
+    },
+    {
+      "id": "kx-entity:immortal-gu",
+      "name": "仙蛊",
+      "category": "蛊虫",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:4.198.45-48"
+      ]
+    },
+    {
+      "id": "kx-entity:liquor-r8",
+      "name": "酒虫",
+      "category": "蛊虫",
+      "rank": 8,
+      "aliases": [],
+      "attestation": "reported_rumor",
+      "evidenceIds": [
+        "ev:5.170.15-18"
+      ]
+    },
+    {
+      "id": "kx-entity:moonlight",
+      "name": "月光蛊",
+      "category": "蛊虫",
+      "rank": 1,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.98.30-34"
+      ]
+    },
+    {
+      "id": "kx-entity:small-light",
+      "name": "小光蛊",
+      "category": "蛊虫",
+      "rank": 1,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.98.30-34"
+      ]
+    },
+    {
+      "id": "kx-entity:hidden-stone",
+      "name": "隐石蛊",
+      "category": "蛊虫",
+      "rank": 1,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.121.76-80"
+      ]
+    },
+    {
+      "id": "kx-entity:fish-scale",
+      "name": "鱼鳞蛊",
+      "category": "蛊虫",
+      "rank": null,
+      "aliases": [],
+      "attestation": "source_attested",
+      "evidenceIds": [
+        "ev:1.123.49-51"
+      ]
+    }
+  ],
+  "assertions": [
+    {
+      "id": "kx1:white-jade:fusion",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:white-jade",
+      "predicate": "fusion",
+      "value": "白豕蛊和玉皮蛊可合炼出二转白玉蛊，方源在青茅山实际炼成。",
+      "unit": null,
+      "attributes": {
+        "guInputs": {
+          "kx-entity:white-boar": 1,
+          "kx-entity:jade-skin": 1
+        },
+        "product": "kx-entity:white-jade"
+      },
+      "conditions": [
+        "方源取得两种主蛊后"
+      ],
+      "exceptions": [
+        "主蛊组合没有列尽辅料。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "fdb1eb3c34b4a96a4a1a1f8639ed9ea137220729d834f61c46ec59614e9d70d9",
+          "hash": "9961f6fd5cac9b79e4f5fdab65e1c0f5b3c40b42a419a4332cc2808704d7d964",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.99.43-47"
+        },
+        {
+          "chunkId": "fdb1eb3c34b4a96a4a1a1f8639ed9ea137220729d834f61c46ec59614e9d70d9",
+          "hash": "9961f6fd5cac9b79e4f5fdab65e1c0f5b3c40b42a419a4332cc2808704d7d964",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.99.50-53"
+        },
+        {
+          "chunkId": "ba20ea4d36b2cf9b2323178763d8e54fe11adf4dff65a6899b609a96898db5b0",
+          "hash": "a87139922caedd348f448b8113ba04e523546eac27f921d698f997acf80ea28a",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.99.50-53"
+        },
+        {
+          "chunkId": "81963e5f3545e9e3d5f6b57281b063c1f4eca8451a5e3b6fed8c8201e676bc0c",
+          "hash": "084a76d0d350e3c204b2a4c4b6563fe4f20b55b766a90efe663ff1e6d036cc41",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.100.50-53"
+        }
+      ]
+    },
+    {
+      "id": "kx1:white-jade:recipe-variant",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:white-jade",
+      "predicate": "recipe-variant",
+      "value": "方源在白玉蛊旧方上加用野猪王的雪獠牙。叙述把这一改良的发现放在原先历史的一百五十年后。",
+      "unit": null,
+      "attributes": {
+        "addedMaterial": "野猪王雪獠牙",
+        "effectDirection": "提高成功机会",
+        "probability": null
+      },
+      "conditions": [
+        "方源凭前世知识采用后来改良的做法"
+      ],
+      "exceptions": [
+        "原文只给出成功机会增加的方向。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:formula",
+        "kx1-issue:access"
+      ],
+      "sources": [
+        {
+          "chunkId": "fdb1eb3c34b4a96a4a1a1f8639ed9ea137220729d834f61c46ec59614e9d70d9",
+          "hash": "9961f6fd5cac9b79e4f5fdab65e1c0f5b3c40b42a419a4332cc2808704d7d964",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.99.43-47"
+        }
+      ]
+    },
+    {
+      "id": "kx1:white-jade:upkeep",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:white-jade",
+      "predicate": "upkeep",
+      "value": "白玉蛊维持防护时持续汲取真元，石猴每次击中方源都会使消耗增加。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "地下石林实战，防护已开启"
+      ],
+      "exceptions": [
+        "此例没有每击或每秒的固定扣量。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "0b3fff93b49b23173927897aa89c26fb4592689ab82eb7d7125353d063969b0f",
+          "hash": "926e19dfee32504ec19788ed29c2aa82be2518b3bfc6f5d54bd7045befab262e",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.100.12-16"
+        }
+      ]
+    },
+    {
+      "id": "kx1:white-jade:feed",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:white-jade",
+      "predicate": "feed",
+      "value": "二转白玉蛊每二十日喂八两玉石。",
+      "unit": "两",
+      "attributes": {
+        "intervalDays": 20,
+        "amount": 8,
+        "unit": "两",
+        "food": "玉石"
+      },
+      "conditions": [
+        "青茅山所述白玉蛊日常饲养"
+      ],
+      "exceptions": [
+        "同系列玉皮蛊有另一套定额。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "ba20ea4d36b2cf9b2323178763d8e54fe11adf4dff65a6899b609a96898db5b0",
+          "hash": "a87139922caedd348f448b8113ba04e523546eac27f921d698f997acf80ea28a",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.99.53"
+        },
+        {
+          "chunkId": "81963e5f3545e9e3d5f6b57281b063c1f4eca8451a5e3b6fed8c8201e676bc0c",
+          "hash": "084a76d0d350e3c204b2a4c4b6563fe4f20b55b766a90efe663ff1e6d036cc41",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.100.51-55"
+        }
+      ]
+    },
+    {
+      "id": "kx1:jade-skin:feed",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:jade-skin",
+      "predicate": "feed",
+      "value": "玉皮蛊的喂养量为每十日二两玉石。",
+      "unit": "两",
+      "attributes": {
+        "intervalDays": 10,
+        "amount": 2,
+        "unit": "两",
+        "food": "玉石"
+      },
+      "conditions": [
+        "一转玉皮蛊"
+      ],
+      "exceptions": [
+        "升炼为白玉蛊后，周期与食量都要另查。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "46ee1cc5a7b2e7730089d12113696c7708375377824f08a4f903b539ee74eb59",
+          "hash": "15aa45ba15872a05ceeaa6c6c9f573bda3af8fce9301ad58e42a013cde329307",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.98.30-34"
+        },
+        {
+          "chunkId": "622e60b1c281d9c53b63000c196130886296712489b4efe09435f99651c709a3",
+          "hash": "7c573ca2d0967c057bd477d799878f07ae7cd79b3fe99514db3bb9edac005dd9",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.98.30-34"
+        },
+        {
+          "chunkId": "81963e5f3545e9e3d5f6b57281b063c1f4eca8451a5e3b6fed8c8201e676bc0c",
+          "hash": "084a76d0d350e3c204b2a4c4b6563fe4f20b55b766a90efe663ff1e6d036cc41",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.100.51-54"
+        }
+      ]
+    },
+    {
+      "id": "kx1:white-boar:feed",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:white-boar",
+      "predicate": "feed",
+      "value": "黑、白两种豕蛊都以猪肉为食，书中给出的常规量是每五日一头成年猪的肉。",
+      "unit": "头成年猪的肉",
+      "attributes": {
+        "intervalDays": 5,
+        "amount": 1,
+        "unit": "头成年猪的肉",
+        "also": "kx-entity:black-boar"
+      },
+      "conditions": [
+        "凡蛊黑豕蛊、白豕蛊"
+      ],
+      "exceptions": [
+        "成年猪是原文计量基准，缺少统一重量换算。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "502232a9c0ad2a02e16550fc6a87d7c97eda106c19185b9b8db2a4e05ec90e24",
+          "hash": "151382f8098ba2e5ce4218ecd0b9a54039abfb2fd3eea4ee15cc90191627d1e2",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.64.69-72"
+        },
+        {
+          "chunkId": "99cb2b66cde7cbe57d2db2bbf4434a80f906ce563a17a48c3072a3ba74b2f518",
+          "hash": "8756e42cb0f2c3a9e31a5aab48e7681c8369f33881f175ff88d5b499b7019f72",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.70.57-63"
+        }
+      ]
+    },
+    {
+      "id": "kx1:white-boar:persistent-strength",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:white-boar",
+      "predicate": "persistent-strength",
+      "value": "白豕蛊合炼消失以后，已经替方源增长的身体力量仍然保留。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "方源已借白豕蛊增力，随后合炼白玉蛊"
+      ],
+      "exceptions": [
+        "保留的是已获得的力量。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "0b3fff93b49b23173927897aa89c26fb4592689ab82eb7d7125353d063969b0f",
+          "hash": "926e19dfee32504ec19788ed29c2aa82be2518b3bfc6f5d54bd7045befab262e",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.100.17-20"
+        },
+        {
+          "chunkId": "81963e5f3545e9e3d5f6b57281b063c1f4eca8451a5e3b6fed8c8201e676bc0c",
+          "hash": "084a76d0d350e3c204b2a4c4b6563fe4f20b55b766a90efe663ff1e6d036cc41",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.100.50-52"
+        }
+      ]
+    },
+    {
+      "id": "kx1:moon-glow:fusion",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:moon-glow",
+      "predicate": "fusion",
+      "value": "一只月光蛊与两只小光蛊可合炼二转月芒蛊。",
+      "unit": null,
+      "attributes": {
+        "guInputs": {
+          "kx-entity:moonlight": 1,
+          "kx-entity:small-light": 2
+        },
+        "product": "kx-entity:moon-glow"
+      },
+      "conditions": [
+        "古月一族早期月光蛊路线"
+      ],
+      "exceptions": [
+        "同一只月光蛊也可进入别的配方。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "46ee1cc5a7b2e7730089d12113696c7708375377824f08a4f903b539ee74eb59",
+          "hash": "15aa45ba15872a05ceeaa6c6c9f573bda3af8fce9301ad58e42a013cde329307",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.98.30-35"
+        },
+        {
+          "chunkId": "622e60b1c281d9c53b63000c196130886296712489b4efe09435f99651c709a3",
+          "hash": "7c573ca2d0967c057bd477d799878f07ae7cd79b3fe99514db3bb9edac005dd9",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.98.30-35"
+        },
+        {
+          "chunkId": "d030e2540327a0f919b5c3aa1baf0adc8cb37b6319d4929fda5e31fa8f33c3f0",
+          "hash": "e8b2a0c42b0fa6794bd417edcf7da13bbeebf76929057b1da85b32e4de23a945",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.12-19"
+        }
+      ]
+    },
+    {
+      "id": "kx1:moon-raiment:fusion",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:moon-raiment",
+      "predicate": "fusion",
+      "value": "古月博传授方正用月光蛊和玉皮蛊合炼二转月霓裳，这只是通往宝月光王蛊的早期一步。",
+      "unit": null,
+      "attributes": {
+        "guInputs": {
+          "kx-entity:moonlight": 1,
+          "kx-entity:jade-skin": 1
+        },
+        "product": "kx-entity:moon-raiment"
+      },
+      "conditions": [
+        "族长私授方正"
+      ],
+      "exceptions": [
+        "后续各转所需材料在此处未列全。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "古月博·讲授",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "c27f8bf2b70df9453f67b736f6c367d00e862d6903178194f8550835d2855418",
+          "hash": "10c7512f90a9832026e5b6e87931ba31469659548eea12b7427917b707aedf9c",
+          "speaker": "古月博·讲授",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.98.46-51"
+        },
+        {
+          "chunkId": "b48e2de20ed8da7a2fcc94f60adde4910a7a5a0208970bb68576ee8be9f8ddd4",
+          "hash": "d55425bde842dff8c065f9ec1227ad09c6484267fe5fb6f6de098fcfb1871d70",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.107.58-59"
+        }
+      ]
+    },
+    {
+      "id": "kx1:nine-leaf:leaf-production",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:nine-leaf",
+      "predicate": "leaf-production",
+      "value": "二转九叶生机草的成熟叶可摘下，继续供给真元能长出新的叶。摘下的生机叶本身是一转蛊。",
+      "unit": null,
+      "attributes": {
+        "product": "kx-entity:life-leaf"
+      },
+      "conditions": [
+        "由持有者催动母草"
+      ],
+      "exceptions": [
+        "日常养活母草与催产叶片是两种资源需求。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "e10ca034d3d30f1968fb2de3fc54fc1f62cd0f054e043bcbef73442114de9074",
+          "hash": "337cb91e83cbd157a1990540ad018d7411df5e256218816bdeea93ebe9dcac06",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.28-38"
+        },
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.40-48"
+        }
+      ]
+    },
+    {
+      "id": "kx1:nine-leaf:feed",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:nine-leaf",
+      "predicate": "feed",
+      "value": "九叶生机草依靠水和阳光即可存活。",
+      "unit": null,
+      "attributes": {
+        "sustenance": [
+          "水",
+          "阳光"
+        ]
+      },
+      "conditions": [
+        "维持母草生存"
+      ],
+      "exceptions": [
+        "催生叶片还要供给真元。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "e10ca034d3d30f1968fb2de3fc54fc1f62cd0f054e043bcbef73442114de9074",
+          "hash": "337cb91e83cbd157a1990540ad018d7411df5e256218816bdeea93ebe9dcac06",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.37-43"
+        },
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.37-43"
+        },
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.48-50"
+        }
+      ]
+    },
+    {
+      "id": "kx1:ear-grass:range",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:ear-grass",
+      "predicate": "range",
+      "value": "二转地听肉耳草用来侦察，书中以三百步描述它的侦听距离。",
+      "unit": "步",
+      "attributes": {
+        "distance": 300,
+        "unit": "步"
+      },
+      "conditions": [
+        "青茅山对该蛊的说明"
+      ],
+      "exceptions": [
+        "步数保留原单位，目标身份不在探距字段内。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:path"
+      ],
+      "sources": [
+        {
+          "chunkId": "4cf957e0c05643f6707a3e4654143d81a602401f127ab8c60b0ab4c8d39d2317",
+          "hash": "f95a65d2b7dc70d6b8cfc1d333033b1b21fe74a8628c0ce9770207f38affe182",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.128.29-32"
+        }
+      ]
+    },
+    {
+      "id": "kx1:ear-grass:feed",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:ear-grass",
+      "predicate": "feed",
+      "value": "地听肉耳草吃人参的参须，方源在狼潮期间以战功换取参须喂养。",
+      "unit": null,
+      "attributes": {
+        "food": "人参参须"
+      },
+      "conditions": [
+        "已取得地听肉耳草"
+      ],
+      "exceptions": [
+        "原段未给每顿重量或间隔。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "4cf957e0c05643f6707a3e4654143d81a602401f127ab8c60b0ab4c8d39d2317",
+          "hash": "f95a65d2b7dc70d6b8cfc1d333033b1b21fe74a8628c0ce9770207f38affe182",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.128.33-37"
+        },
+        {
+          "chunkId": "611640e807089117f95aea1d45c5be74d58e383c7a4416e799f1d7f22fefeb3a",
+          "hash": "e0b4fcc4f9e88b83b35bdbcac6679647550db5e9102eeab60f8616b8b04e36d8",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.128.47-50"
+        }
+      ]
+    },
+    {
+      "id": "kx1:ear-grass:identification-limit",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:ear-grass",
+      "predicate": "identification-limit",
+      "value": "地听肉耳草对脚步声敏感，方源凭它不能辨明来者性别。悄步蛊遮掩脚步可令他漏察。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "靠脚步声侦察来者时"
+      ],
+      "exceptions": [
+        "可听到动静和可辨认身份是两个条件。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "75002de5b4e028c65d4a55b269c6b1b81325c1a72df0af7264e54d2b7b1f4117",
+          "hash": "d6ea2884f7c469d5b83d2602969381f843a716a571fbb9122482ae6190c6f698",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.138.58-59"
+        }
+      ]
+    },
+    {
+      "id": "kx1:hidden-scale:fusion",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:hidden-scale",
+      "predicate": "fusion",
+      "value": "一转隐石蛊能隐去身体却会留下可见衣物。加入鱼鳞蛊合炼成二转隐鳞蛊后，衣物也能隐去。",
+      "unit": null,
+      "attributes": {
+        "guInputs": {
+          "kx-entity:hidden-stone": 1,
+          "kx-entity:fish-scale": 1
+        },
+        "product": "kx-entity:hidden-scale",
+        "otherMaterials": "未列齐"
+      },
+      "conditions": [
+        "方源谋划狼潮中的隐匿手段"
+      ],
+      "exceptions": [
+        "本段未列尽其他材料。配方的时代可得性另有说明。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:path",
+        "kx1-issue:access"
+      ],
+      "sources": [
+        {
+          "chunkId": "1a5ce239b8bc350204691e20fd7dc52d30ee324bc4ee6d47a87b20647b302036",
+          "hash": "bd483afce5846c28d9e9c1585f307a02e463801fe257897cb1ea227587bfb8ed",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.121.72-80"
+        },
+        {
+          "chunkId": "8b934078c5900c76c86e5bb7c9ae42eb6accfe448f23c9ab6c42b1b3ff85165f",
+          "hash": "505467cc049d7502fa6371836e9198648d0e812f36630489903f581bcddee3e7",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.123.49-51"
+        },
+        {
+          "chunkId": "515f576ec4660af864591b710a10d04928f76ab13c8dd03091702cbfa5a2850a",
+          "hash": "ad7e1ee0dec15f10f6ba931a498d1a6ee3fb9fb0b8cd0e959772e8e0282f29d0",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.123.69-71"
+        }
+      ]
+    },
+    {
+      "id": "kx1:wood-charm:replenishment",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:wood-charm",
+      "predicate": "replenishment",
+      "value": "三转木魅蛊使蛊师化为树精，可直接从空气中吸取元气补充真元。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "已发动变身"
+      ],
+      "exceptions": [
+        "补充仍有上限，不能推出永远无需恢复。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "97bf335e897b5a95cdf50108beae01ef48a82e0166df710ed90d7dcaf10fa73a",
+          "hash": "e2b5277885f84b1ee57d5f880aeb372c6be2fd754628e21834b55f16b5f1dc60",
+          "speaker": "叙述及方源回忆",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.126.69-78"
+        }
+      ]
+    },
+    {
+      "id": "kx1:wood-charm:duration-risk",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:wood-charm",
+      "predicate": "duration-risk",
+      "value": "方源指出持续使用木魅蛊会使肉身逐渐木化，严重时化为死树人。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "长时间维持木魅变身"
+      ],
+      "exceptions": [
+        "原段没有安全持续时长。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "character_assessment",
+      "voice": "方源·判断",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "7be71c449790d03b73b5df4ff2dbe1b9694534c7709d19a6142d27ece8f675e6",
+          "hash": "b40f4c5ddaf682215eac5c2d674f9263e658658b4ff4d0f3cd6ca53138dbd612",
+          "speaker": "方源·判断",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.126.85-87"
+        }
+      ]
+    },
+    {
+      "id": "kx1:wood-charm:promotion",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:wood-charm",
+      "predicate": "promotion",
+      "value": "据方源回忆，三转木魅蛊与百年寿蛊合炼可得四转百年木魅，再与千年寿蛊合炼可得五转千年木魅。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "方源谈及流传的合炼路线"
+      ],
+      "exceptions": [
+        "寿蛊稀缺，知道配方与能实际凑齐材料有别。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "character_assessment",
+      "voice": "方源·回忆",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "97bf335e897b5a95cdf50108beae01ef48a82e0166df710ed90d7dcaf10fa73a",
+          "hash": "e2b5277885f84b1ee57d5f880aeb372c6be2fd754628e21834b55f16b5f1dc60",
+          "speaker": "方源·回忆",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.126.78-82"
+        },
+        {
+          "chunkId": "7be71c449790d03b73b5df4ff2dbe1b9694534c7709d19a6142d27ece8f675e6",
+          "hash": "b40f4c5ddaf682215eac5c2d674f9263e658658b4ff4d0f3cd6ca53138dbd612",
+          "speaker": "方源·回忆",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.126.78-82"
+        }
+      ]
+    },
+    {
+      "id": "kx1:bamboo-gentleman:eligibility",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:bamboo-gentleman",
+      "predicate": "eligibility",
+      "value": "四转竹君子以真诚为食，炼化者一生说过谎便会炼化失败并使它死亡。",
+      "unit": null,
+      "attributes": {
+        "food": "真诚",
+        "restricts": "炼化者"
+      },
+      "conditions": [
+        "贾家调查时对竹君子的说明"
+      ],
+      "exceptions": [
+        "把虚弱的蛊暂放进受询者空窍，与炼化它是两个步骤。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "f430c86b6169ba9a5e068309b4d718fa273b706d51f00c2c28ec8ba4d74ad698",
+          "hash": "82eae9f7667fc33d70378e8cc3174216e79052623dc62bb036065845cab0444d",
+          "speaker": "贾富及古月博·讲述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.57.50-55"
+        },
+        {
+          "chunkId": "0816672aa33408ae46ffec937ceba73ec8c35985547863bde12b23bdac0f392b",
+          "hash": "a64f5256e702f333b55e2e8e3584db122c50f019938abade8333eb65a13bd809",
+          "speaker": "贾富及古月博·讲述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.57.50-55"
+        },
+        {
+          "chunkId": "0816672aa33408ae46ffec937ceba73ec8c35985547863bde12b23bdac0f392b",
+          "hash": "a64f5256e702f333b55e2e8e3584db122c50f019938abade8333eb65a13bd809",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.57.70-72"
+        },
+        {
+          "chunkId": "fea83175262d49810b6d65501cef9402774aa29f4179c842b67d11b15bf8f8b7",
+          "hash": "188c68799c37a32566a349e2ada3c88eb921ce74958cac046bc86610619c6ef5",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.57.70-72"
+        }
+      ]
+    },
+    {
+      "id": "kx1:bamboo-gentleman:suppression",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:bamboo-gentleman",
+      "predicate": "suppression",
+      "value": "竹君子在方源空窍中受到春秋蝉气息压制，询问结束后仍呈绿色。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "贾金生失踪案的这一次测谎"
+      ],
+      "exceptions": [
+        "不变色在这一场合无法证明答话属实。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:testimony"
+      ],
+      "sources": [
+        {
+          "chunkId": "0816672aa33408ae46ffec937ceba73ec8c35985547863bde12b23bdac0f392b",
+          "hash": "a64f5256e702f333b55e2e8e3584db122c50f019938abade8333eb65a13bd809",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.57.56-62"
+        },
+        {
+          "chunkId": "0816672aa33408ae46ffec937ceba73ec8c35985547863bde12b23bdac0f392b",
+          "hash": "a64f5256e702f333b55e2e8e3584db122c50f019938abade8333eb65a13bd809",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.57.63-68"
+        }
+      ]
+    },
+    {
+      "id": "kx1:liquor:rank-limit",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:liquor",
+      "predicate": "rank-limit",
+      "value": "古月青书说，一转酒虫能精炼青铜真元，到了二转不能拿它精炼赤铁真元。",
+      "unit": null,
+      "attributes": {
+        "usableEssenceRank": 1,
+        "excludedEssence": "赤铁真元"
+      },
+      "conditions": [
+        "青书向已晋升二转的方源收购酒虫"
+      ],
+      "exceptions": [
+        "此限制属于一转酒虫。四味酒虫另列。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "古月青书·讲述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:liquor"
+      ],
+      "sources": [
+        {
+          "chunkId": "89ef440064e1cdab4199d8b22298e739df73e5131a92792fe4275ec0479c0d48",
+          "hash": "becb299ca202d02ba432e29ff85a714a3b725b7e47f50836bf5c0bd505b44a36",
+          "speaker": "古月青书·讲述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.105.10-12"
+        }
+      ]
+    },
+    {
+      "id": "kx1:four-flavour:fusion",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:four-flavour",
+      "predicate": "fusion",
+      "value": "二转四味酒虫用两只一转酒虫与酸、甜、苦、辣四味酒合炼。",
+      "unit": null,
+      "attributes": {
+        "guInputs": {
+          "kx-entity:liquor": 2
+        },
+        "materials": [
+          "酸酒",
+          "甜酒",
+          "苦酒",
+          "辣酒"
+        ],
+        "product": "kx-entity:four-flavour"
+      },
+      "conditions": [
+        "方源掌握并在后文使用的路线"
+      ],
+      "exceptions": [
+        "四味为味型要求，具体酒名可有选择。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:liquor"
+      ],
+      "sources": [
+        {
+          "chunkId": "313a1f81c8fb7e99e7a8f9f015f94e2de38dcfaea8f02bf3f27712009a3b4186",
+          "hash": "ec45556d9fc65b3aa762eeb4e60f82352db9c9803e436122676d5767b202d2d2",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.105.35-42"
+        },
+        {
+          "chunkId": "ca07dabccf1a2c76f3977272ef8e2107209c7f367525da85bff14a224634d92e",
+          "hash": "64e723240b3a1fe27b4fc72f9eb824b47cfc1e6913f7f00938aae838f76b5837",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.127.30-34"
+        }
+      ]
+    },
+    {
+      "id": "kx1:seven-scent:fusion",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:seven-scent",
+      "predicate": "fusion",
+      "value": "三转七香酒虫的一条路线使用两只四味酒虫和七种香料，方源在商家城炼成。",
+      "unit": null,
+      "attributes": {
+        "guInputs": {
+          "kx-entity:four-flavour": 2
+        },
+        "materials": [
+          {
+            "kind": "香料",
+            "varieties": 7
+          }
+        ],
+        "product": "kx-entity:seven-scent"
+      },
+      "conditions": [
+        "四味路线"
+      ],
+      "exceptions": [
+        "古月青书还提到经邀月蛊的另一支，材料不能混用。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:liquor",
+        "kx1-issue:path"
+      ],
+      "sources": [
+        {
+          "chunkId": "e8f391851ca8e120143c49b036f5e389aa06f3821053b8550451d4401a612161",
+          "hash": "dd5c744ff1b2487f069b6a940689e40944b91217c1e907d86ab7bf345708cedf",
+          "speaker": "古月青书·讲述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.105.26"
+        },
+        {
+          "chunkId": "313a1f81c8fb7e99e7a8f9f015f94e2de38dcfaea8f02bf3f27712009a3b4186",
+          "hash": "ec45556d9fc65b3aa762eeb4e60f82352db9c9803e436122676d5767b202d2d2",
+          "speaker": "方源·回忆",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.105.35-36"
+        },
+        {
+          "chunkId": "ca07dabccf1a2c76f3977272ef8e2107209c7f367525da85bff14a224634d92e",
+          "hash": "64e723240b3a1fe27b4fc72f9eb824b47cfc1e6913f7f00938aae838f76b5837",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.127.30-35"
+        }
+      ]
+    },
+    {
+      "id": "kx1:nine-eye:fusion",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:nine-eye",
+      "predicate": "fusion",
+      "value": "四转九眼酒虫的路线需要两只七香酒虫及九种百兽王的眼珠，方源合炼成功。",
+      "unit": null,
+      "attributes": {
+        "guInputs": {
+          "kx-entity:seven-scent": 2
+        },
+        "materials": [
+          {
+            "kind": "百兽王眼珠",
+            "varieties": 9
+          }
+        ],
+        "product": "kx-entity:nine-eye"
+      },
+      "conditions": [
+        "商家城闭关"
+      ],
+      "exceptions": [
+        "三转巅峰的方源当时还不能用它精炼黄金真元。"
+      ],
+      "causalParents": [],
+      "era": "卷二·离开青茅山后",
+      "timeline": "canon:southern-border-after-qingmao",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:liquor"
+      ],
+      "sources": [
+        {
+          "chunkId": "ca07dabccf1a2c76f3977272ef8e2107209c7f367525da85bff14a224634d92e",
+          "hash": "64e723240b3a1fe27b4fc72f9eb824b47cfc1e6913f7f00938aae838f76b5837",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.127.25-32"
+        },
+        {
+          "chunkId": "ca07dabccf1a2c76f3977272ef8e2107209c7f367525da85bff14a224634d92e",
+          "hash": "64e723240b3a1fe27b4fc72f9eb824b47cfc1e6913f7f00938aae838f76b5837",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.127.35-39"
+        },
+        {
+          "chunkId": "248531def22eee4b185300b11e3762eac9979c54b229fad37b3994741faae400",
+          "hash": "6c8183748d1c14ad97a397b0356c2bebe26eaf6905a744f2c750bde6cc599b9e",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.127.35-39"
+        },
+        {
+          "chunkId": "248531def22eee4b185300b11e3762eac9979c54b229fad37b3994741faae400",
+          "hash": "6c8183748d1c14ad97a397b0356c2bebe26eaf6905a744f2c750bde6cc599b9e",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.127.44-45"
+        }
+      ]
+    },
+    {
+      "id": "kx1:toad:food-and-role",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:toad",
+      "predicate": "food-and-role",
+      "value": "方源向贾金生介绍二转癞土蛤蟆每餐吃一斤黄泥，也是宝气黄铜蟾配方里的主蛊。",
+      "unit": "斤",
+      "attributes": {
+        "food": "黄泥",
+        "perMeal": 1,
+        "unit": "斤"
+      },
+      "conditions": [
+        "赌石解出后，方源介绍货物"
+      ],
+      "exceptions": [
+        "信息来自卖方说明。喂食间隔及完整配方未给出。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "方源·报价说明",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "d9602c4d5ac1627fc5a5cf53dcb8482307348411dd4d68d6ce92392a77c11e76",
+          "hash": "ab33de10bda47898237b79269a54a369760eea381730af1d557b19ef8e611920",
+          "speaker": "方源·报价说明",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.42.59-60"
+        }
+      ]
+    },
+    {
+      "id": "kx1:slave-r3:rank-variant",
+      "category": "蛊虫",
+      "topic": "凡蛊",
+      "subject": "kx-entity:slave-r3",
+      "predicate": "rank-variant",
+      "value": "奴隶蛊有一至五转的同名种类。狐仙福地的这批是方源炼成的三转蛊，由小狐仙施于关键石人。",
+      "unit": null,
+      "attributes": {
+        "attestedRankRange": [
+          1,
+          5
+        ],
+        "observedRank": 3
+      },
+      "conditions": [
+        "狐仙福地石人部族分化后"
+      ],
+      "exceptions": [
+        "此处使用效果只绑定三转实例。"
+      ],
+      "causalParents": [],
+      "era": "卷三·狐仙福地时期",
+      "timeline": "canon:hu-immortal-period",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "dcaf5dfd8f4d2e684942627f0c284b83e365c8329c41566f0b50d0bb46440de8",
+          "hash": "05f31d666c3b1eac219029127f56bd779fe5ed0af7f4b2dadac1e4b904f4647f",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:3.17.84-89"
+        }
+      ]
+    },
+    {
+      "id": "kx1:aperture:wall-sequence",
+      "category": "修炼体系",
+      "topic": "凡人修炼",
+      "subject": "kx-entity:aperture",
+      "predicate": "wall-sequence",
+      "value": "方源温养一转空窍时，以光膜、水膜、石膜分别辨识初阶、中阶、高阶。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "用真元温养一转窍壁"
+      ],
+      "exceptions": [
+        "同为光膜也有转数区别。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "方源·修行认识",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "b1991cc0da61a45a34b9fb45bee1f15503af50defc0c69533500c5d68ffc2398",
+          "hash": "daf745b36034732b1b81b5f3fa8ed15f2ed9f1bdcede04f62aad5848ea689cb3",
+          "speaker": "方源·修行认识",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.33.47-50"
+        },
+        {
+          "chunkId": "0dc4a4f72a539f496f2fca16267d9566cd914c43c427917157efca2acd709d94",
+          "hash": "18397576ad36d67ac9d4f51ffc0ef0d11be54894cec701f7de1d1b8dbe7a4112",
+          "speaker": "方源·修行认识",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.33.47-50"
+        },
+        {
+          "chunkId": "9d237d893042fea99b5b11d67263a4e0f8b67540d79df6e4799c5b0cce0e3d44",
+          "hash": "b4cfbd49017e3fffb0a3962c3f5edb7d491e0a3aa06e0de2ea16ba29b72c65cf",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.92.41-45"
+        }
+      ]
+    },
+    {
+      "id": "kx1:aperture:rank-transition",
+      "category": "修炼体系",
+      "topic": "凡人修炼",
+      "subject": "kx-entity:aperture",
+      "predicate": "rank-transition",
+      "value": "方源一转升二转时，旧晶膜碎裂，较亮的新光膜形成，原先的青铜元海底部开始出现浅红的赤铁真元。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "青茅山，方源自行破境的成功现场"
+      ],
+      "exceptions": [
+        "剩余元海和所用时间均是个案，不足以制定统一门槛。"
+      ],
+      "causalParents": [],
+      "era": "卷一·古月寨狼潮前闭关",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:formula"
+      ],
+      "sources": [
+        {
+          "chunkId": "97af4465d71ed85d71025cb576a8dd183e6ec05f1dc1819c939b0651fdea1443",
+          "hash": "1b5c9facf08649cb46623df2239af7f83144d9e688293b74d84bd403a719738a",
+          "speaker": "叙述及方源自述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.92.34-46"
+        },
+        {
+          "chunkId": "9d237d893042fea99b5b11d67263a4e0f8b67540d79df6e4799c5b0cce0e3d44",
+          "hash": "b4cfbd49017e3fffb0a3962c3f5edb7d491e0a3aa06e0de2ea16ba29b72c65cf",
+          "speaker": "叙述及方源自述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.92.34-46"
+        }
+      ]
+    },
+    {
+      "id": "kx1:fang-yuan:breakthrough-duration",
+      "category": "修炼体系",
+      "topic": "凡人修炼",
+      "subject": "canon:fang-yuan",
+      "predicate": "breakthrough-duration",
+      "value": "方源自述此次破境连续修炼四天三夜，期间以元石回补，完成后明显疲惫。",
+      "unit": null,
+      "attributes": {
+        "elapsedReported": "四天三夜",
+        "measurement": "一次闭关"
+      },
+      "conditions": [
+        "本次闭关未受干扰，前段主动控制冲击强度"
+      ],
+      "exceptions": [
+        "四天三夜不能作为全体一升二的倒计时。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:formula"
+      ],
+      "sources": [
+        {
+          "chunkId": "97af4465d71ed85d71025cb576a8dd183e6ec05f1dc1819c939b0651fdea1443",
+          "hash": "1b5c9facf08649cb46623df2239af7f83144d9e688293b74d84bd403a719738a",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.92.35-39"
+        },
+        {
+          "chunkId": "9d237d893042fea99b5b11d67263a4e0f8b67540d79df6e4799c5b0cce0e3d44",
+          "hash": "b4cfbd49017e3fffb0a3962c3f5edb7d491e0a3aa06e0de2ea16ba29b72c65cf",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.92.35-39"
+        },
+        {
+          "chunkId": "9d237d893042fea99b5b11d67263a4e0f8b67540d79df6e4799c5b0cce0e3d44",
+          "hash": "b4cfbd49017e3fffb0a3962c3f5edb7d491e0a3aa06e0de2ea16ba29b72c65cf",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.92.45-52"
+        }
+      ]
+    },
+    {
+      "id": "kx1:red-essence:quality-order",
+      "category": "修炼体系",
+      "topic": "凡人修炼",
+      "subject": "kx-entity:red-essence",
+      "predicate": "quality-order",
+      "value": "二转赤铁真元由初至巅峰的色泽依次是浅红、绯红、深红、暗红。",
+      "unit": null,
+      "attributes": {
+        "初阶": "浅红",
+        "中阶": "绯红",
+        "高阶": "深红",
+        "巅峰": "暗红"
+      },
+      "conditions": [
+        "按二转真元自身的品质分阶"
+      ],
+      "exceptions": [
+        "四味酒虫会造成元海品质与本人的修为不同步。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:rank"
+      ],
+      "sources": [
+        {
+          "chunkId": "ec1fa7029e47fd548c92c123fa037b26734f7a4d5b5637385cc7929a1d1e1e9e",
+          "hash": "acadc6298ac3d236b8e6a3eb3cd24899d7679d3cd029f632ed0e29581e856df0",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.145.26-30"
+        }
+      ]
+    },
+    {
+      "id": "kx1:four-flavour:quality-example",
+      "category": "修炼体系",
+      "topic": "凡人修炼",
+      "subject": "kx-entity:four-flavour",
+      "predicate": "quality-example",
+      "value": "方源二转高阶时，借四味酒虫提炼和元石补充，元海转为巅峰品质的暗红真元，窍壁仍是高阶石膜。",
+      "unit": null,
+      "attributes": {
+        "cultivation": {
+          "rank": 2,
+          "stage": "高阶"
+        },
+        "essence": {
+          "rank": 2,
+          "stage": "巅峰"
+        },
+        "wall": "石膜"
+      },
+      "conditions": [
+        "二转高阶方源的实际状态"
+      ],
+      "exceptions": [
+        "真元品质提升本身不能直接记为蛊师晋阶。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:rank",
+        "kx1-issue:formula"
+      ],
+      "sources": [
+        {
+          "chunkId": "ec1fa7029e47fd548c92c123fa037b26734f7a4d5b5637385cc7929a1d1e1e9e",
+          "hash": "acadc6298ac3d236b8e6a3eb3cd24899d7679d3cd029f632ed0e29581e856df0",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.145.26-30"
+        },
+        {
+          "chunkId": "634a930c0995902881c5e75326f2966df5982eac32e3f39beb956b5356d4acf1",
+          "hash": "fe1dcd630429fa30f3c1e9ebd74049fcfe722dd0ae72b513624794c9d65f3d8a",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.145.42"
+        }
+      ]
+    },
+    {
+      "id": "kx1:red-relic:use",
+      "category": "修炼体系",
+      "topic": "凡人修炼",
+      "subject": "kx-entity:red-relic",
+      "predicate": "use",
+      "value": "二转蛊师方源使用赤铁舍利蛊，窍壁底蕴增长、进入中阶，蛊在此次使用后消失。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "方源初阶时使用，与其自身转数匹配"
+      ],
+      "exceptions": [
+        "二转适用范围另见舍利系列说明。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "9fae33dfa33fa604ed5f39f82cdb593d2273475063c83a8094a1f7fc124b6bc3",
+          "hash": "e773623d8e78a3c0cc8df6e4359f052f3d45c3673cfec48be67a57c6473b230a",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.115.14-25"
+        },
+        {
+          "chunkId": "92c1869eebeb5c6ca30cc65502ff7f5a5c482479abc707c473d99ba55beed09d",
+          "hash": "b82657bb671748360692c048369cbbb77ed4536458fbb40010626eb2111fc1d5",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.115.14-25"
+        },
+        {
+          "chunkId": "92c1869eebeb5c6ca30cc65502ff7f5a5c482479abc707c473d99ba55beed09d",
+          "hash": "b82657bb671748360692c048369cbbb77ed4536458fbb40010626eb2111fc1d5",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.115.28-31"
+        },
+        {
+          "chunkId": "e01cf4f190e478f5c235ee6b5ec94f7311972f6f0165fda987967507e5fccb5f",
+          "hash": "fc1135eae595d74908298c9e34bd818108c0beaad15db50628359897fd0264f1",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.111.9-11"
+        }
+      ]
+    },
+    {
+      "id": "kx1:extreme:capacity",
+      "category": "修炼体系",
+      "topic": "凡人修炼",
+      "subject": "kx-entity:extreme",
+      "predicate": "capacity",
+      "value": "方源回忆，十绝体在常规甲等之上，元海容量可达十成。他将常规甲等的上限定为九成九。",
+      "unit": "% 空窍容量",
+      "attributes": {
+        "tenExtreme": 100,
+        "ordinaryGradeAMax": 99,
+        "unit": "% 空窍容量"
+      },
+      "conditions": [
+        "方源据前世见识解释资质"
+      ],
+      "exceptions": [
+        "这是容量，相同数值不等于时时满海。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "character_assessment",
+      "voice": "方源·回忆",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "5ad7ea8e2c9d95950825ddfffd8862f9e1bab159f248f9c62be580409b34c377",
+          "hash": "33dd408bc4abb52568113f52a5615e098e51702e53192e728018a59e96560c54",
+          "speaker": "方源·回忆",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.135.35-42"
+        }
+      ]
+    },
+    {
+      "id": "kx1:ice-physique:growth-risk",
+      "category": "修炼体系",
+      "topic": "凡人修炼",
+      "subject": "kx-entity:ice-physique",
+      "predicate": "growth-risk",
+      "value": "方源分析白凝冰的北冥冰魄体必须温养窍壁以承受满额元海，修为增长带来的更高品质真元又会加重窍壁压力。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "白凝冰仍具十绝资质时"
+      ],
+      "exceptions": [
+        "此判断没有给出必然自爆的日期或统一转数。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "character_assessment",
+      "voice": "方源·判断",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "5ad7ea8e2c9d95950825ddfffd8862f9e1bab159f248f9c62be580409b34c377",
+          "hash": "33dd408bc4abb52568113f52a5615e098e51702e53192e728018a59e96560c54",
+          "speaker": "方源·判断",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.135.41-45"
+        },
+        {
+          "chunkId": "e2647335d76bee2b96d890af4a61d747d89e296bf29edc42060ca9e0be6d3d66",
+          "hash": "e0640a1cb7b239273a554d6bfd8df7dd085734743f4310f486b2b8ea5e294d40",
+          "speaker": "方源·判断",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.135.41-45"
+        }
+      ]
+    },
+    {
+      "id": "kx1:fusion:failed-attempt",
+      "category": "修炼体系",
+      "topic": "凡人修炼",
+      "subject": "kx-entity:fusion",
+      "predicate": "failed-attempt",
+      "value": "方源依正确配方合炼月芒蛊仍告失败，一只小光蛊消亡，月光蛊和另一只小光蛊均受伤。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "这一次合炼失败的实际后果"
+      ],
+      "exceptions": [
+        "其他蛊方的损伤种类和概率须单独取证。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:formula"
+      ],
+      "sources": [
+        {
+          "chunkId": "d030e2540327a0f919b5c3aa1baf0adc8cb37b6319d4929fda5e31fa8f33c3f0",
+          "hash": "e8b2a0c42b0fa6794bd417edcf7da13bbeebf76929057b1da85b32e4de23a945",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.12-24"
+        },
+        {
+          "chunkId": "e10ca034d3d30f1968fb2de3fc54fc1f62cd0f054e043bcbef73442114de9074",
+          "hash": "337cb91e83cbd157a1990540ad018d7411df5e256218816bdeea93ebe9dcac06",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.12-24"
+        }
+      ]
+    },
+    {
+      "id": "kx1:fang-yuan:leaf-cost",
+      "category": "修炼体系",
+      "topic": "凡人修炼",
+      "subject": "canon:fang-yuan",
+      "predicate": "leaf-cost",
+      "value": "二转方源观察到催成一片生机叶耗去两成真元，当时其元海容量为四成四，可连续催成两片后再补充。",
+      "unit": null,
+      "attributes": {
+        "reportedCost": "两成",
+        "capacity": "四成四",
+        "consecutiveLeaves": 2
+      },
+      "conditions": [
+        "该次催生、当事人的元海与真元品质"
+      ],
+      "exceptions": [
+        "两成沿用原书口径，此条不指定引擎分母、恢复率或生产日额。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山继承家产后",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "方源·实测",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:formula"
+      ],
+      "sources": [
+        {
+          "chunkId": "e10ca034d3d30f1968fb2de3fc54fc1f62cd0f054e043bcbef73442114de9074",
+          "hash": "337cb91e83cbd157a1990540ad018d7411df5e256218816bdeea93ebe9dcac06",
+          "speaker": "方源·实测及叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.36-45"
+        },
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72",
+          "speaker": "方源·实测及叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.36-45"
+        }
+      ]
+    },
+    {
+      "id": "kx1:fang-yuan:promotion-elder",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "canon:fang-yuan",
+      "predicate": "promotion-elder",
+      "value": "古月博在议事厅确认方源已达三转，并按族规当场晋其为家老。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "狼潮中，药堂人事议决当日"
+      ],
+      "exceptions": [
+        "此身份有明确起点，学员期人物档案不具此职。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "37b53d1ba3c7ef94a2b1214f6e21b325f76a2859ec2935d76ff017c6279fbfed",
+          "hash": "e9922d7e6189c8ace0d561991da13541b15921628c3eb4af05209e45c6d521ce",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.154.83-88"
+        }
+      ]
+    },
+    {
+      "id": "kx1:qing-shu:perceived-character",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "kx-entity:qing-shu",
+      "predicate": "perceived-character",
+      "value": "方正觉得青书待人温和、遇事有原则，并把他视作带来亲情与教导的兄长般人物。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "狼潮结队途中，方正的个人观感"
+      ],
+      "exceptions": [
+        "敬爱从方正指向青书，并非全寨对他的共同评价。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "character_assessment",
+      "voice": "方正·观感",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "90ff83a93ca039e07d9e7349e11393f5b8ab4a6d3d7e23b29214ff8a4a61a4d1",
+          "hash": "dfd056111e2ab414212c5bb034d1c3dabe4c144519157c7d390bcdd349e143a4",
+          "speaker": "方正·观感",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.138.39-45"
+        }
+      ]
+    },
+    {
+      "id": "kx1:qing-shu:alliance-rescue",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "kx-entity:qing-shu",
+      "predicate": "alliance-rescue",
+      "value": "青书得知可能有落单蛊师时，在身份尚未查明的情况下先改变路线，要求按三寨盟友相救。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "狼潮会盟期间，侦察只报告方位及人数"
+      ],
+      "exceptions": [
+        "此决定有盟约背景。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "90ff83a93ca039e07d9e7349e11393f5b8ab4a6d3d7e23b29214ff8a4a61a4d1",
+          "hash": "dfd056111e2ab414212c5bb034d1c3dabe4c144519157c7d390bcdd349e143a4",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.138.46-52"
+        }
+      ]
+    },
+    {
+      "id": "kx1:qing-shu:upbringing",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "kx-entity:qing-shu",
+      "predicate": "upbringing",
+      "value": "青书在交手时告诉白凝冰，他们都曾是孤儿，分别由各自族长收养。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "青书对白凝冰的自述"
+      ],
+      "exceptions": [
+        "不由共同出身推定两人效忠对象或行事相同。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "古月青书·自述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "d93ec2fd9132397a001dc6a2ca45071cab3df2c6d74950bdbc5be4d2f6a77f6b",
+          "hash": "53e2913d786595d0a59bcbb1eaa9dcc842e8e5d13c2082f03b9f8dfb20b90e65",
+          "speaker": "古月青书·自述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.141.70-76"
+        }
+      ]
+    },
+    {
+      "id": "kx1:bai-ning-bing:concealed-grade",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "kx-entity:bai-ning-bing",
+      "predicate": "concealed-grade",
+      "value": "青茅山狼潮时，白凝冰主动将三转白银真元稀释成二转赤铁真元，也较少动用三转蛊。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "当时试图延缓十绝体危机"
+      ],
+      "exceptions": [
+        "战斗中表现出的真元品质不能替代实际境界。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:rank"
+      ],
+      "sources": [
+        {
+          "chunkId": "e2647335d76bee2b96d890af4a61d747d89e296bf29edc42060ca9e0be6d3d66",
+          "hash": "e0640a1cb7b239273a554d6bfd8df7dd085734743f4310f486b2b8ea5e294d40",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.135.52-56"
+        }
+      ]
+    },
+    {
+      "id": "kx1:bai-ning-bing:after-yin",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "kx-entity:bai-ning-bing",
+      "predicate": "after-yin",
+      "value": "山末重演后，白凝冰受阴蛊作用脱身，资质由十成降至九成，当时仍是三转。",
+      "unit": null,
+      "attributes": {
+        "rank": 3,
+        "priorAptitudePercent": 100,
+        "postAptitudePercent": 90
+      },
+      "conditions": [
+        "卷一末方源再次重生后的青茅山结局"
+      ],
+      "exceptions": [
+        "属于这一条原著经历。前世冰封结局另记。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-after-second-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:rank",
+        "kx1-issue:rewind"
+      ],
+      "sources": [
+        {
+          "chunkId": "84ffd8a3f46e89dd9ed9523da8fe58ea00de875698b74e6fcba240bc4aefdf8c",
+          "hash": "20408c124090c98d4f59a624b0c585bf9ab676ad7244c73f14eecf1dd3cb8f2e",
+          "speaker": "叙述及方源解释",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.199.19-31"
+        },
+        {
+          "chunkId": "a3990332260f2faad11e7535e3c0c39c3564ed103468f8f344171c950b5d83fe",
+          "hash": "e10009e1ade5eef433ff23f37c2e46985fb8a80c9acc0e5c0af675645904115d",
+          "speaker": "叙述及方源解释",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.199.19-31"
+        },
+        {
+          "chunkId": "a3990332260f2faad11e7535e3c0c39c3564ed103468f8f344171c950b5d83fe",
+          "hash": "e10009e1ade5eef433ff23f37c2e46985fb8a80c9acc0e5c0af675645904115d",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.199.33-34"
+        },
+        {
+          "chunkId": "c08b96bad2559a3b07f6f2bf1740fcc57e8f1828a7384af5c41f6babfa954b23",
+          "hash": "f4b8efb88b2badb8f20cb382f467eb68d806bf6633bc91bacd3ca7bd3829e2d4",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.199.33-34"
+        }
+      ]
+    },
+    {
+      "id": "kx1:bai-ning-bing:shang-period",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "kx-entity:bai-ning-bing",
+      "predicate": "shang-period",
+      "value": "在商家城，白凝冰已是四转，并自述资质回升到九成六。",
+      "unit": null,
+      "attributes": {
+        "rank": 4,
+        "selfReportedAptitudePercent": 96
+      },
+      "conditions": [
+        "方源炼九眼酒虫的时期"
+      ],
+      "exceptions": [
+        "九成六是白凝冰自报。离开青茅山时的九成另有记录。"
+      ],
+      "causalParents": [],
+      "era": "卷二·离开青茅山后",
+      "timeline": "canon:southern-border-after-qingmao",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "叙述及白凝冰自报",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:rank"
+      ],
+      "sources": [
+        {
+          "chunkId": "ca07dabccf1a2c76f3977272ef8e2107209c7f367525da85bff14a224634d92e",
+          "hash": "64e723240b3a1fe27b4fc72f9eb824b47cfc1e6913f7f00938aae838f76b5837",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.127.23-26"
+        },
+        {
+          "chunkId": "248531def22eee4b185300b11e3762eac9979c54b229fad37b3994741faae400",
+          "hash": "6c8183748d1c14ad97a397b0356c2bebe26eaf6905a744f2c750bde6cc599b9e",
+          "speaker": "白凝冰·自报（叙述转引）",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.127.45-48"
+        }
+      ]
+    },
+    {
+      "id": "kx1:yao-ji:kin-and-office",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "kx-entity:yao-ji",
+      "predicate": "kin-and-office",
+      "value": "药堂家老古月药姬为找孙女药乐抽调治疗蛊师，议事时受到其他家老质疑。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "狼潮期间，伤员也需要治疗蛊师"
+      ],
+      "exceptions": [
+        "方源的指责与家老们对用人的切身利害共同构成语境。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "e83e2735a4fcd8d96c20f4aa4fdc4fe4e2ac45bc2a8b489075794cfac5edfced",
+          "hash": "a0afcfbdfbe3003bf934920298be94d1e797c2fec0c48d969845f064330c180f",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.154.31-42"
+        },
+        {
+          "chunkId": "24f391e3c75a34820f5eea29e07c345f830052e7adfd82bab66a1c258b636de9",
+          "hash": "86691a3060e1b6d066ad3bb9f94b4f34f7ad716a3f2d1a33cc68463d04f55d9b",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.154.31-42"
+        }
+      ]
+    },
+    {
+      "id": "kx1:jia-fu:succession",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "kx-entity:jia-fu",
+      "predicate": "succession",
+      "value": "贾富和贾贵当时同为四转、各有拥护者，贾家族长准备分家产、传位，使两人处于竞争中。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "方源在古月山寨受讯时"
+      ],
+      "exceptions": [
+        "继承竞争本身不能证明贾金生失踪案的凶手。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:testimony"
+      ],
+      "sources": [
+        {
+          "chunkId": "01977a85b541c111b18cc3a37cb8a74a921c7cf98f7cf321ab96afe585fd910c",
+          "hash": "d6174250aad0f8b8fc5f1d04b92984c10200aaddcb920179a6a521b86089a39a",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.56.34-46"
+        },
+        {
+          "chunkId": "529f7e51595457b376ee8c165a153b51ee547340a8ad9a47b5f1ff1dd8f27c9e",
+          "hash": "7e319cbe4c8507305241242836f144358f139e0cb7bb96a9bb45019d03a8903a",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.56.34-46"
+        }
+      ]
+    },
+    {
+      "id": "kx1:jia-jin-sheng:kinship",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "kx-entity:jia-jin-sheng",
+      "predicate": "kinship",
+      "value": "贾金生是贾家族长的儿子、贾富的弟弟。他随兄长共同领商队。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "商队行经青茅山、族中调查失踪时"
+      ],
+      "exceptions": [
+        "贾富对父亲为何作此安排另有自己的理解。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "c91ec212ff8a0c650037d7084db128f4757c34822523fd63becc4ea568821361",
+          "hash": "cc24a60e63f987c08a0d6420e627fe8c8f243f7f9bc50cfa9937a6feeffa42e3",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.55.5-8"
+        },
+        {
+          "chunkId": "9aecea04a66ea9b43a285c6b4602230244a1cb342383b185e17ac24f90d379f2",
+          "hash": "006d1d6b6a60995d58271155de26a8556aa7346e608e239c17be7d8b9c8bf454",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.55.25-30"
+        }
+      ]
+    },
+    {
+      "id": "kx1:fang-yuan:disputed-testimony",
+      "category": "人物",
+      "topic": "人物",
+      "subject": "canon:fang-yuan",
+      "predicate": "disputed-testimony",
+      "value": "方源向贾富声称分开后再未见贾金生。叙述明确称他的交代半真半假，现场调查也未获得足以定罪的直接证据。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "失踪案议事厅，贾富询问方源"
+      ],
+      "exceptions": [
+        "只登记证词及侦查进度。这句话不能登记为客观行踪。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "disputed_testimony",
+      "voice": "方源·受讯证词",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:testimony"
+      ],
+      "sources": [
+        {
+          "chunkId": "76befc672fde401f0ad3b0c49b0696fe579a5fe3b9b3081819fe8ca3a44b1b2b",
+          "hash": "a21c2e1bf7cd70bfb39b7d48dca872c19d6c04c1b2dec408ccc54b1bb88eaafc",
+          "speaker": "方源·受讯证词及叙述",
+          "reliability": "unknown",
+          "evidenceId": "ev:1.56.14-22"
+        },
+        {
+          "chunkId": "529f7e51595457b376ee8c165a153b51ee547340a8ad9a47b5f1ff1dd8f27c9e",
+          "hash": "7e319cbe4c8507305241242836f144358f139e0cb7bb96a9bb45019d03a8903a",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.56.45-47"
+        }
+      ]
+    },
+    {
+      "id": "kx1:toad:sale",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:toad",
+      "predicate": "sale",
+      "value": "方源在赌石后将癞土蛤蟆交给贾金生，实际收取五袋元石，每袋一百块，共五百块。",
+      "unit": "块元石",
+      "attributes": {
+        "kind": "成交",
+        "amount": 500,
+        "unit": "块元石",
+        "quantity": 1
+      },
+      "conditions": [
+        "青茅山商队现场，这一只蛊的成交记录"
+      ],
+      "exceptions": [
+        "卖方提到的市价恰与此单相合，不能当跨地区固定价。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:price"
+      ],
+      "sources": [
+        {
+          "chunkId": "d9602c4d5ac1627fc5a5cf53dcb8482307348411dd4d68d6ce92392a77c11e76",
+          "hash": "ab33de10bda47898237b79269a54a369760eea381730af1d557b19ef8e611920",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.42.59"
+        },
+        {
+          "chunkId": "d9602c4d5ac1627fc5a5cf53dcb8482307348411dd4d68d6ce92392a77c11e76",
+          "hash": "ab33de10bda47898237b79269a54a369760eea381730af1d557b19ef8e611920",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.42.64-71"
+        },
+        {
+          "chunkId": "8428d164e0dcabee755d7de436baf93b18b3de188e1bfa85f088da07f6ecbf3d",
+          "hash": "77c027d047f5a8242371ae82c551d1db500ee5f0a54020acff4f5368d44fe459",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.42.64-71"
+        }
+      ]
+    },
+    {
+      "id": "kx1:life-leaf:market-quote",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:life-leaf",
+      "predicate": "market-quote",
+      "value": "青茅山一段经营叙述按每片生机叶五十块元石估值，方源手中有九片待售。",
+      "unit": "块元石",
+      "attributes": {
+        "kind": "市场估值",
+        "perItem": 50,
+        "unit": "块元石"
+      },
+      "conditions": [
+        "狼潮前的当地行情"
+      ],
+      "exceptions": [
+        "九片的总估值不等于已收到的元石，也未扣催产成本。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:price"
+      ],
+      "sources": [
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.45-50"
+        }
+      ]
+    },
+    {
+      "id": "kx1:nine-leaf:collective-production",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:nine-leaf",
+      "predicate": "collective-production",
+      "value": "古月家族集体持有五株九叶生机草，后勤蛊师轮班催生生机叶。",
+      "unit": null,
+      "attributes": {
+        "collectivePlants": 5
+      },
+      "conditions": [
+        "卷一当时的古月家族公产"
+      ],
+      "exceptions": [
+        "方源的私产另计。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "09c69ec9bdb5cfcdb8abc519d7275233b03dbd0324378798bbd99c80020bc755",
+          "hash": "2e81cfdb3836fd5a2650065c53e60a4421478f4823c11a5ae08dbe0fb1c1dd72",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.106.50-55"
+        }
+      ]
+    },
+    {
+      "id": "kx1:black-boar:price-quote",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:black-boar",
+      "predicate": "price-quote",
+      "value": "贾富处理纠纷时把一转黑豕蛊的市价估作六百块元石左右，并指其在市面少见。",
+      "unit": "块元石",
+      "attributes": {
+        "kind": "人物市价估计",
+        "approx": 600,
+        "unit": "块元石"
+      },
+      "conditions": [
+        "青茅山商队，贾富公开向买方说明"
+      ],
+      "exceptions": [
+        "这句话是估价。此前争议交易牵涉冒充的蛊。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "贾富·报价说明",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:price"
+      ],
+      "sources": [
+        {
+          "chunkId": "24898582d130954fbc60a8a44386d351c2fca540be46da9a0f7a4699d501c08a",
+          "hash": "faf4872c0fd14d145c1d509c2f46d823c8b3c44b0d51922870dd390ff1d67b13",
+          "speaker": "贾富·报价说明",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.45.15-17"
+        },
+        {
+          "chunkId": "41277ea8dc1f3f2fe3a85b89b4bd6c897f7df2bf6323c4a71d48ec2ec49351d6",
+          "hash": "a86bd558bda29cbe88a61c73e749642af1c802cd6b192fe1f8554931cf42dc02",
+          "speaker": "贾富·报价说明",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.45.15-17"
+        },
+        {
+          "chunkId": "a1dfb1236b161bcad1c2dc592f6de69b87d88615b00948ff345bd8362596dacf",
+          "hash": "7a718e2b6ae71502951df484376a61559e0d961fdb75d7fdb439604e2385946a",
+          "speaker": "方源·受讯证词",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.56.12"
+        }
+      ]
+    },
+    {
+      "id": "kx1:silver-relic:ask-vs-estimate",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:silver-relic",
+      "predicate": "ask-vs-estimate",
+      "value": "树屋里白银舍利蛊标价三万块元石，药姬预计最终至少卖到五万。",
+      "unit": "块元石",
+      "attributes": {
+        "askingPrice": 30000,
+        "speakerEstimatedMinimum": 50000,
+        "realizedPrice": null,
+        "unit": "块元石"
+      },
+      "conditions": [
+        "同一件商品、同一轮展示"
+      ],
+      "exceptions": [
+        "五万是人物预估，此段未记其成交。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "character_assessment",
+      "voice": "现场标价及药姬估价",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:price"
+      ],
+      "sources": [
+        {
+          "chunkId": "e01cf4f190e478f5c235ee6b5ec94f7311972f6f0165fda987967507e5fccb5f",
+          "hash": "fc1135eae595d74908298c9e34bd818108c0beaad15db50628359897fd0264f1",
+          "speaker": "现场标价及药姬估价",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.111.8-13"
+        }
+      ]
+    },
+    {
+      "id": "kx1:red-relic:asking-price",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:red-relic",
+      "predicate": "asking-price",
+      "value": "赤铁舍利蛊在这趟商队第七天的标价是三千块元石，引来多名二转蛊师投价。方源后来买到了它。",
+      "unit": "块元石",
+      "attributes": {
+        "askingPrice": 3000,
+        "realizedPrice": null,
+        "unit": "块元石"
+      },
+      "conditions": [
+        "狼潮到来前，树屋二层"
+      ],
+      "exceptions": [
+        "方源估算的五千以上或八千左右均不能作本单成交金额。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:price"
+      ],
+      "sources": [
+        {
+          "chunkId": "1212d990c65d4536cfbe97a062660661703ada469907bb40ea38290b44037f3c",
+          "hash": "d29934c251c00ecf1761be3f0f0a159e3381174997ca7e40a7fdaf5b38163034",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.111.80-88"
+        },
+        {
+          "chunkId": "2d22912acac1df3276484cac5aefb50b7487aa0307ab800e6da9fb5de272497d",
+          "hash": "87a5673cf14d8d93d02721abcaa59a678bc8fd1b52f5c5b42c0605c176f7339b",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.111.80-88"
+        },
+        {
+          "chunkId": "9d350915999fa01161c1b91b93b1857348a4492509dd3321c0a2e2eae16db871",
+          "hash": "20fc2eda0e4ffd2005be65517c09a44afbc5d00ee12d150c37db67a983482844",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.113.49-51"
+        }
+      ]
+    },
+    {
+      "id": "kx1:jia-caravan:sealed-bids",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:jia-caravan",
+      "predicate": "sealed-bids",
+      "value": "贾家树屋的店员说明以最高出价成交，通常对外隐去买家身份和成交价格。此单管事后来向药姬私下透露价格。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "药姬追问酒虫竞价结果"
+      ],
+      "exceptions": [
+        "保密是对外惯例，存在本次私下披露。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "贾家店员及管事·说明与现场应答",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "f5fa4b6e7053b1a2a055a61c52474d7e7cf928da75f4e15da6c3838a92f35ed5",
+          "hash": "61907edcbd2e2a404e3210819089d1fa92734c100f719116d7bb28e34a3c588e",
+          "speaker": "贾家店员·说明",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.111.21-30"
+        },
+        {
+          "chunkId": "5a0064a6cdfff45da39cb10b850c47d1890f163b27958b1e8c1637fe89b39258",
+          "hash": "ea680824d66ae1f7fe4d7e5a25717b131608a1301456aee49aa6d5981254fa0a",
+          "speaker": "管事、药姬及药乐·对话",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.111.41-47"
+        }
+      ]
+    },
+    {
+      "id": "kx1:jia-caravan:display-window",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:jia-caravan",
+      "predicate": "display-window",
+      "value": "树屋里一转蛊一经有人投价，再展示半日。无人投价则继续展示。书中并列二转一日、三转两日。",
+      "unit": "日",
+      "attributes": {
+        "rank1AfterBid": 0.5,
+        "rank2": 1,
+        "rank3": 2,
+        "unit": "日"
+      },
+      "conditions": [
+        "本次贾家树屋的售卖制度"
+      ],
+      "exceptions": [
+        "未列四转以上的窗口，不推成所有市场通则。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "e01cf4f190e478f5c235ee6b5ec94f7311972f6f0165fda987967507e5fccb5f",
+          "hash": "fc1135eae595d74908298c9e34bd818108c0beaad15db50628359897fd0264f1",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.111.14-16"
+        }
+      ]
+    },
+    {
+      "id": "kx1:stone:partial-use",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:stone",
+      "predicate": "partial-use",
+      "value": "方源手中的一块元石在被吸去一半真元后，外形比完整元石小了一圈。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "方源边提炼边补充的实际观察"
+      ],
+      "exceptions": [
+        "尺寸变化不能直接换算剩余石的市场面值。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "cf684329cbd9de01196eb9f3a15af0448a936bd6ce6f3fa06040a91f5b41555d",
+          "hash": "e0b6f53534c7cf313c2287824b5837088a945859f6fb397120560bd3393a5a3e",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.43.9"
+        },
+        {
+          "chunkId": "cf684329cbd9de01196eb9f3a15af0448a936bd6ce6f3fa06040a91f5b41555d",
+          "hash": "e0b6f53534c7cf313c2287824b5837088a945859f6fb397120560bd3393a5a3e",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.43.17-19"
+        },
+        {
+          "chunkId": "a6d682cfa0ea578ff00f256b3adaaf028fb097bede9ef3a41ef17225bd9959c6",
+          "hash": "d4b845883ff84b0ed1b99c4bbff4e851065a5a38374853f996a0a72a1972817d",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.43.17-19"
+        }
+      ]
+    },
+    {
+      "id": "kx1:qingmao-alliance:exchange-exclusions",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:qingmao-alliance",
+      "predicate": "exchange-exclusions",
+      "value": "方源预期三寨联盟后战功能换三方物资，但古月月光蛊、熊家熊力蛊、白家溪流蛊这三种家族标志不开放兑换。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "正式结盟前，方源根据所知预判战功榜"
+      ],
+      "exceptions": [
+        "不同于亲自完成的兑换。地听肉耳草条目另有参须实兑。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "character_assessment",
+      "voice": "方源·预期",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "8b934078c5900c76c86e5bb7c9ae42eb6accfe448f23c9ab6c42b1b3ff85165f",
+          "hash": "505467cc049d7502fa6371836e9198648d0e812f36630489903f581bcddee3e7",
+          "speaker": "方源·预期",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.123.54-58"
+        }
+      ]
+    },
+    {
+      "id": "kx1:jia-caravan:qingmao-itinerary",
+      "category": "地理",
+      "topic": "地理与历史",
+      "subject": "kx-entity:jia-caravan",
+      "predicate": "qingmao-itinerary",
+      "value": "本次商队从古月山寨启程后计划先到熊家寨，再去白家寨。",
+      "unit": null,
+      "attributes": {
+        "planned": [
+          "古月山寨",
+          "熊家寨",
+          "白家寨"
+        ]
+      },
+      "conditions": [
+        "卷一第一趟商队离开前的行程预告"
+      ],
+      "exceptions": [
+        "记载的是计划顺序，路程、速度及是否每年相同均未给出。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "announced_plan",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:route"
+      ],
+      "sources": [
+        {
+          "chunkId": "41277ea8dc1f3f2fe3a85b89b4bd6c897f7df2bf6323c4a71d48ec2ec49351d6",
+          "hash": "a86bd558bda29cbe88a61c73e749642af1c802cd6b192fe1f8554931cf42dc02",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.45.30-35"
+        }
+      ]
+    },
+    {
+      "id": "kx1:alliance-slope:meeting-site",
+      "category": "地理",
+      "topic": "地理与历史",
+      "subject": "kx-entity:alliance-slope",
+      "predicate": "meeting-site",
+      "value": "会盟坡原是普通山坡，古月二代族长在此促成首次三寨联盟，后来的会盟沿用此地并将场地扩建。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "青茅山三寨会盟传统"
+      ],
+      "exceptions": [
+        "沿用地点有历史背景，不能推出三寨始终结盟。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "aa5bb7de0f8c17d14ec922a2284248d013778ce9d56fb544eceb11423f83ce48",
+          "hash": "1d01aea29a75ce0b38554ba6c1e63a91bae27a4d2648fc1ee6c4e717e192b876",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.124.57-64"
+        }
+      ]
+    },
+    {
+      "id": "kx1:qingmao-alliance:wolf-pressure",
+      "category": "时间线",
+      "topic": "地理与历史",
+      "subject": "kx-entity:qingmao-alliance",
+      "predicate": "wolf-pressure",
+      "value": "零散狼群只是前兆。对当年狼潮严重程度的担忧使原本僵持的三寨谈判加快，最终促成结盟。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "该次狼潮临近时"
+      ],
+      "exceptions": [
+        "资源分配同时牵动谈判，结盟并未解除各寨利益差异。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "1c6c01afc2c5b97e6e9878605ce3eea0b4b9e883117faa333337ce05109dcfb2",
+          "hash": "07a6a26a330908f484befb22f417491972fb3db20beee70c4072b224596881b6",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.123.9"
+        },
+        {
+          "chunkId": "aa5bb7de0f8c17d14ec922a2284248d013778ce9d56fb544eceb11423f83ce48",
+          "hash": "1d01aea29a75ce0b38554ba6c1e63a91bae27a4d2648fc1ee6c4e717e192b876",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.124.55-59"
+        }
+      ]
+    },
+    {
+      "id": "kx1:huanglong:course",
+      "category": "地理",
+      "topic": "地理与历史",
+      "subject": "kx-entity:huanglong",
+      "predicate": "course",
+      "value": "黄龙江以黄果山为源头，入海前经过青茅山等地。沿途列举的地点另有玄冥山、龟背山、白骨山和雷磁山，青茅山一带与它的支流相通。",
+      "unit": null,
+      "attributes": {
+        "source": "黄果山",
+        "namedPassagesInOrder": [
+          "玄冥山",
+          "龟背山",
+          "青茅山",
+          "白骨山",
+          "雷磁山"
+        ],
+        "destination": "海",
+        "tributaryAt": "青茅山"
+      },
+      "conditions": [
+        "南疆地理；方白离山后的叙述"
+      ],
+      "exceptions": [
+        "所列为沿途地点举例，河道并非贾家商队的完整陆路。"
+      ],
+      "causalParents": [],
+      "era": "卷二·离开青茅山后",
+      "timeline": "canon:southern-border-after-qingmao",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:route"
+      ],
+      "sources": [
+        {
+          "chunkId": "e9e0faa7ecad6ac8f658ab2e8b6211bfb2d390d084eda6a86e86ac884e642150",
+          "hash": "5b0e19c996434173be312d1a56cfe7d8a38392c94ef2e7180520b070918c80c5",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.1.2-5"
+        },
+        {
+          "chunkId": "e9e0faa7ecad6ac8f658ab2e8b6211bfb2d390d084eda6a86e86ac884e642150",
+          "hash": "5b0e19c996434173be312d1a56cfe7d8a38392c94ef2e7180520b070918c80c5",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.1.15"
+        }
+      ]
+    },
+    {
+      "id": "kx1:qingmao:farming",
+      "category": "地理",
+      "topic": "地理与历史",
+      "subject": "kx-entity:qingmao",
+      "predicate": "farming",
+      "value": "春日青茅山的山腰分布着梯田，由外姓凡人耕作、疏渠引水。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "卷一古月寨附近的所见"
+      ],
+      "exceptions": [
+        "只描述该地点和时代的劳动分工。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "405ef606748f6b8a1dc01b5b2da9e30b9e96adbcd993d3884a4dcfc482b97c26",
+          "hash": "015e42efa61797a114e1a6bb220460bbcbb2bb14895f6c09ff1038ed9a7e42b3",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.39.5-8"
+        }
+      ]
+    },
+    {
+      "id": "kx1:qingmao:freeze-before-rewind",
+      "category": "时间线",
+      "topic": "地理与历史",
+      "subject": "kx-entity:qingmao",
+      "predicate": "freeze-before-rewind",
+      "value": "在方源卷一末再次重生前的一次结局中，白凝冰引出的冰川从山顶覆盖到山脚，血幕也被撑破。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "重演前的青茅山现场"
+      ],
+      "exceptions": [
+        "不得将该次死亡结果写入重演后的白凝冰档案。"
+      ],
+      "causalParents": [],
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-before-second-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:rewind"
+      ],
+      "sources": [
+        {
+          "chunkId": "5a0b4706d8ad3f40f148499498235c2854ad821dca685383bfe0599d5c914cb7",
+          "hash": "ec39b525e570e3abcc1bd15621c5e3ee85e089cefcb92b5553c99f10f917f9f0",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.195.65-72"
+        },
+        {
+          "chunkId": "2c93d34e2daace13122b5f32077476b0fb4503ef7f61fa10f589012129eb3b90",
+          "hash": "95b36a99a070e69bcafcf59dba82a47fa13926db07971877591f5fd5fb4478d2",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.197.72"
+        },
+        {
+          "chunkId": "df575e88bc87e69f5c7c72a1801e83b1de8f57427d37d1a6ab94bdab07d73e0c",
+          "hash": "475ca492be41dd92b93c9d3d40fc6c583674337a96a606d2fd1595d1774283d2",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.198.69-72"
+        }
+      ]
+    },
+    {
+      "id": "kx1:relic-family:path",
+      "category": "流派与道痕",
+      "topic": "流派与道痕",
+      "subject": "kx-entity:relic-family",
+      "predicate": "path",
+      "value": "后期方源凭炼道与人道造诣辨明舍利蛊属人道，叙述还将其自然形成的多少与人族、异人规模联系起来。",
+      "unit": null,
+      "attributes": {
+        "path": "人道",
+        "appliesTo": "舍利蛊系列"
+      },
+      "conditions": [
+        "纯梦分身使用舍利蛊的时期"
+      ],
+      "exceptions": [
+        "认知来自后期。早期人物不会因系统有此资料而知道流派。"
+      ],
+      "causalParents": [],
+      "era": "卷五·后期原著",
+      "timeline": "canon:volume-5",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:path"
+      ],
+      "sources": [
+        {
+          "chunkId": "92f8b0eddd0e2fd2ed4462ca444a91620364dc4e53279cc083fe664393481d3a",
+          "hash": "934e4613c4c78a5b810c9711b5bc53854f2c08fd5d03272143e7409f8d0ba65e",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.775.45-52"
+        }
+      ]
+    },
+    {
+      "id": "kx1:dao-marks:amplification",
+      "category": "流派与道痕",
+      "topic": "流派与道痕",
+      "subject": "kx-entity:dao-marks",
+      "predicate": "amplification",
+      "value": "蛊仙身上的道痕能增强仙蛊及仙道杀招的威力，经历灾劫是积累道痕的一条途径。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "围绕宋紫星血道道痕损失的说明"
+      ],
+      "exceptions": [
+        "不同流派、招式与境界的固定倍率不能由此得出。"
+      ],
+      "causalParents": [],
+      "era": "卷四·蛊仙时期",
+      "timeline": "canon:volume-4",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:marks"
+      ],
+      "sources": [
+        {
+          "chunkId": "271a53eb494e7eee992cf272c1f0b7fe30043452ece6c1f824cd871c81d9bbae",
+          "hash": "336a70d7e3dd037c1363abedc1497346d837d7490c0a1fac813f6410848fe250",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:4.201.17-21"
+        }
+      ]
+    },
+    {
+      "id": "kx1:dao-marks:annexation-conflict",
+      "category": "流派与道痕",
+      "topic": "流派与道痕",
+      "subject": "kx-entity:dao-marks",
+      "predicate": "annexation-conflict",
+      "value": "寻常蛊仙吞并其他仙窍时，异种道痕相互掣肘，同流道痕较易被接受，异种仅少数得以留下。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "普通仙窍吞并；叙述也提及十绝体"
+      ],
+      "exceptions": [
+        "至尊仙体的例外单列。"
+      ],
+      "causalParents": [],
+      "era": "卷五·后期原著",
+      "timeline": "canon:volume-5",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:marks"
+      ],
+      "sources": [
+        {
+          "chunkId": "97bfab40a10f2ad043bd6584009a11e49d7030284de9b2ca26244ef85a92016c",
+          "hash": "b3f6517c1605b5e0e75af0ea4f53f55f69e905cc98be4249ac84efaf41bfed13",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.164.59-65"
+        }
+      ]
+    },
+    {
+      "id": "kx1:sovereign-body:non-conflict",
+      "category": "流派与道痕",
+      "topic": "流派与道痕",
+      "subject": "kx-entity:sovereign-body",
+      "predicate": "non-conflict",
+      "value": "方源的至尊仙体可以容纳不同流派道痕，吞并韩东福地时该地道痕随之归入至尊仙窍。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "至尊仙体吞并韩东福地场景"
+      ],
+      "exceptions": [
+        "这是该特殊仙体的性质，不能推广给普通蛊仙。"
+      ],
+      "causalParents": [],
+      "era": "卷五·后期原著",
+      "timeline": "canon:volume-5",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:marks"
+      ],
+      "sources": [
+        {
+          "chunkId": "97bfab40a10f2ad043bd6584009a11e49d7030284de9b2ca26244ef85a92016c",
+          "hash": "b3f6517c1605b5e0e75af0ea4f53f55f69e905cc98be4249ac84efaf41bfed13",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.164.57-66"
+        }
+      ]
+    },
+    {
+      "id": "kx1:sovereign-body:ecological-cost",
+      "category": "流派与道痕",
+      "topic": "流派与道痕",
+      "subject": "kx-entity:sovereign-body",
+      "predicate": "ecological-cost",
+      "value": "至尊仙窍内异种道痕融洽也会放大灾害：火雨和沿途环境结合，形成的陨石火雨跨越多个小天，威能继续增长。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "倪家大军遭遇的这场窍内异变"
+      ],
+      "exceptions": [
+        "这一条是具体传播过程，未给可普遍套用的逐层倍率。"
+      ],
+      "causalParents": [],
+      "era": "卷六·宿命大战后",
+      "timeline": "canon:volume-6",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:marks"
+      ],
+      "sources": [
+        {
+          "chunkId": "10b3c58f84fad11498ece329b783cf37cad34a8defe880fd65cda4478b637cd9",
+          "hash": "0a43597fc16267bc0de32fc1c0ea557428aa80076b1698edb443f541a5e725cb",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:6.174.74-81"
+        }
+      ]
+    },
+    {
+      "id": "kx1:strength-path:phantom-limit",
+      "category": "流派与道痕",
+      "topic": "流派与道痕",
+      "subject": "kx-entity:strength-path",
+      "predicate": "phantom-limit",
+      "value": "魏央以演武场经历说明，有些力道蛊师能在特定招式中打出兽力虚影，使已有兽力充分发挥。他所见触发并不频繁。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "早期商家城，魏央劝方源改换修行方向"
+      ],
+      "exceptions": [
+        "这是魏央见过的打法，不排除其他蛊虫改变发动条件。"
+      ],
+      "causalParents": [],
+      "era": "卷二·离开青茅山后",
+      "timeline": "canon:southern-border-after-qingmao",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "魏央·经验",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "553b4e11e349b489ab0cbc02320d8957017ca0fff8fc0f7c5820afb19f93b347",
+          "hash": "f62d29ed2a53cc8a92b4fa0ea0d810145d7b051bca71350c054671906eae1456",
+          "speaker": "魏央与方源·对话",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.81.86-92"
+        },
+        {
+          "chunkId": "40f7803e3852d60b260be516a42bfaccfccadfa06258d53c7f3ae16ac204feeb",
+          "hash": "fe09d67508c6b286bd2ab3cce9412c969c1eecb44db2579418e42bfaccde6245",
+          "speaker": "魏央与方源·对话",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.81.86-92"
+        }
+      ]
+    },
+    {
+      "id": "kx1:space-time:distinction",
+      "category": "流派与道痕",
+      "topic": "流派与道痕",
+      "subject": "kx-entity:space-time",
+      "predicate": "distinction",
+      "value": "霸龟地灵把宇道对应到空间、宙道对应到时间，并分别用其福地全盛期的面积和相对时间流速举例。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "三王传承地灵讲解自身福地"
+      ],
+      "exceptions": [
+        "例子中的面积与流速均属该福地。"
+      ],
+      "causalParents": [],
+      "era": "卷二·离开青茅山后",
+      "timeline": "canon:southern-border-after-qingmao",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "霸龟地灵·讲授",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "64e08542660ef2c27b699bf79310f39353e98705bb7db83acb8cad206f7403d0",
+          "hash": "43eba352a69544cc6d47e1a7c44dbc359c23fa4045a02b32067d2f18ce90a3fe",
+          "speaker": "霸龟地灵·讲授",
+          "reliability": "explicit",
+          "evidenceId": "ev:2.184.43-47"
+        }
+      ]
+    },
+    {
+      "id": "kx1:rockmen:reproduction",
+      "category": "种族与生灵",
+      "topic": "异人种族",
+      "subject": "kx-entity:rockmen",
+      "predicate": "reproduction",
+      "value": "石人只有雄性。老石人死后可由分出的魂魄与石块形成后代，生前积累足够魂魄也可主动分出一部分繁衍。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "狐仙福地石人群体，魂魄与石质躯体有关"
+      ],
+      "exceptions": [
+        "死亡不是唯一条件。并非每一块碎石都能形成后代。"
+      ],
+      "causalParents": [],
+      "era": "卷三·狐仙福地时期",
+      "timeline": "canon:hu-immortal-period",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "21c9ed52dedce3cef82defede8c6b616b4177ba6acd39b1f507652f3b12cdf48",
+          "hash": "65093a16df55a4e009730b0504d81fa0a134dae11ee9b51a83e2e09547f6c025",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:3.7.77-85"
+        }
+      ]
+    },
+    {
+      "id": "kx1:rockmen:inherited-memory",
+      "category": "种族与生灵",
+      "topic": "异人种族",
+      "subject": "kx-entity:rockmen",
+      "predicate": "inherited-memory",
+      "value": "新石人会继承老石人的一部分记忆和重要经验。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "死亡后魂魄与石头结合生成小石人的说明"
+      ],
+      "exceptions": [
+        "保留范围是部分，完整记忆与其他个体情报不能自动授予。"
+      ],
+      "causalParents": [],
+      "era": "卷三·狐仙福地时期",
+      "timeline": "canon:hu-immortal-period",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "21c9ed52dedce3cef82defede8c6b616b4177ba6acd39b1f507652f3b12cdf48",
+          "hash": "65093a16df55a4e009730b0504d81fa0a134dae11ee9b51a83e2e09547f6c025",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:3.7.78-85"
+        }
+      ]
+    },
+    {
+      "id": "kx1:rockmen:birth-interval",
+      "category": "种族与生灵",
+      "topic": "异人种族",
+      "subject": "kx-entity:rockmen",
+      "predicate": "birth-interval",
+      "value": "叙述给出的通常样本是接近三百岁首次繁衍，此后平均约两百年一次。胆石使狐仙福地这支部族的人口异常增长。",
+      "unit": "年",
+      "attributes": {
+        "usualFirstAgeApprox": 300,
+        "followingMeanIntervalApprox": 200,
+        "unit": "年"
+      },
+      "conditions": [
+        "常态描述和有胆石的部族需分开"
+      ],
+      "exceptions": [
+        "这些是通常值与平均值。无法指定某个石人的生育日期。"
+      ],
+      "causalParents": [],
+      "era": "卷三·狐仙福地时期",
+      "timeline": "canon:hu-immortal-period",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:species"
+      ],
+      "sources": [
+        {
+          "chunkId": "dcaf5dfd8f4d2e684942627f0c284b83e365c8329c41566f0b50d0bb46440de8",
+          "hash": "05f31d666c3b1eac219029127f56bd779fe5ed0af7f4b2dadac1e4b904f4647f",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:3.17.80-86"
+        }
+      ]
+    },
+    {
+      "id": "kx1:hairymen:innate-marks",
+      "category": "种族与生灵",
+      "topic": "异人种族",
+      "subject": "kx-entity:hairymen",
+      "predicate": "innate-marks",
+      "value": "毛民余木蠢向本多一解释，毛民出生时自带炼道道痕，这与其擅长炼蛊有关。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "毛民师者向同族解释天赋"
+      ],
+      "exceptions": [
+        "未给每名个体的道痕数目或炼蛊成功率。"
+      ],
+      "causalParents": [],
+      "era": "卷四·蛊仙时期",
+      "timeline": "canon:volume-4",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "余木蠢·讲授",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:species"
+      ],
+      "sources": [
+        {
+          "chunkId": "552febac69bb7f6d7cda3cc081372b10a804135c88012302fa061b38a49386fa",
+          "hash": "df4d0e941736030b1306a37b4c76e8a29f7d4344322b05d0e4d854fb836e201e",
+          "speaker": "余木蠢·讲授",
+          "reliability": "explicit",
+          "evidenceId": "ev:4.211.38-42"
+        },
+        {
+          "chunkId": "762fda15a6b49f8c0e0997795a009e2411ccecb2ddba3615f8e957c45b0bf5f4",
+          "hash": "7c17a3c93201921e9ad9d3695ec219d4e0b513d4decf5d5e05aa8fe6014aa9ba",
+          "speaker": "余木蠢·讲授",
+          "reliability": "explicit",
+          "evidenceId": "ev:4.211.38-42"
+        }
+      ]
+    },
+    {
+      "id": "kx1:hairymen:refinement-school",
+      "category": "种族与生灵",
+      "topic": "异人种族",
+      "subject": "kx-entity:hairymen",
+      "predicate": "refinement-school",
+      "value": "琅琊地灵介绍的毛民天地流利用环境中的道痕营造炼蛊条件，借此提高成功机会。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "琅琊地灵比较两类炼蛊法时"
+      ],
+      "exceptions": [
+        "族群传统与个体所学分开。本多一也学习人族方法。"
+      ],
+      "causalParents": [],
+      "era": "卷五·后期原著",
+      "timeline": "canon:volume-5",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "attributed_statement",
+      "voice": "琅琊地灵·讲授",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "a9f783ea5ca286b196093d525adaafb475685da9311ca90f891d304f2d71a6fe",
+          "hash": "1333201d53ddb67b3b49bd80a936d05a0b4478aa5aa9d43f9c051f49f22e619f",
+          "speaker": "琅琊地灵·讲授",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.30.69-71"
+        },
+        {
+          "chunkId": "762fda15a6b49f8c0e0997795a009e2411ccecb2ddba3615f8e957c45b0bf5f4",
+          "hash": "7c17a3c93201921e9ad9d3695ec219d4e0b513d4decf5d5e05aa8fe6014aa9ba",
+          "speaker": "余木蠢与本多一·对话",
+          "reliability": "explicit",
+          "evidenceId": "ev:4.211.47-48"
+        }
+      ]
+    },
+    {
+      "id": "kx1:merfolk:innate-marks",
+      "category": "种族与生灵",
+      "topic": "异人种族",
+      "subject": "kx-entity:merfolk",
+      "predicate": "innate-marks",
+      "value": "鲛人天生具有水道道痕，叙述以此解释鲛人女仙对水道道痕丰厚的方源产生亲近感。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "鲛人女仙初见方源"
+      ],
+      "exceptions": [
+        "亲近感不能转化成必然效忠或同意交易。"
+      ],
+      "causalParents": [],
+      "era": "卷六·宿命大战后",
+      "timeline": "canon:volume-6",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "faad66506ea5d2420e0285e9456448acf11a8f0ade77f58959aeea6a2b5e1271",
+          "hash": "d02574aa16bc4cbc5c3effd62e57ccd690ecf9a6ae6e45478cf99f73736c8bbd",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:6.275.34-38"
+        }
+      ]
+    },
+    {
+      "id": "kx1:snowmen:habitat",
+      "category": "种族与生灵",
+      "topic": "异人种族",
+      "subject": "kx-entity:snowmen",
+      "predicate": "habitat",
+      "value": "冰道晶精散出的冰雪道痕能暂时改变周遭环境，使其适合雪民和雪怪生活，之后道痕会消散。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "至尊仙窍内布置雪晶阵、安置雪民时"
+      ],
+      "exceptions": [
+        "这是栖居环境样本，不是雪民自身先天道痕的证明。"
+      ],
+      "causalParents": [],
+      "era": "卷五·后期原著",
+      "timeline": "canon:volume-5",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:species"
+      ],
+      "sources": [
+        {
+          "chunkId": "ae15fa531d613a826c10e9d31e69f7e924a83acfe281305bbebbc639d1874bc8",
+          "hash": "3a24915402aabe6be6f828b1bbdcd7c9a83cfad4ca2cad2273f4c314200882ad",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.565.14"
+        },
+        {
+          "chunkId": "e1fd44b6d3601116f9540add6b919169dbd1876be40bcd87f59bfcb93eec2781",
+          "hash": "32cc14def03adf218c97509ad031421d9b4dd9d8331e5f11c03a8d3cc7729e8f",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.565.55-60"
+        }
+      ]
+    },
+    {
+      "id": "kx1:spring-autumn-r6:failure",
+      "category": "天地法则",
+      "topic": "特殊机制",
+      "subject": "kx-entity:spring-autumn-r6",
+      "predicate": "failure",
+      "value": "六转春秋蝉曾在方源意志刚进入光阴长河时崩解，当次催动失败。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "义天山相关的这次发动"
+      ],
+      "exceptions": [
+        "过去多次成功不能推出必成，也无精确概率。"
+      ],
+      "causalParents": [],
+      "era": "卷四·蛊仙时期",
+      "timeline": "canon:volume-4",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:mastery"
+      ],
+      "sources": [
+        {
+          "chunkId": "1440ce19e6e4914a0bead0cd63bae28c6759f42acd49e7b4ebc65e2a735225bc",
+          "hash": "72aeacfb3e02fd1de96acf1a14de88b6df08f1ceb5d9fe69bd55aa202329ee17",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:4.321.11-21"
+        }
+      ]
+    },
+    {
+      "id": "kx1:spring-autumn-r6:heaven-will",
+      "category": "天地法则",
+      "topic": "特殊机制",
+      "subject": "kx-entity:spring-autumn-r6",
+      "predicate": "heaven-will",
+      "value": "方源处理春秋蝉时，多次抽取后仍感到蛊内残留天意。改用平炼，分解再聚合后才将残留清除。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "这一只受天意影响的春秋蝉"
+      ],
+      "exceptions": [
+        "不是每只蛊或每次重生必然受天意操控的证据。"
+      ],
+      "causalParents": [],
+      "era": "卷五·后期原著",
+      "timeline": "canon:volume-5",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:mastery"
+      ],
+      "sources": [
+        {
+          "chunkId": "c2ead7e86e538b2586f78868f0faf9d1745a138b748b3004b5795388d3d11b96",
+          "hash": "36b20c5ab20d8fb92099543f32c8105998cb1fcfeb5c6ad45bc1ad331c779b79",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.459.43-51"
+        },
+        {
+          "chunkId": "c2ead7e86e538b2586f78868f0faf9d1745a138b748b3004b5795388d3d11b96",
+          "hash": "36b20c5ab20d8fb92099543f32c8105998cb1fcfeb5c6ad45bc1ad331c779b79",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.459.54-61"
+        }
+      ]
+    },
+    {
+      "id": "kx1:fate:speaker-limit",
+      "category": "天地法则",
+      "topic": "特殊机制",
+      "subject": "kx-entity:fate",
+      "predicate": "speaker-limit",
+      "value": "龙公对红莲说，完整的天外之魔才可能摧毁宿命蛊。红莲当场未能将其捏碎。龙公随后也承认无法保证未来绝无新办法。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "红莲回忆中的师徒对话"
+      ],
+      "exceptions": [
+        "将龙公的条件判断与这一次实际失败分别看待。"
+      ],
+      "causalParents": [],
+      "era": "红莲时期·监天塔师徒对话",
+      "timeline": "canon:red-lotus-recollection",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "character_assessment",
+      "voice": "龙公·判断及当场观察",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:fate"
+      ],
+      "sources": [
+        {
+          "chunkId": "062c00974b03048634c41ec19493804c7c735e4ccd8294f70ecb8560769770d5",
+          "hash": "2e572fc25f38a4e5a732cecfcd568dcf71d20a0389eb30a1ed70b3ff7c50a7c4",
+          "speaker": "龙公·对话及叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.943.105-111"
+        },
+        {
+          "chunkId": "c53b86b174028a0ec6cca8d779681d556e2859032d7b7b6c5aef01bee7b54f77",
+          "hash": "b81029aab6af8dcb4647d329f295975ba6a63f5ea95fca8dbe8eb8665abe68d1",
+          "speaker": "红莲与龙公·对话",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.943.114-117"
+        }
+      ]
+    },
+    {
+      "id": "kx1:fate:destroyed-era",
+      "category": "天地法则",
+      "topic": "特殊机制",
+      "subject": "kx-entity:fate",
+      "predicate": "destroyed-era",
+      "value": "在多尊并存的后期，方源讨论相互纠缠的气运时已经明确以宿命蛊被毁为前提。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "后期多尊并存"
+      ],
+      "exceptions": [
+        "与龙公讲述的早期时代隔开，不能据此认定早期宿命蛊已毁。"
+      ],
+      "causalParents": [],
+      "era": "卷六·宿命大战后",
+      "timeline": "canon:volume-6",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "character_assessment",
+      "voice": "方源·判断",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:fate"
+      ],
+      "sources": [
+        {
+          "chunkId": "46be06a11ecfc19d43f3615cd970ab0f2611cf55b75fc2443acdd61b734b3a1c",
+          "hash": "0a83fc72fe248dcdc8e8aa148a720f0447a184fc36697d9bab64a965d1483184",
+          "speaker": "方源·判断",
+          "reliability": "explicit",
+          "evidenceId": "ev:6.313.46-52"
+        }
+      ]
+    },
+    {
+      "id": "kx1:luck:trend",
+      "category": "天地法则",
+      "topic": "特殊机制",
+      "subject": "kx-entity:luck",
+      "predicate": "trend",
+      "value": "宿命大战后，方源运势低迷被解释为未来变化趋势不利。叙述仍把他当时的实力列为可抵抗不利变化的因素。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "宿命大战结束后的方源"
+      ],
+      "exceptions": [
+        "运势没有给出一条足以单独决定事件结果的数值。"
+      ],
+      "causalParents": [],
+      "era": "卷六·宿命大战后",
+      "timeline": "canon:volume-6",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:fate"
+      ],
+      "sources": [
+        {
+          "chunkId": "7a3dbb5977ead03e7c38e15f093b9dbacc63f9dd6341fb3be06090a6e1f69fe8",
+          "hash": "f9b223e30a10f27259857877800135eed5effe2a05ea84c67fbca6d2b64c8218",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:6.12.33-36"
+        }
+      ]
+    },
+    {
+      "id": "kx1:luck:linked-observation",
+      "category": "天地法则",
+      "topic": "特殊机制",
+      "subject": "kx-entity:luck",
+      "predicate": "linked-observation",
+      "value": "方源与叶凡连运后，叶凡气运中的游龙由九条减至四条，青铜棺椁也缩为先前一半。",
+      "unit": null,
+      "attributes": {
+        "dragonsBefore": 9,
+        "dragonsAfter": 4,
+        "coffinSizeRatio": 0.5
+      },
+      "conditions": [
+        "韩立、洪易已经先后与方源连运"
+      ],
+      "exceptions": [
+        "形象和比例只属于叶凡这一时刻。"
+      ],
+      "causalParents": [],
+      "era": "卷四·蛊仙时期",
+      "timeline": "canon:volume-4",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "observed_case",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:mastery"
+      ],
+      "sources": [
+        {
+          "chunkId": "5e671ab0981bca97fcf9208a1c2224063182aaab324dcc9a0bbee568b81b9092",
+          "hash": "3bceafbe3a57bddd3ec7b7fb0d530cba851962970a3bb2784b148555eabcf6f0",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:4.32.61-63"
+        },
+        {
+          "chunkId": "b0bf17f35c98841a765d1cbd4179e7450dda62992b2b75cda8d0ccd30e7ed450",
+          "hash": "d52fed662ddffc4a805666a6b7638488b98af018c8a1ef02eba5336e0f601bd3",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:4.32.68-76"
+        }
+      ]
+    },
+    {
+      "id": "kx1:immortal-gu:uniqueness",
+      "category": "天地法则",
+      "topic": "特殊机制",
+      "subject": "kx-entity:immortal-gu",
+      "predicate": "uniqueness",
+      "value": "炼制目标仙蛊若已有一只存世，即使手法无误且通常的失败因素已被抵消，炼制仍会在收尾失败。",
+      "unit": null,
+      "attributes": {},
+      "conditions": [
+        "同种仙蛊已在世；成功道痕的讨论和净魂仙蛊例"
+      ],
+      "exceptions": [
+        "一次失败本身不能反证世上必有该蛊，还须排除其他失败原因。"
+      ],
+      "causalParents": [],
+      "era": "卷四·蛊仙时期",
+      "timeline": "canon:volume-4",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "narration",
+      "voice": "叙述",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:mastery"
+      ],
+      "sources": [
+        {
+          "chunkId": "013cc62e2b4c4ff171fae1c7288f42186b026c3134fd6fefa6c0d28c9ceaaf88",
+          "hash": "e3d84fe98d27515df64934e2b55001b84d78967fa34556b685962e3a267dbb9f",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:4.198.45-48"
+        },
+        {
+          "chunkId": "e9991f38b8a9d2ed41babcaa4a831147d7da4aaa61ff11ca1ebcef57bb2b8892",
+          "hash": "dba4e03a0ed7940a4098861169377a573e2daad91968b0bd658dc922475f4432",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:5.420.62-69"
+        }
+      ]
+    },
+    {
+      "id": "kx1:liquor-r8:reported-recipe",
+      "category": "天地法则",
+      "topic": "特殊机制",
+      "subject": "kx-entity:liquor-r8",
+      "predicate": "reported-recipe",
+      "value": "石磊转述传闻：三皇五帝酒合一可得八转仙蛊酒虫，传说它能提炼八转白荔仙元。此处只证实传闻被说出。",
+      "unit": null,
+      "attributes": {
+        "knowledgeStatus": "人物转述传闻",
+        "observedRefinement": false
+      },
+      "conditions": [
+        "石磊谈酒中帝皇传承时"
+      ],
+      "exceptions": [
+        "不能当成成功炼制或实际提炼的记录，也不能填进凡蛊酒虫的晋升表。"
+      ],
+      "causalParents": [],
+      "era": "卷五·后期原著",
+      "timeline": "canon:volume-5",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "A",
+      "claimKind": "reported_rumor",
+      "voice": "石磊·转述传闻",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [
+        "kx1-issue:liquor"
+      ],
+      "sources": [
+        {
+          "chunkId": "24ba896bcaf54c85234feea894ba7aac0b20dd6a020d4b3eb927676205737563",
+          "hash": "8f3c6da5f96f6af4fc5f256a6bc6540ea6e4c136f4831ebae5f0c915e0df4c87",
+          "speaker": "石磊·转述传闻",
+          "reliability": "rumor",
+          "evidenceId": "ev:5.170.15-18"
+        }
+      ]
+    },
+    {
+      "id": "kx1:white-jade:jade-budget",
+      "category": "资源与经济",
+      "topic": "资源与经济",
+      "subject": "kx-entity:white-jade",
+      "predicate": "jade-budget",
+      "value": "按书中两套完整喂养周期折算，白玉蛊日均需玉石零点四两，玉皮蛊日均零点二两，前者为后者两倍。",
+      "unit": "两玉石/日",
+      "attributes": {
+        "whiteJade": 0.4,
+        "jadeSkin": 0.2,
+        "ratio": 2,
+        "unit": "两玉石/日"
+      },
+      "conditions": [
+        "仅比较玉石数量，假定按时足量喂养"
+      ],
+      "exceptions": [
+        "日均用于比较，实际投喂仍按各自周期。元石价格未参与计算。"
+      ],
+      "causalParents": [
+        "kx1:white-jade:feed",
+        "kx1:jade-skin:feed"
+      ],
+      "derivation": "8÷20=0.4；2÷10=0.2；0.4÷0.2=2。",
+      "era": "卷一·青茅山",
+      "timeline": "canon:qingmao-first-rebirth",
+      "scope": "canon",
+      "branchId": null,
+      "evidenceClass": "B",
+      "claimKind": "derived_calculation",
+      "voice": "Codex·算术推导",
+      "review_status": "candidate",
+      "review": {
+        "codex": "source_context_checked",
+        "human": "not_performed"
+      },
+      "permissions": [
+        "system_canon_reference_only",
+        "actor_requires_acquisition"
+      ],
+      "runtimeImplemented": false,
+      "conflictIds": [],
+      "sources": [
+        {
+          "chunkId": "81963e5f3545e9e3d5f6b57281b063c1f4eca8451a5e3b6fed8c8201e676bc0c",
+          "hash": "084a76d0d350e3c204b2a4c4b6563fe4f20b55b766a90efe663ff1e6d036cc41",
+          "speaker": "叙述",
+          "reliability": "explicit",
+          "evidenceId": "ev:1.100.51-55"
+        }
+      ]
+    }
+  ]
+}

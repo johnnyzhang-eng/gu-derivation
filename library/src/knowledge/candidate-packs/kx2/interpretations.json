@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "batchId": "kx2-20261211",
+  "interpretations": [
+    {
+      "id": "kx2-interpretation:family-policy",
+      "subject": "kx-entity:gu-yue-bo",
+      "value": "在这届学堂的人事取舍上，古月博倾向于容忍局部失序，再把额外指导集中给他看重的人选。",
+      "evidenceClass": "B",
+      "claimKind": "bounded_character_inference",
+      "derivation": "他对勒索的容许、秘密指导方正的计划及对家族吸纳方源的期待共同支持这一场景判断。",
+      "conditions": [
+        "青茅山·古月学堂时期"
+      ],
+      "exceptions": [
+        "也可能主要出于当时甲等学员和孪生关系的特殊性。其他届或其他危机不可外推。"
+      ],
+      "timeline": "canon:qingmao-first-rebirth",
+      "causalParents": [
+        "kx2:gu-yue-bo:tolerates-pressure",
+        "kx2:gu-yue-bo:private-tutoring-plan",
+        "kx2:gu-yue-bo:assessment-of-fang-yuan"
+      ],
+      "evidenceIds": [
+        "ev:1.58.49-55",
+        "ev:1.58.53-57",
+        "ev:1.58.57-63"
+      ],
+      "scope": "canon",
+      "status": "candidate",
+      "systemOnly": true,
+      "humanReview": "not_performed",
+      "actorGrants": [],
+      "runtimeImplemented": false
+    },
+    {
+      "id": "kx2-interpretation:public-comparison",
+      "subject": "kx-entity:fang-zheng",
+      "value": "在与兄长直接竞争的几个早期场景中，方正会把公开比较的结果看得很重。",
+      "evidenceClass": "B",
+      "claimKind": "bounded_character_inference",
+      "derivation": "班头结果改变了他对副职的感受；后来他提出公开再战，叙述同时保留为养父母争取资产的目的。",
+      "conditions": [
+        "青茅山·古月学堂时期"
+      ],
+      "exceptions": [
+        "亲情义务和对上次失败的不服同样有据，此解释不能代替两项动机。"
+      ],
+      "timeline": "canon:qingmao-first-rebirth",
+      "causalParents": [
+        "kx2:fang-zheng:office-comparison",
+        "kx2:fang-zheng:inheritance-challenge",
+        "kx2:fang-zheng:public-vindication"
+      ],
+      "evidenceIds": [
+        "ev:1.26.18-21",
+        "ev:1.53.85-89",
+        "ev:1.104.9-16",
+        "ev:1.104.19-26"
+      ],
+      "scope": "canon",
+      "status": "candidate",
+      "systemOnly": true,
+      "humanReview": "not_performed",
+      "actorGrants": [],
+      "runtimeImplemented": false
+    },
+    {
+      "id": "kx2-interpretation:family-risk",
+      "subject": "kx-entity:chi-lian",
+      "value": "在帮助赤城维持资质表象这件事上，赤练愿意承担短期修炼风险，同时保留补救打算。",
+      "evidenceClass": "B",
+      "claimKind": "bounded_character_inference",
+      "derivation": "他亲自反复灌元、解释影响，并向孙子提出以净水蛊清除异种气息的可能。",
+      "conditions": [
+        "青茅山·古月学堂时期"
+      ],
+      "exceptions": [
+        "这是同一长期安排内的证据，没有跨情境支持，不据此给他设永久风险偏好。"
+      ],
+      "timeline": "canon:qingmao-first-rebirth",
+      "causalParents": [
+        "kx2:chi-lian:concealment-cost",
+        "kx2:clean-water:foreign-traces"
+      ],
+      "evidenceIds": [
+        "ev:1.50.17-19",
+        "ev:1.50.25-31",
+        "ev:1.50.27-32",
+        "ev:1.152.62-66"
+      ],
+      "scope": "canon",
+      "status": "candidate",
+      "systemOnly": true,
+      "humanReview": "not_performed",
+      "actorGrants": [],
+      "runtimeImplemented": false
+    }
+  ]
+}

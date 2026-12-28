@@ -1,0 +1,140 @@
+import {definitionKey,numberTag,vitalId} from './gu-instances.ts';
+import {componentKey,integer,type State,type Posting,type AtomicAction,type Outcome} from './domain.ts';
+import {getValue,seaAmount} from './balance.ts';
+import {facilities} from './facilities.ts';
+import {changeResource} from './qingmao.ts';
+import {craftBook,craftRules as R,diets,earmark,markFed,requireStock,requireTime,type Book} from './craft-model.ts';
+import type {CareAction} from './craft-orders.ts';
+
+export type CareNotice={target:string;meals:number;lastFed:number|null;hungry:boolean;damaged:boolean};
+export function careStatus(s:State,b:Book,target:string){
+ const kind=definitionKey(s,target);
+ if(!Object.hasOwn(b.gu,target)||!Object.hasOwn(diets,kind))throw Error('FEED_CONDITION');
+ const {asset,units,interval}=diets[kind],g=b.gu[target];
+ const lastFed:number|null=getValue(s,target,'gu.lastFed')??null;
+ const due=lastFed===null?g.tick:lastFed+interval;
+ const meals=integer(seaAmount(s,target,asset)/units),uncovered=integer(due+meals*interval);
+ const condition=g.cracked||s.meta.tick>=uncovered+R.neglectSeconds?'damaged':
+  s.meta.tick>=uncovered?'hungry':'fed';
+ return {target,definition:kind,name:(getValue(s,kind,'gu.definition').name as string)+numberTag(target),vital:vitalId(b)===target,
+  ...g,asset,food:s.entities[asset].name,units,interval,lastFed,due,meals,uncovered,condition};
+}
+export function careList(s:State,b:Book){return Object.keys(b.gu).sort().map(k=>careStatus(s,b,k));}
+function collect(s:State,id:string,op:keyof typeof R.work,posts:Posting[]){
+ const work=R.work[op];
+ if(!facilities(s,id).some(site=>site===work.site))throw Error('CRAFT_SITE');
+ requireTime(s,id,work.seconds,'labor');
+ if(op==='brew'){
+  requireStock(s,id,'mash',R.mashPerBatch);
+  changeResource(s,id,'mash',-R.mashPerBatch,'craft.brew',posts);
+ }
+ for(const [asset,n] of Object.entries(work.output))changeResource(s,id,asset,n,'craft.harvest',posts);
+ const text={pluck:'在月兰圃里忙过一阵，拣得二十八片花瓣，又挑出两株知心草。',
+  gather:'你在山径边筛出六份赤砂，刮取八份松脂，又从竹筒里收了四份熟醪。',
+  brew:'把两份熟竹醪倒进甑中，待竹香散尽，收得两坛青竹酒。'};
+ return {seconds:work.seconds,message:text[op]};
+}
+export function tend(s:State,id:string,b:Book,a:CareAction|{kind:'feed';target:string},posts:Posting[]){
+ const op=a.kind==='feed'?'feed':a.op;
+ if(op==='pluck'||op==='gather'||op==='brew')return collect(s,id,op,posts);
+ const target='target' in a?a.target??'moon':'moon';
+ const g=careStatus(s,b,target),{asset,units,name}=g;
+ if(op==='withdraw'){
+  if(!g.meals)throw Error('GU_STOCK_EMPTY');
+  earmark(s,target,id,asset,g.meals*units,posts);
+  return {seconds:R.mealSeconds,message:'你收回了留给'+name+'的余粮，共'+g.meals+'份。'};
+ }
+ if(op==='nurse'){
+  if(g.condition!=='damaged')throw Error('GU_NOT_DAMAGED');
+  requireTime(s,id,R.nurseSeconds);
+  requireStock(s,id,asset,units+(asset==='resin'?R.nurseResin:0));
+  requireStock(s,id,'resin',R.nurseResin);
+  changeResource(s,id,'resin',-R.nurseResin,'craft.nurse',posts);
+  changeResource(s,id,asset,-units,'craft.feed',posts);
+  delete b.gu[target].cracked;markFed(s,target,s.meta.tick+R.nurseSeconds);
+  return {seconds:R.nurseSeconds,message:'用松脂小心裹住受损处，又喂下一份口粮。'+name+'渐渐有了动静。'};
+ }
+ if(g.condition==='damaged')throw Error('GU_DAMAGED');
+ if('meals' in a){
+  if(g.condition!=='fed')throw Error('GU_NEEDS_FEED');
+  if(g.meals+a.meals>R.stockCap)throw Error('GU_STOCK_CAP');
+  earmark(s,id,target,asset,units*a.meals,posts);
+  return {seconds:R.mealSeconds,message:'你另分出了'+a.meals+'份口粮，留给'+name+'到时取食。'};
+ }
+ if(g.condition==='fed')throw Error('GU_ALREADY_FED');
+ const mixed=op==='mix';
+ requireStock(s,id,asset,mixed?1:units);
+ if(mixed){
+  requireStock(s,id,'heartgrass',1);changeResource(s,id,'heartgrass',-1,'craft.feed',posts);
+ }
+ changeResource(s,id,asset,mixed?-1:-units,'craft.feed',posts);
+ markFed(s,target,s.meta.tick);
+ const message=mixed?'你将一株知心草拌进一片月兰花瓣，喂饱了月光蛊。':
+  g.definition==='moon'?'两片月兰花瓣落下，月光蛊伏在花瓣上慢慢进食。':
+  g.definition==='grub'?'竹香从坛口散开，酒虫饮下了这一坛青竹酒。':name+'吃下了备好的松脂。';
+ return {seconds:R.mealSeconds,message};
+}
+// The tick is the sole clock. Food held by each Gu is a separate balance.
+// Always settle the inclusive end of an interval, even on a non-player turn.
+export function advanceCare(s:State,id:string,start:number,posts:Posting[],out?:Outcome){
+ const b=craftBook(s,id);if(!b)return;
+ const notices:CareNotice[]=[];
+ for(const target of Object.keys(b.gu).sort()){
+  const g=careStatus(s,b,target);
+  const meals=Math.min(g.meals,Math.max(0,1+Math.floor((s.meta.tick-g.due)/g.interval)));
+  const lastFed=meals?g.due+(meals-1)*g.interval:g.lastFed;
+  if(meals){
+   changeResource(s,target,g.asset,-meals*g.units,'craft.meal',posts);
+   markFed(s,target,lastFed!);
+  }
+  const passed=(tick:number)=>start<tick&&tick<=s.meta.tick;
+  const hungry=passed(g.uncovered),damaged=!g.cracked&&passed(g.uncovered+R.neglectSeconds);
+  if(meals||hungry||damaged)notices.push({target,meals,lastFed,hungry,damaged});
+  const c=getValue(s,id,'cultivation');
+  // An already running light belongs to the caster's actual Gu. End it at
+  // the exact uncovered tick, including during a long sleep or NPC step.
+  if(c?.lightUntil&&(c.lightGu??'moon')===target&&(hungry||damaged||g.cracked)){
+   c.lightUntil=Math.min(c.lightUntil,g.uncovered,s.meta.tick);
+  }
+ }
+ if(out&&notices.length){
+  out.care=notices;
+  const problems=notices.filter(n=>n.damaged||n.hungry);
+  if(problems.length>3)out.message+='有'+problems.length+'只蛊待照料，详见蛊虫册。';
+  else for(const n of problems)out.message+=careStatus(s,b,n.target).name+(n.damaged?'断粮过久，已经受损。':'该进食了。');
+ }
+}
+export function checkCare(s:State,b:Book,target:string){
+ const f=s.components[componentKey(target,'gu.lastFed')],held=seaAmount(s,target,diets[definitionKey(s,target)].asset);
+ if(!b.gu[target]){
+  if(held||f)throw Error('CRAFT_ORPHAN');
+  return;
+ }
+ const g=careStatus(s,b,target);
+ if(f&&(f.visibility!=='secret'||g.lastFed===null||integer(g.lastFed)<g.tick||g.lastFed>s.meta.tick)||
+    g.meals>R.stockCap||g.meals&&g.due<=s.meta.tick||g.cracked!==undefined&&g.cracked!==true)
+  throw Error('CRAFT_FEED_STATE');
+}
+// Passive settlement always visits every refined Gu. Only dependencies are
+// gates. The default is the bonded Gu for practice and aperture work.
+export function careDeadline(s:State,id:string,dependencies?:readonly string[]){
+ const b=craftBook(s,id);if(!b)return Infinity;
+ let next=Infinity;
+ for(const target of new Set(dependencies??(b.vital?[vitalId(b)!]:[]))){
+  if(!Object.hasOwn(b.gu,target))throw Error('REFINED_GU_REQUIRED');
+  const g=careStatus(s,b,target);
+  if(g.condition==='damaged')throw Error('GU_DAMAGED');
+  if(g.condition==='hungry')throw Error('GU_NEEDS_FEED');
+  next=Math.min(next,g.uncovered);
+ }
+ return next-s.meta.tick;
+}
+const guarded=['train','cultivate','distil','absorb','breakthrough','channel','cast','path'];
+export function careLimit(s:State,id:string,a:AtomicAction){
+ if(!craftBook(s,id)||!guarded.includes(a.kind))return {order:a,max:Infinity};
+ const related=a.kind==='channel'||a.kind==='cast'?[a.target]:a.kind==='distil'?[a.target??'grub']:undefined;
+ const max=careDeadline(s,id,related);
+ if(a.kind==='cultivate'&&max<300)return {order:{kind:'train',mode:'ordinary',seconds:max} as const,max};
+ if('seconds' in a&&a.seconds>max)return {order:{...a,seconds:max},max};
+ return {order:a,max};
+}

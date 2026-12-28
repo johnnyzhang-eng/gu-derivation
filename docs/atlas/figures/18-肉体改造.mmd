@@ -1,0 +1,17 @@
+flowchart TD
+    n0["两种增力手段"]:::core
+    n1["白豕蛊"]:::point
+    n2["蛮力天牛蛊"]:::point
+    n3["蛊师身躯"]:::point
+    n4["方源扛起野猪"]:::point
+    n5["五个呼吸"]:::point
+    n6["已到上限吗？"]:::gap
+    n0 -->|"A 持续改造"| n1
+    n0 -->|"A 短时借力"| n2
+    n1 -->|"A 改造"| n3
+    n3 -->|"B 多次使用后"| n4
+    n2 -->|"A 临时赋力"| n5
+    n4 -.->|"B 对照自述"| n6
+    classDef core fill:#154f51,stroke:#154f51,color:#ffffff,stroke-width:1.5px
+    classDef point fill:#eff7f5,stroke:#508679,color:#153e3a,stroke-width:1.2px
+    classDef gap fill:#fff3df,stroke:#b86a29,color:#793d13,stroke-width:1.6px,stroke-dasharray:5 3

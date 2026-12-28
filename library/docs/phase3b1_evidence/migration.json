@@ -1,0 +1,44 @@
+{
+  "sourceArchiveSha256": "a15330c683b0173f7515143fe384013c3b1519bb688f2d9c94da21aae6bed2ee",
+  "fixtureSha256": "ddd3972b04834530470e5edf1ad77f42988eee11821197eb229da9542723a78a",
+  "revisions": [
+    "8f399226e50a94d5bfc729d3c4d5aeafe822bdd3f39ad5ab474a0ee89ea735d6",
+    "f35994785a50ceb50d39ecbbcab6ddc6010512c053dfef5433679cea79432202",
+    "c05975b5c8926d598a63ecceb5d0b9681e212e0c0ad90a138696d26bb9b0b298",
+    "d2dbc0c2dc36c03ccefa0e4e32d2cdefb56ec2b4afe2cca702ffd0e090efc310",
+    "7c0e885cbb1d12584f86e717f1e26525cb9be04bb10f8ab9c0d4573cdc70723d"
+  ],
+  "backupSchema": 2,
+  "unchangedTables": {
+    "event": {
+      "preserved": 5,
+      "sha256": "e5ba7f30dd0a6539085c95e407adca67bf25ce8ac4ce1f8b4e62df56d4c80518"
+    },
+    "effect": {
+      "preserved": 22,
+      "sha256": "245bd203aca17f100c1ee5823c14714f7037bad4f8ffc2189ca37e2d9612f106"
+    },
+    "posting": {
+      "preserved": 12,
+      "sha256": "804ccf15c99184f3bcb152cee1777f65924f01358e6b0c7853652e01e1efc863"
+    },
+    "turn": {
+      "preserved": 4,
+      "sha256": "cd1de86dc6516ff6424f3c76f9f941b5c35739554dc65a49fe6109aa386956f8"
+    },
+    "snapshot": {
+      "preserved": 1,
+      "sha256": "43d8b8f8e62508b6b6366fdb5df1f39bb964403a910fbf71ea9bb54166e9264a"
+    },
+    "event_link": {
+      "preserved": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "oldPlanIds": [
+    "578204f247d420e33d4a3de29067aba8fd32317745ccfeec65653feae79ed7b7",
+    "bd56820eb1cfa051810c61196f468f91ca60bc50b51b2ff7719c4556693788b6"
+  ],
+  "reopenedLogicalState": "8ed707c184934f78a69f1461ec14e57b80ec83127a44c461da7476bc2eeb229e",
+  "reopenedPlanCount": 3
+}

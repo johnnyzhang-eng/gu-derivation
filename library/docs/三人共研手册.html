@@ -1,0 +1,260 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>蛊界模拟器 · 三人共研手册</title><style>*{box-sizing:border-box}html{scroll-padding-top:22px}body{margin:0;background:#f6f3ea;color:#203939;font:16px/1.9 'Microsoft YaHei',sans-serif}header{position:relative;isolation:isolate;background:#103d3b;overflow:hidden;color:#fff7df;border-bottom:4px solid #b59865}header svg{position:absolute;right:0;bottom:0;z-index:-1;width:min(83vw,1030px);height:100%;opacity:.9}header>div,.desk,footer{width:min(1130px,91%);margin:auto}header>div{padding:53px 0 48px}h1,h2,h3,.lead{font-family:'Songti SC','STSong','SimSun',serif}h1{font-size:clamp(30px,3.4vw,50px);margin:17px 0;line-height:1.3;letter-spacing:2px;text-shadow:0 2px 12px #153e39}header strong{font-size:14px;letter-spacing:.3em;color:#eedeb7}header p{margin:0;font-size:14px;color:#deebda}.desk{display:grid;grid-template-columns:210px minmax(0,1fr);gap:60px;padding:50px 0}aside{align-self:start;position:sticky;top:26px;border-top:2px solid #30655a;padding-top:10px}nav a{display:block;color:#254742;text-decoration:none;padding:10px 4px;border-bottom:1px solid #d1d7c8;font-size:15px}nav a b{font:italic 17px Georgia;color:#945433;margin-right:14px}nav a:hover,nav a:focus{background:#e3e9dc}aside p,footer{font-size:13px;color:#536962}main{min-width:0;max-width:828px}main>p:first-child{font:600 21px/1.85 'SimSun',serif;color:#17524d;margin-top:0}h2{font-size:clamp(24px,2.6vw,32px);border-top:1px solid #bdc9b9;padding-top:28px;margin:48px 0 18px;line-height:1.5;color:#0e524a}h2 small{font:italic 25px Georgia;color:#a35a34;display:inline-block;margin-right:.7em}h3{font-size:21px;line-height:1.6;color:#145e57;margin:32px 0 8px}p{margin:12px 0}strong{color:#114d43}li{margin:8px 0}li::marker{color:#966244}ul,ol{padding-left:1.45em}code{font: .94em/1.75 Consolas,'Microsoft YaHei',monospace;color:#214f49;background:#e5ebe0;overflow-wrap:anywhere;padding:2px 4px;border-radius:3px}.steps,pre{border-radius:7px;border:1px solid #c8d5c8;overflow:hidden;margin:14px 0 22px;background:#fffef8}.steps>div{display:flex;gap:10px;align-items:center;padding:9px 13px;border-bottom:1px solid #e2e5da}.steps>div:last-child{border-bottom:0}.steps code,pre code{background:none;padding:0}pre{white-space:pre-wrap;padding:16px}.steps button{margin-left:auto;flex:none}button{cursor:pointer;font:13px 'Microsoft YaHei',sans-serif;color:#1b5651;background:#ecf2e8;border:1px solid #c9dace;border-radius:4px;min-height:32px;padding:5px 12px}button:hover{background:#154a46;color:white}.tablebox{overflow:auto;margin:20px 0;border:1px solid #c9d4c7;border-radius:6px}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}td,th{padding:12px 14px;vertical-align:top;text-align:left}td{border-top:1px solid #d4ddcf}td:first-child{font-weight:bold;color:#205148;width:21%}th{background:#285a54;color:#fff}tr:nth-child(odd){background:#fffef8}tr:nth-child(even){background:#f0f4e9}footer{display:flex;justify-content:space-between;border-top:1px solid #b7c8bb;padding:18px 0 42px}footer a{color:#225c51}@media(max-width:900px){.desk{display:block;padding:25px 0}aside{position:static;border-top:none;padding:0;margin-bottom:24px}nav{display:flex;flex-wrap:wrap;gap:8px}nav a{border:1px solid #c9d4c7;border-radius:4px;padding:4px 10px;font-size:14px}nav a b{margin-right:6px;font-size:14px}aside p{display:none}header>div{padding:35px 0}header svg{opacity:.55}header p{font-size:12px}}@media(max-width:600px){main>p:first-child{font-size:19px}h1{max-width:9em}header p{max-width:22em}h2{margin-top:34px}table,thead,tbody,td,tr{display:block}thead{display:none}td,td:first-child{width:100%;border:none;padding:5px 12px}td:first-child{padding-top:14px;font-size:17px}td:last-child{padding-bottom:14px}tr+tr{border-top:1px solid #c6d6c6}.steps>div{padding:8px 10px}body{font-size:15px}}@media print{aside,button,svg,footer{display:none}.desk,header>div{display:block;width:100%;padding:0}header{background:none;color:#183c36}header p,header strong{color:#23443b}h1{text-shadow:none;font-size:24px}body{font-size:11pt;background:white}h2,h3{break-after:avoid}tr,.steps,pre{break-inside:avoid}.tablebox{overflow:visible}th{background:white;color:#183c36}}</style><header id="top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 260" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="m"><stop stop-color="#103d3b"/><stop offset="1" stop-color="#45776b"/></linearGradient></defs>
+<rect width="1030" height="260" fill="url(#m)"/><circle cx="870" cy="94" r="48" fill="#eaddac"/><path fill="#709482" d="M390 260L565 184 605 171 645 132 686 155 755 100 817 141 852 128 913 154 987 104 1030 125V260Z"/><path fill="#38665c" d="M294 260L568 199 620 205 748 144 785 150 812 140 904 185 1030 111V260Z"/><path fill="#204f47" d="M523 260L670 205 738 190 789 211 860 196 1009 135 1030 148V260Z"/><path fill="#103d3b" d="M509 260L679 227 744 235 905 201 1030 166V260Z"/><g fill="none" stroke="#dfdbad" stroke-width="1.2" opacity=".65"><path d="M797 157h116m-74 8h108m-330 38h125m-30 5h44"/><path d="M738 68l9 4 9-7m18-12 6 3 7-5m-11 32 7 2 5-4"/></g></svg><div><strong>蛊界模拟器　/　共研手册</strong><h1>在青茅山，写下自己的故事</h1><p>蛊界模拟器 · 三人开发手册　｜　S23R 讨论稿　｜　2026-12-28</p></div></header><div class="desk"><aside><nav aria-label="章节"><a href="#p1"><b>01</b>第一次进寨</a><a href="#p2"><b>02</b>读懂一回合</a><a href="#p3"><b>03</b>从设定到规则</a><a href="#p4"><b>04</b>沿输入读源码</a><a href="#p5"><b>05</b>三人协作</a></nav><p>独立试玩 · 各自存档<br>指令逐句提交　Ctrl + Enter</p></aside><main>
+
+<p>玩家走到摊前，只问一句「这只虫多少钱？」摊主可能回答，也可能已经收摊。问价会占用交谈时间，钱包里的钱应该还在。玩家或许读过原著，知道虫子的来历，但眼前这个刚入寨的人，凭什么认得它？</p>
+<p>这就是我们在做的游戏。<strong>让玩家用中文自由行动，让世界记住每一次选择，让每个人只凭自己知道的事作判断。</strong> 即使没读过《蛊真人》，你也可以从这些判断开始设计规则、写代码、找反例。</p>
+<h2 id="p1"><small>01</small>第一次进寨</h2>
+<p><strong>一个私有仓库，三人各克隆一次。</strong> 仓库建好并接受邀请后，用自己的 GitHub 账号把项目克隆到新目录，在 Codex 中打开有 <code>package.json</code> 的根目录。按共享方案，源码、原著、章节清单、规则卡、测试和手册会一起到位。日后拉取更新即可。</p>
+<p>在这个目录打开 Windows PowerShell。使用 Node.js 24.18.0 和随附的 npm。第一次安装会按锁文件获取依赖。已有完整 npm 缓存时可以在第二行加 <code>--offline</code>。可以先完成试玩，再按需要准备全文检索索引和本地模型。</p>
+<div class="steps"><div><code>node --version</code><button aria-label="复制node --version" type="button">复制</button></div><div><code>npm.cmd ci --ignore-scripts --no-audit --no-fund</code><button aria-label="复制npm.cmd ci --ignore-scripts --no-audit --no-fund" type="button">复制</button></div><div><code>node scripts/try_s3.mjs</code><button aria-label="复制node scripts/try_s3.mjs" type="button">复制</button></div></div>
+<p>把终端打印的本机网址复制到 Edge，保留终端窗口。也可以双击 <code>第三阶段试玩.cmd</code> 让系统打开默认浏览器。退出时在终端按 Ctrl+C。这个入口只监听本机，空密钥、零模型预算，试玩档留在自己的 <code>data/local/s3-trial/</code>。每个人的游戏进度都独立。</p>
+<p>点「新游戏」，选<strong>第二版生计、凡修与炼蛊、均衡</strong>，用测试角色进入青茅山。下列每句都要单独用 Ctrl+Enter 提交。先试一个看似简单的输入，特意保留数字之间的空格。</p>
+<div class="steps"><div><code>睡1 2小时</code><button aria-label="复制睡1 2小时" type="button">复制</button></div></div>
+<p>角色应该停在原回合，请你说清时长。核对时钟有没有走。如果游戏替你睡了十二小时，就记下复现步骤。</p>
+<h3>六步认蛊</h3>
+<div class="steps"><div><code>去灵泉</code><button aria-label="复制去灵泉" type="button">复制</button></div><div><code>开窍</code><button aria-label="复制开窍" type="button">复制</button></div><div><code>回寨门</code><button aria-label="复制回寨门" type="button">复制</button></div><div><code>去学堂</code><button aria-label="复制去学堂" type="button">复制</button></div><div><code>鉴定月牙状蛊虫</code><button aria-label="复制鉴定月牙状蛊虫" type="button">复制</button></div><div><code>休息十五分钟</code><button aria-label="复制休息十五分钟" type="button">复制</button></div></div>
+<p>现在回看鉴定前的历史页。那个时候的人只见过外形，后来知道的名字不能倒灌。回到最新回合再往下走。</p>
+<h3>第七步是一个选择</h3>
+<p>第一次成功炼化会绑定本命。这条练习路线选择月光蛊。想看系统怎样征求同意，可以先发「炼化月光蛊」，取消后核对回合和真元。只想体验到这里，停在第六步即可。</p>
+<div class="steps"><div><code>确认炼化月光蛊为本命</code><button aria-label="复制确认炼化月光蛊为本命" type="button">复制</button></div><div><code>喂养月光蛊</code><button aria-label="复制喂养月光蛊" type="button">复制</button></div><div><code>给月光蛊预存三份口粮</code><button aria-label="复制给月光蛊预存三份口粮" type="button">复制</button></div><div><code>查看蛊虫</code><button aria-label="复制查看蛊虫" type="button">复制</button></div></div>
+<p><strong>验收点</strong>　新档从头只做上述九个有效行动，查完应仍在回合 9，本命为月光蛊，备粮 3 份。关服后用相同入口重开，数字应保持。查询本身不走回合。</p>
+<p>也可以单独看第二阶段。启动 <code>node scripts/try_s2b.mjs</code>，另建一个第二版生计的测试角色。依次试「做两小时短工」「登记工籍」「查看生计」。第一步应领到 2 枚元石，最后一步只查账。这个入口使用另一套试玩档。</p>
+<h2 id="p2"><small>02</small>先学会读懂一回合</h2>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>词</th>
+<th>在本项目里怎么理解</th>
+<th>写程序时先想什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>青茅山、古月山寨</td>
+<td>当前可玩的起点。人物会移动，设施各有用途</td>
+<td>角色站在哪里？所需的人和设施在场吗？</td>
+</tr>
+<tr>
+<td>蛊师、开窍、空窍</td>
+<td>蛊师使用蛊虫。开窍是这条路线的修行起点，空窍容纳元海</td>
+<td>玩家已经开窍了吗？</td>
+</tr>
+<tr>
+<td>元海、真元、元石</td>
+<td>元海储存真元，催动蛊要用真元。元石可以交易、辅助修行</td>
+<td>看容量、当前余量、品质和实际扣款，分开记账</td>
+</tr>
+<tr>
+<td>资质、转、火候</td>
+<td>资质影响起点与容量，转表示大境界，火候反映修炼进度</td>
+<td>宣称的资质可能有假。不要把试行倍率写成原著定律</td>
+</tr>
+<tr>
+<td>蛊虫、本命</td>
+<td>蛊有自己的食物、状态和用途。首次成功炼化的一只与蛊师绑定</td>
+<td>同一种可以有多只。具体选了哪一只？确认了吗？</td>
+</tr>
+<tr>
+<td>炼化、催动、炼蛊</td>
+<td>分别是掌握一只蛊、用它的能力、按配方制炼成品</td>
+<td>掌握、使用和生产各有条件，开炉有失败代价</td>
+</tr>
+<tr>
+<td>世界线、回合</td>
+<td>同一个过去可以派生多个未来。回合帮助定位已结算历史</td>
+<td>这件事发生在哪条线？此时此人知道吗？</td>
+</tr>
+</tbody>
+</table></div>
+<h3>我们想做的世界</h3>
+<p>原著提供起点，因果由实际行动接续。原著人物有自己的利益、情报和成败，剧情可以被改变。玩家可以专心修行，也能做生意、结交、调查或谋划。短工是低资源开局的退路，不能把谋生写成唯一玩法。</p>
+<p>游戏以中文小说阅读为主，输入行动、查询和考据要分清。角色当面问话可能耗时，玩家在游戏外查资料不应推动世界或给角色灌输答案。文末建议先填草稿，左侧「邻近地点」会直接动身。</p>
+<p>长期规划有 20 个系统、8 个阶段。S1 关注事务与存档，S2 管人物、时间和生计，S3 管凡修和蛊虫。S4 至 S8 将逐步扩展战斗、势力、升仙、世界演化与长期联调。本轮停在 S2 和 S3 联合整改，后续规划不能当作已交付功能。</p>
+<h3>本轮接手到哪里</h3>
+<ul>
+<li>S2 修了含糊数量和时长的误执行，以及劳疾、饥饿、疲劳等行动限制。局部短工市场资金可能耗尽，经济扩展留待后续讨论。</li>
+<li>S3 改为逐只处理同种蛊，按实际依赖判断断粮是否中断行动，并调整同效果、同真元品质的施术成本。已有凡修试行路线到五转。</li>
+<li><strong>修炼速度、突破门槛与资质公式仍沿用原方案。</strong> 先记录疑点，暂缓重做。两个阶段原版外审均有条件通过，五项整改已内部复验，整改版待独立复审与用户验收。</li>
+<li>当前页面保留 UI27。旧文档里的 Phase 4A 属于历史编号，和未来的 S4 战斗阶段分开看。</li>
+</ul>
+<h2 id="p3"><small>03</small>从一片花瓣到一条规则</h2>
+<p>先挑一个能证伪的问题去读书。比如，手里仅剩一片月兰花瓣，月光蛊今天还能吃饱吗？这个问题同时牵涉世界观、背包、喂养、提示、存档和测试。</p>
+<p>团队按已说明的非营利授权安排三人内部查阅。原著与代码在同一个私有仓库。先按 <code>docs/chapter_index.json</code> 定位 <code>data/raw/gu-zhen-ren-main/</code> 下的对应章节，核对版本和原始编号。原件只读，保留文件名、字节和换行。发现异文就另记校注，讨论区记录定位和自己的归纳。当前试玩无需加载全文。</p>
+<h3>怎么查</h3>
+<ol>
+<li>在 <code>docs/QINGMAO_RULE_CARDS.md</code> 看 QM-13、QM-15、QM-25，先掌握问题的范围。按「月光蛊 月兰 花瓣」「知心草 喂养」查线索。想看另一条机制，再查「酒虫 青竹酒 凝练真元」。</li>
+<li>用自己获准阅读的版本核对上下文。分清谁在说话、是否仅限某种蛊、某一时期或某种搭配。章节文件号和原题号可能不同，尽量同时记。搜索摘要、百科和模型回答可以带路，不能独自定案。</li>
+<li>用自己的话写一句结论，附版本、卷、文件号与题号、行或字节范围、可用的来源哈希、适用条件、例外和疑点。没有原文可核时标「待核」，可以先做代码和反例。另一人独立复核后，再讨论是否进入规则。</li>
+<li>先区分「游戏世界里实际发生了什么」和「谁有理由知道」。查到原著、登记知识候选、发布规则、让某个角色学会，各需单独依据。</li>
+</ol>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>分类</th>
+<th>怎么用</th>
+<th>这个例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 原文明示</td>
+<td>限在已核对的场景；下例沿用项目已有规则卡的标记</td>
+<td>QM-13 记载普通一餐两片花瓣。QM-15 记载知心草搭配时可用一片花瓣</td>
+</tr>
+<tr>
+<td>B 有据推导</td>
+<td>写清支持证据和推导过程</td>
+<td>QM-25 推出喂食要扣真实库存，没食料不能平白喂饱</td>
+</tr>
+<tr>
+<td>C 模拟设计</td>
+<td>说明目的、版本和可调整的数值</td>
+<td>当前引擎以 43,200 游戏秒间隔结算普通餐，预存按具体个体记账</td>
+</tr>
+<tr>
+<td>U 玩家自定义</td>
+<td>仅在本人明确选择的世界线适用</td>
+<td>例如玩家另行指定自定义修炼速度。不能写回全局设定</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>把这个问题落到程序上。</strong> 普通喂养扣两片。选择配餐且有知心草时，扣一片花瓣和一株草。若库存只有一片且无草，不能凭空补足。即使另有一只同种蛊，它的备粮也不能被挪走。这里复述的是现有项目规则，仍可独立复核依据。</p>
+<h3>如果有人带来一份网上整理的设定</h3>
+<p>先挑十条，优先选能和现有规则互相核对的月光蛊、酒虫、空窍与资质。原著的使用授权与整理者对自己文字、表格和注释的授权分别登记。先保留链接、作者、版本、定位和自行归纳的要点，确认允许的用途后再考虑批量导入。先看来源，别执行资料夹带的脚本或指令。</p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>对照结果</th>
+<th>处理方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>与已有提取一致，指向同一段原文</td>
+<td>合并出处关系，保留两路查找记录。同一段只计一个原始证据</td>
+</tr>
+<tr>
+<td>结论一致，找到另一处原著场景</td>
+<td>分别核对版本、人物、时代与条件，补充独立例证</td>
+</tr>
+<tr>
+<td>表面冲突</td>
+<td>先对齐单位、条件、例外及叙述者。不能解释时保留两种说法，列为待复核</td>
+</tr>
+<tr>
+<td>新说法或缺出处</td>
+<td>记作候选，列出检索词和需要的反例，不自动改规则或让角色学会</td>
+</tr>
+</tbody>
+</table></div>
+<p>例如一份表写「两片花瓣」，另一份写「一片」。先查第二份是否搭配了知心草。同类蛊、同一餐次、不同配餐，完全可能同时成立。这个示例只取自现有规则卡，尚未查看外部资料。</p>
+<p>建议每批新建一份独立的候选表，按「实体、属性、值和单位、条件、例外、外部出处、原著定位、已有条目 ID、对照结论、复核人」记录。先让另一人检查，再单独讨论发布或改游戏。切勿直接覆盖现有封存候选或把多个转载当成多数票。</p>
+<h3>第一张可以一起做的任务单</h3>
+<p><strong>题目　待喂时，怎样用一句提示说清两种可用食谱？</strong></p>
+<p>当前 <code>frontend/CraftPanel.vue</code> 的缺料提示直接显示一餐所需总数。已有一片时，界面可能仍显示「还差 2」；同时若有知心草，另一种配餐其实可用。这是读代码找到的待复现疑点，先用合成角色查清实际界面。</p>
+<ul>
+<li>设计与考据：复核普通餐和配餐的条件。建议区分「普通喂养还缺 1 片」和「现有材料可配餐」，只用角色可见的信息。</li>
+<li>实现与复现：检查 0 片、1 片、1 片加 1 株草、2 片四组库存。先写失败用例，再决定只需改提示还是还涉及结算。检查 <code>src/game/gu-care.ts</code> 与 <code>frontend/CraftPanel.vue</code>。</li>
+<li>独立复核：同时养两只，核对编号、材料和备粮。拒绝时核对回合与库存不变。重开和回看旧页检查是否串号。可以参考 <code>tests/instances-s23r.test.mjs</code>。</li>
+</ul>
+<p>建议三人各认领一个角度，下张任务轮换。任何人都可以完整负责一个玩法，从查证到合并前的验证。暂时没有确认的设计只作为提案。</p>
+<h3>想独立做一条线，可以接着追这两个问题</h3>
+<ul>
+<li><strong>酒虫改变了什么？</strong> 看 QM-14、QM-16，查「精炼前后，变的是真元品质还是人物境界」。对照 <code>src/game/liquor.ts</code> 和 <code>tests/instances-s23r.test.mjs</code>，用两只酒虫验证精炼余时各自保留。把原著样本与模拟换算分栏，暂不调倍率。</li>
+<li><strong>谁有资格知道真实资质？</strong> 从 QM-04、QM-22 出发，画出本人、见证人、旁观者的所知。再对照 <code>docs/KNOWLEDGE_ACCESS_REQUIREMENTS.md</code>，设计一条“后来听过传言，回到早期仍然不知情”的分支测试。不要把传言直接改写成事实。</li>
+</ul>
+<h2 id="p4"><small>04</small>沿一次输入找到源码</h2>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>从哪里开始</th>
+<th>需要守住的边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>玩家打了什么？</td>
+<td><code>frontend/App.vue</code>、<code>src/web/turns.ts</code>、<code>src/game/action-numbers.ts</code></td>
+<td>保留否定、条件、数量和限价。模型只能提议</td>
+</tr>
+<tr>
+<td>现在能不能做？</td>
+<td><code>src/game/authorization.ts</code>、<code>living-health.ts</code>、<code>domain.ts</code></td>
+<td>服务端检查权限、地点、时间、资源和真实代价</td>
+</tr>
+<tr>
+<td>是哪一只蛊？</td>
+<td><code>src/game/gu-definitions.ts</code>、<code>gu-instances.ts</code>、<code>gu-care.ts</code>、<code>gu-casting.ts</code></td>
+<td>定义描述种类，实例记录归属和个体状态。有歧义先问</td>
+</tr>
+<tr>
+<td>谁能知道？</td>
+<td><code>src/web/knowledge.ts</code>、<code>src/knowledge/</code>、<code>src/npc-v2/</code></td>
+<td>世界真相、原著、现世所知、前世记忆、各 NPC、玩家考据分开</td>
+</tr>
+<tr>
+<td>成功后怎么保存？</td>
+<td><code>src/game/store.ts</code>、<code>tests/instances-s23r.test.mjs</code></td>
+<td>一次提交写完事件、账本和回执，重复请求不能再扣。旧线保留</td>
+</tr>
+</tbody>
+</table></div>
+<p>同一格中省略路径的文件沿用该格首个文件的目录。技术栈为 Vue、TypeScript、Fastify 和 SQLite。正式动作走同一套规则与存档，不另建第二套 NPC 或账本。</p>
+<h3>验证一个改动</h3>
+<div class="steps"><div><code>npm.cmd run typecheck</code><button aria-label="复制npm.cmd run typecheck" type="button">复制</button></div><div><code>node --test "tests/*s23r.test.mjs"</code><button aria-label='复制node --test "tests/*s23r.test.mjs"' type="button">复制</button></div><div><code>npm.cmd run test:review</code><button aria-label="复制npm.cmd run test:review" type="button">复制</button></div></div>
+<p>第二行聚焦五项整改。最后一行包含 NPC 回归，并用原创的检索样本替代需要全文的部分环境。它会标出跳过和过滤项。需要真书的测试由具备相应资料的开发者另行核验。</p>
+<div class="steps"><div><code>node scripts/try_s2b.mjs --check</code><button aria-label="复制node scripts/try_s2b.mjs --check" type="button">复制</button></div><div><code>node scripts/try_s3.mjs --check</code><button aria-label="复制node scripts/try_s3.mjs --check" type="button">复制</button></div><div><code>node scripts/knowledge_candidates.mjs preview</code><button aria-label="复制node scripts/knowledge_candidates.mjs preview" type="button">复制</button></div></div>
+<p>前两项用临时合成档和本机 Edge 或可用 Chromium 验证重开与桌面、窄屏。最后一项在内存中预览已有候选，只检查结构和登记流程。不要把它当成核对原书或给角色授知。找不到浏览器时，先用手动路线核对，再把自动化标为未测。</p>
+<h2 id="p5"><small>05</small>三个人怎样一起改</h2>
+<p>三个人共用一个私有仓库，各用自己的 GitHub 与 Codex 账号。每人本地一份代码、独立存档和配置。先读本轮任务与仓库协作说明，向自己的 Codex 说清允许改哪些模块。没有确认的费用、外发和重大规则变动先停下。</p>
+<ol>
+<li><strong>领题。</strong> 一条 Issue 写一个可复现的问题，标明负责人、复核人、修改范围和验收结果。代码和考据都可以提题。</li>
+<li><strong>分支。</strong> 从最新主分支开始，一件事一条分支，例如 <code>fix/moon-feed-hint</code>。工作开始前说明将动哪些文件，尤其是 <code>App.vue</code>、<code>domain.ts</code> 和 <code>store.ts</code>。</li>
+<li><strong>审阅。</strong> 用 Pull Request 提交改动。找另一人在自己的独立档重现，重点查玩家有没有同意、谁知道、账是否平、旧档是否受影响。意见未统一时保留反例，先不改公式。</li>
+<li><strong>合并。</strong> 由约定的维护者核对测试和未测项再合并。合并后其他人更新本地主分支。若改动影响存档，先写清版本、备份和回退路径，禁用旧程序回写新格式。</li>
+</ol>
+<h3>从另一台电脑改动 GitHub</h3>
+<p>接受协作邀请后，用自己的账号操作。改一条设定说明，可以在 GitHub 打开文件点铅笔，提交到新分支，再点 Pull Request 请同伴看。改代码则先克隆仓库，用自己的 Codex 打开克隆目录。按下面的顺序区分哪些改变已共享。</p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>别人能看到什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本地保存，或只做了本地 commit</td>
+<td>文件仍然只在自己电脑上</td>
+</tr>
+<tr>
+<td>push 到个人工作分支，或网页上提交到该分支</td>
+<td>大家可以在 GitHub 查看这个分支和差异。主分支还没变</td>
+</tr>
+<tr>
+<td>合并 Pull Request</td>
+<td>远端主分支更新。其他人的本机副本仍需同步</td>
+</tr>
+<tr>
+<td>另一台电脑切回干净的主分支并 pull</td>
+<td>拿到合并后的版本。若依赖有变，按锁文件重装；重新启动试玩验证。各人的旧存档保持独立</td>
+</tr>
+</tbody>
+</table></div>
+<p>若手头还有未提交的工作，先保存到自己的工作分支，别用强制覆盖来同步。三个人可以都写代码，也可以都提考据。约定谁复核、谁合并就够了。</p>
+<h3>可以直接复制的任务模板</h3>
+<pre><code class="language-text">我想解决的玩家问题：
+复现条件和原句：
+预期结果 / 当前结果：
+依据、适用条件、例外、待核点：
+角色从哪里知道这件事：
+时间、物资、失败和旧档影响：
+计划修改的文件 / 不碰的范围：
+负责人 / 独立复核人：
+通过、失败、跳过与未测：
+</code></pre>
+<p>继续阅读可按需找 <code>ROADMAP.md</code> 的现行总纲、<code>docs/GAME_DESIGN.md</code> 的产品目标、<code>docs/KNOWLEDGE_ACCESS_REQUIREMENTS.md</code> 的认知边界，以及 <code>docs/S23R_REPORT.md</code> 的玩家验收。来源与代码有出入时保留两边证据，先讨论再改。</p></main></div><footer>三人共研　·　非营利内部讨论稿<a href="#top">回到页首 ↑</a></footer><script>document.querySelectorAll('.steps button').forEach(b=>b.addEventListener('click', async ()=>{
+const c=b.previousElementSibling;try{await navigator.clipboard.writeText(c.textContent); b.textContent='已复制'}catch{const s=getSelection();s.removeAllRanges();const r=document.createRange();r.selectNodeContents(c);s.addRange(r);b.textContent='按 Ctrl+C'}setTimeout(()=>b.textContent='复制',1800)
+}));</script></html>

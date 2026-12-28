@@ -1,0 +1,19 @@
+flowchart TD
+    n0["两处伤势"]:::core
+    n1["金道道痕"]:::point
+    n2["星道道痕"]:::point
+    n3["黑楼兰恢复"]:::point
+    n4["铁冠鹰的恢复能力"]:::point
+    n5["石磊恢复人身"]:::point
+    n6["先消道痕再疗伤"]:::point
+    n7["也明确写了消除吗？"]:::gap
+    n0 -->|"A 飞剑鼠所留"| n1
+    n0 -->|"B 腹部伤口"| n2
+    n1 -->|"A 妨碍"| n3
+    n2 -->|"B 妨碍"| n4
+    n4 -->|"B C 追踪受伤者"| n5
+    n5 -->|"C 处理多处伤"| n6
+    n3 -.->|"A 查过程"| n7
+    classDef core fill:#154f51,stroke:#154f51,color:#ffffff,stroke-width:1.5px
+    classDef point fill:#eff7f5,stroke:#508679,color:#153e3a,stroke-width:1.2px
+    classDef gap fill:#fff3df,stroke:#b86a29,color:#793d13,stroke-width:1.6px,stroke-dasharray:5 3

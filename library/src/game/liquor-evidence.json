@@ -1,0 +1,68 @@
+[
+  {
+    "id": "JW-01",
+    "grade": "A",
+    "scope": "同规格青竹酒，未将其他酒的容量或品质等同。",
+    "statement": "青茅山早期供养样本中，一坛青竹酒可供酒虫四天。",
+    "documentId": "gu-zhen-ren-main/v1/c23",
+    "chunkId": "c835b12d4143ee2cb0903c0f7edd905a2e4493c233811061ea2b0044d97deed1",
+    "startByte": 3512,
+    "endByte": 3800,
+    "hash": "1f25e76a79a059bd388fd0db9b3eba7c9497a27e4ed5e2b123efb0f9c74607ea"
+  },
+  {
+    "id": "JW-02",
+    "grade": "A",
+    "scope": "只核验此次操作的比例。其他小境界沿用同一换算为C类。",
+    "statement": "一转初阶的示例中，驱动酒虫并凝练真元合计花费两成初阶真元，得到半成中阶真元。",
+    "documentId": "gu-zhen-ren-main/v1/c29",
+    "chunkId": "d9df291fd1c7936882c7cca8e42bc2d392c0465e27e949b219a4e7a8dce0264c",
+    "startByte": 3179,
+    "endByte": 3428,
+    "hash": "5cc74d0cb60e7eebc60cf7af3e3f5c292056cc3168fd6426d1e79db619e1e9e1"
+  },
+  {
+    "id": "JW-03",
+    "grade": "A",
+    "scope": "可用于温养的实例，换算修炼时长另行设定。",
+    "statement": "方源用酒虫凝练所得的中阶真元温养窍壁。",
+    "documentId": "gu-zhen-ren-main/v1/c34",
+    "chunkId": "2624e0de3dffd0f02e75e67be2340ae3e55a4593194a05fb0b5578e67eb97b78",
+    "startByte": 664,
+    "endByte": 778,
+    "hash": "79bc16a79d3666c77b5f61ce58fa35271e2e2048b62934221ded317a91277671"
+  },
+  {
+    "id": "JW-04",
+    "grade": "A",
+    "scope": "限定普通酒虫。",
+    "statement": "普通一转酒虫不能精炼二转赤铁真元。",
+    "documentId": "gu-zhen-ren-main/v1/c105",
+    "chunkId": "89ef440064e1cdab4199d8b22298e739df73e5131a92792fe4275ec0479c0d48",
+    "startByte": 1273,
+    "endByte": 1633,
+    "hash": "817bccd0569ea32bfe69635abdad15916b2bf69e77ad3c093aefa61445fb7ecf"
+  },
+  {
+    "id": "JW-05",
+    "grade": "A",
+    "scope": "单独的二转变体。本阶段未开放合炼或使用。",
+    "statement": "四味酒虫可以凝练二转真元，提升一个小境界。",
+    "documentId": "gu-zhen-ren-main/v1/c121",
+    "chunkId": "7b212a69d138f71ad0b85bbe674008f7af3f3edab57f2885bdd4985f7c097156",
+    "startByte": 6826,
+    "endByte": 6934,
+    "hash": "21ae02e72e2bc0792cb03115c9dc469f4281bda0604ff57870f5cb7fda7b0a0d"
+  },
+  {
+    "id": "JW-06",
+    "grade": "A",
+    "scope": "得到高品质真元保持原有自身阶位。",
+    "statement": "一转高阶者也可借酒虫得到巅峰品质的青铜真元。",
+    "documentId": "gu-zhen-ren-main/v1/c80",
+    "chunkId": "8864e6c588ffab5aa89083b433a94fe49086aa2e0b3dcc0504c1f0c5fab86c7d",
+    "startByte": 4223,
+    "endByte": 4532,
+    "hash": "d00697ffb738cde4bc4ce1500f15532de8324562032514cd13e66dfcf23f03bd"
+  }
+]
