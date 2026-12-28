@@ -8,27 +8,27 @@
 
 ## 十八张关系初稿
 
-实线表示有出处的初读，包含标明的人物判断。虚线表示要补的关系。字母与每张单里的段落一一对应。先查一条线即可。纠错时说明哪一行能支持修改。要改图可复制 Mermaid 源码，在对应任务评论或分支中只改那一条关系。
+第一阶段先找新资料。下表左边是已有例子，右边是想补的资料。点任务名就能贴链接、笔记或勘误。图中的实线是有出处的初读，虚线是待核问题。字母对应各单折叠区中的原文。改图和深入考据留待资料齐备后再做。
 
-| 资料分类 | 直接看图 | 任务与出处 | 编辑 |
+| 资料分类 | 已有例子 | 找资料的任务 | 图源 |
 | --- | --- | --- | --- |
-| 01 原著全文 | [卷五目录](figures/25-卷五目录.svg) | [#25 《感化方源》为什么有三个编号？](https://github.com/johnnyzhang-eng/gu-derivation/issues/25) | [图源](figures/25-卷五目录.mmd) |
-| 02 地理 | [青茅山商路](figures/19-青茅山商路.svg) | [#19 从古月山寨到熊家寨，三天花在了哪里？](https://github.com/johnnyzhang-eng/gu-derivation/issues/19) | [图源](figures/19-青茅山商路.mmd) |
-| 03 时间线 | [头名榜单](figures/21-头名榜单.svg) | [#21 方正先听侍卫说，还是先看见榜单？](https://github.com/johnnyzhang-eng/gu-derivation/issues/21) | [图源](figures/21-头名榜单.mmd) |
-| 04 人物 | [学堂家老](figures/22-学堂家老.svg) | [#22 家老认清方源之后，为什么还想让他当班头？](https://github.com/johnnyzhang-eng/gu-derivation/issues/22) | [图源](figures/22-学堂家老.mmd) |
-| 05 势力 | [学堂补贴](figures/23-学堂补贴.svg) | [#23 学堂发的两袋钱，哪一袋会定期再发？](https://github.com/johnnyzhang-eng/gu-derivation/issues/23) | [图源](figures/23-学堂补贴.mmd) |
-| 06 种族与生灵 | [狼潮前夕](figures/24-狼潮前夕.svg) | [#24 狼离山寨越近，方源为什么越少去秘洞？](https://github.com/johnnyzhang-eng/gu-derivation/issues/24) | [图源](figures/24-狼潮前夕.mmd) |
-| 07 修炼体系 | [仙窍收物](figures/12-仙窍收物.svg) | [#12 元石能收进仙窍，智慧蛊为什么得赶紧放出来？](https://github.com/johnnyzhang-eng/gu-derivation/issues/12) | [图源](figures/12-仙窍收物.mmd) |
-| 07 修炼体系 | [魂魄与胆识蛊](figures/16-魂魄与胆识蛊.svg) | [#16 胆识蛊能疗魂，为什么后来还能带下山？](https://github.com/johnnyzhang-eng/gu-derivation/issues/16) | [图源](figures/16-魂魄与胆识蛊.mmd) |
-| 07 修炼体系 | [真元与元石](figures/26-真元与元石.svg) | [#26 方正可以不用元石炼蛊，为什么又说花了两块？](https://github.com/johnnyzhang-eng/gu-derivation/issues/26) | [图源](figures/26-真元与元石.mmd) |
-| 08 蛊虫 | [大肚蛙](figures/11-大肚蛙.svg) | [#11 大肚蛙能装铁锹，能装蛊虫吗？](https://github.com/johnnyzhang-eng/gu-derivation/issues/11) | [图源](figures/11-大肚蛙.mmd) |
-| 08 蛊虫 | [月光蛊](figures/15-月光蛊.svg) | [#15 十片花瓣能喂几顿月光蛊？](https://github.com/johnnyzhang-eng/gu-derivation/issues/15) | [图源](figures/15-月光蛊.mmd) |
-| 08 蛊虫 | [肉体改造](figures/18-肉体改造.svg) | [#18 白豕蛊改造身体，和临时借力差在哪儿？](https://github.com/johnnyzhang-eng/gu-derivation/issues/18) | [图源](figures/18-肉体改造.mmd) |
-| 09 流派与道痕 | [道痕与疗伤](figures/27-道痕与疗伤.svg) | [#27 石磊疗伤前先消道痕，黑楼兰也走了这一步吗？](https://github.com/johnnyzhang-eng/gu-derivation/issues/27) | [图源](figures/27-道痕与疗伤.mmd) |
-| 10 资源与经济 | [兽皮地图](figures/13-兽皮地图.svg) | [#13 方源把地图记在脑子里，竹筒留在哪儿？](https://github.com/johnnyzhang-eng/gu-derivation/issues/13) | [图源](figures/13-兽皮地图.mmd) |
-| 10 资源与经济 | [知心草](figures/17-知心草.svg) | [#17 知心草按斤卖，能算出一顿省多少钱吗？](https://github.com/johnnyzhang-eng/gu-derivation/issues/17) | [图源](figures/17-知心草.mmd) |
-| 11 杀招与传承 | [花酒遗藏](figures/20-花酒遗藏.svg) | [#20 拿到白豕蛊，方源就推得动拦路巨石吗？](https://github.com/johnnyzhang-eng/gu-derivation/issues/20) | [图源](figures/20-花酒遗藏.mmd) |
-| 12 天地法则 | [察运](figures/14-察运.svg) | [#14 方源看见太白云生的气运，能断定他会升仙吗？](https://github.com/johnnyzhang-eng/gu-derivation/issues/14) | [图源](figures/14-察运.mmd) |
-| 12 天地法则 | [重生与记忆](figures/28-重生与记忆.svg) | [#28 重生后还记得上一次经历，能证明蛊也都跟来了吗？](https://github.com/johnnyzhang-eng/gu-derivation/issues/28) | [图源](figures/28-重生与记忆.mmd) |
+| 01 原著全文 | [卷五目录](figures/25-卷五目录.svg) | [#25 查卷五目录，补一条题号差异的独立来源](https://github.com/johnnyzhang-eng/gu-derivation/issues/25) | [图源](figures/25-卷五目录.mmd) |
+| 02 地理 | [青茅山商路](figures/19-青茅山商路.svg) | [#19 找青茅山地图，补一处山寨或商路标注](https://github.com/johnnyzhang-eng/gu-derivation/issues/19) | [图源](figures/19-青茅山商路.mmd) |
+| 03 时间线 | [头名榜单](figures/21-头名榜单.svg) | [#21 找一份早期时间线，补一个能定位的事件](https://github.com/johnnyzhang-eng/gu-derivation/issues/21) | [图源](figures/21-头名榜单.mmd) |
+| 04 人物 | [学堂家老](figures/22-学堂家老.svg) | [#22 收集人物资料，补一条古月山寨的人物关系](https://github.com/johnnyzhang-eng/gu-derivation/issues/22) | [图源](figures/22-学堂家老.mmd) |
+| 05 势力 | [学堂补贴](figures/23-学堂补贴.svg) | [#23 找学堂职务资料，补一条职责或任命记录](https://github.com/johnnyzhang-eng/gu-derivation/issues/23) | [图源](figures/23-学堂补贴.mmd) |
+| 06 种族与生灵 | [狼潮前夕](figures/24-狼潮前夕.svg) | [#24 收集兽群和异人资料，补一个狼群之外的族群](https://github.com/johnnyzhang-eng/gu-derivation/issues/24) | [图源](figures/24-狼潮前夕.mmd) |
+| 07 修炼体系 | [仙窍收物](figures/12-仙窍收物.svg) | [#12 补仙窍资料，先找一例种植、养殖或灾劫记录](https://github.com/johnnyzhang-eng/gu-derivation/issues/12) | [图源](figures/12-仙窍收物.mmd) |
+| 07 修炼体系 | [魂魄与胆识蛊](figures/16-魂魄与胆识蛊.svg) | [#16 补魂魄资料，收一条壮魂、炼魂或伤魂的出处](https://github.com/johnnyzhang-eng/gu-derivation/issues/16) | [图源](figures/16-魂魄与胆识蛊.mmd) |
+| 07 修炼体系 | [真元与元石](figures/26-真元与元石.svg) | [#26 找修炼资料，补一条空窍、资质或突破的记录](https://github.com/johnnyzhang-eng/gu-derivation/issues/26) | [图源](figures/26-真元与元石.mmd) |
+| 08 蛊虫 | [大肚蛙](figures/11-大肚蛙.svg) | [#11 收集储物蛊资料，补一个大肚蛙以外的条目](https://github.com/johnnyzhang-eng/gu-derivation/issues/11) | [图源](figures/11-大肚蛙.mmd) |
+| 08 蛊虫 | [月光蛊](figures/15-月光蛊.svg) | [#15 收集蛊虫食谱，给月光蛊以外的蛊补一条](https://github.com/johnnyzhang-eng/gu-derivation/issues/15) | [图源](figures/15-月光蛊.mmd) |
+| 08 蛊虫 | [肉体改造](figures/18-肉体改造.svg) | [#18 收集肉体改造资料，补一例力量以外的变化](https://github.com/johnnyzhang-eng/gu-derivation/issues/18) | [图源](figures/18-肉体改造.mmd) |
+| 09 流派与道痕 | [道痕与疗伤](figures/27-道痕与疗伤.svg) | [#27 收集流派与道痕资料，找一处增幅或互斥的例子](https://github.com/johnnyzhang-eng/gu-derivation/issues/27) | [图源](figures/27-道痕与疗伤.mmd) |
+| 10 资源与经济 | [兽皮地图](figures/13-兽皮地图.svg) | [#13 收集凡人和低转蛊师随身携带物品的例子](https://github.com/johnnyzhang-eng/gu-derivation/issues/13) | [图源](figures/13-兽皮地图.mmd) |
+| 10 资源与经济 | [知心草](figures/17-知心草.svg) | [#17 收集资源价格，补一笔有数量和单位的买卖](https://github.com/johnnyzhang-eng/gu-derivation/issues/17) | [图源](figures/17-知心草.mmd) |
+| 11 杀招与传承 | [花酒遗藏](figures/20-花酒遗藏.svg) | [#20 补传承目录，找一份花酒行者以外的传承资料](https://github.com/johnnyzhang-eng/gu-derivation/issues/20) | [图源](figures/20-花酒遗藏.mmd) |
+| 12 天地法则 | [察运](figures/14-察运.svg) | [#14 搜集气运资料，补一种察运以外的手段](https://github.com/johnnyzhang-eng/gu-derivation/issues/14) | [图源](figures/14-察运.mmd) |
+| 12 天地法则 | [重生与记忆](figures/28-重生与记忆.svg) | [#28 收集重生与光阴资料，补一条其他时间线的出处](https://github.com/johnnyzhang-eng/gu-derivation/issues/28) | [图源](figures/28-重生与记忆.mmd) |
 
 每单独立复核。全书情节可能剧透，可以直接选择单个问题，按行号只读需要的段落。本册保留第一轮初稿，最新补充请看对应任务与 PR。
