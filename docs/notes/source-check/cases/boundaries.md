@@ -1,6 +1,6 @@
 # 四处引文能证明图谱里的哪一步？
 
-蛊真人著《蛊真人》，[底本整理及来源](../../../../library/README.md#L16)见资料馆，版本固定在 [30d1bdc](https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library)。图谱和读者修订本取自 OborozukiNoYume [0cb8be2](https://github.com/OborozukiNoYume/reverend-insanity-knowledge-graph/tree/0cb8be293e87e1c4e7956c7382424ec89bdaa372)。
+蛊真人著《蛊真人》，[底本来源及整理记录](../../../../library/README.md#L16)见资料馆。本次核对 [30d1bdc](https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library)。图谱和读者修订本取自 OborozukiNoYume [0cb8be2](https://github.com/OborozukiNoYume/reverend-insanity-knowledge-graph/tree/0cb8be293e87e1c4e7956c7382424ec89bdaa372)。
 
 [待查表](../gaps.csv)里有四段缺少紧邻的同文。向两侧查到两版中都只出现一次的相同正文，取中间的范围逐行比对。下列编号按《关系汇总.json》的关系和证据各从 1 数起。原引按修订本通篇计行，链接按底本单章计行，章题为第 1 行。两版同一段只计一次。四例均先读片段、再读整章，最后对照图谱。人名异文的取舍和“使用”的范围待成员判断。
 
