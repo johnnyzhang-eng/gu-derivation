@@ -4,6 +4,8 @@
 
 | 从这里开始 | 可以做什么 |
 | --- | --- |
+| [**三人长期分工与十二类问题**](docs/phase-one/README.md) | [Johnny · 规则与全库核查](https://github.com/johnnyzhang-eng/gu-derivation/issues/34) · [Hansen · 人物与事件](https://github.com/johnnyzhang-eng/gu-derivation/issues/32) · [Frank · 版本与检索](https://github.com/johnnyzhang-eng/gu-derivation/issues/31) |
+| [**两轮盲读试验**](docs/notes/source-check/trial/README.md) | 为什么两名读者会同时认错？查看[规则样例](docs/notes/source-check/trial/ant.md)和[图谱排查清单](docs/notes/source-check/triage.md)。 |
 | [**六卷核对结果**](docs/notes/source-check/README.md) | 查[逐章差异](docs/notes/source-check/editions.csv)，从[旧库 102 条候选](docs/notes/source-check/claims.md)点回原文，试着找出一处误读。 |
 | [**资料馆**](library/README.md) | 读六卷原著、按题名查章节，翻查设定笔记和 [97 个资料入口](library/docs/research/sources.md)。 |
 | [**关系图册**](docs/atlas/README.md) | 看 19 张初稿，找已有例子和还缺的资料。 |
@@ -12,3 +14,5 @@
 先选一个熟悉的方向。可以带着自己的 AI 找渠道、试方法，也可以补充原有笔记。给出一条能回查的资料或一种解决办法，就能帮助大家往下走。
 
 [补交已有材料](https://github.com/johnnyzhang-eng/gu-derivation/issues/1) · [提交说明](CONTRIBUTING.md)
+
+[给 Codex 的协作规则](AGENTS.md) · [自己提新题](https://github.com/johnnyzhang-eng/gu-derivation/issues/new/choose) · [申请扩大范围或推进阶段](.github/ISSUE_TEMPLATE/03-stage.md)

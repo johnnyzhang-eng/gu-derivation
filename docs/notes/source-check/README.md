@@ -2,6 +2,8 @@
 
 [分工 #9](https://github.com/johnnyzhang-eng/gu-derivation/issues/9) · [逐章差异和行号](editions.csv) · [102 条候选逐条回查](claims.md) · [六处章题 #31](https://github.com/johnnyzhang-eng/gu-derivation/issues/31) · [异文核对 #32](https://github.com/johnnyzhang-eng/gu-derivation/issues/32) · [资料馆](../../../library/README.md)
 
+[两轮盲读与纠错](trial/README.md) · [万军蚁穴规则样例](trial/ant.md) · [图谱排查清单](triage.md) · [十二类可选任务](../../phase-one/README.md)
+
 ![双向核对、酒虫反例和换段查漏](phase-one.png)
 
 2026-12-29 快照。原作作者为蛊真人。底本固定在本仓 [30d1bdc](https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library)，保留原文件名、首行题号和字节。下文是可复查的机器比对和候选解释，尚未由其他成员签认。
@@ -62,7 +64,7 @@
 | 方源在这一世的本命蛊是春秋蝉 | [文件 19，题 19，行 51–61](../../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第19章.txt#L51-L61) | 有人物自述和叙述支持。排除“酒虫已成为方源本命蛊”这一读法，待另一位成员回查 |
 | 酒虫和花酒行者的关系 | [文件 17，题 17，行 64–66](../../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第17章.txt#L64-L66) | 主人不同，另记一条 |
 
-先用 #30 公开试一次。复核人挑两条事件和一条最有疑问的判断，沿定位回看上下文，在 PR 写结论和疑点。只抽查就标范围，不代替全卡验收。随后换一段没用过的原文，先独立列事件，再看已有条目找漏项。若错章、把计划当事实或强行消除异文，先停该类定稿，调整后换段再试。收集可以继续。能找到漏项、排除反例、换人复现，才扩大这一类的整理。已公开样例不能用来估算全书准确率。
+[两轮实际试验](trial/README.md)发现两个读者会一起把替身当真身、把旧情报当现状。常规检查交给独立 Agent，读全章、查前后反例、标明范围。身份、因果和版本分歧交给人，其他资料继续整理。旧库和首批表的人工字段保留原状。阶段扩大另走[阶段提议](../../../.github/ISSUE_TEMPLATE/03-stage.md)。
 
 ## 复算
 

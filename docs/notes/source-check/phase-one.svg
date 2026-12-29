@@ -115,7 +115,7 @@
 <g transform="translate(600 1011) rotate(90)">
 <path d="M-12 -9L0 0L-12 9" fill="none" stroke="#B43E29" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
 </g>
-<text x="600" y="1053" fill="#163839" font-size="31" font-weight="650" text-anchor="middle" class="" letter-spacing="0">另一位成员回读上下文，主动找反例</text>
+<text x="600" y="1053" fill="#163839" font-size="31" font-weight="650" text-anchor="middle" class="" letter-spacing="0">独立 Agent 复核全章，疑难处交给人</text>
 <path d="M600 1072V1092" fill="none" stroke="#163839" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M600 1092H222V1133" fill="none" stroke="#006F62" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 10"/>
 <g transform="translate(222 1133) rotate(90)">
@@ -129,7 +129,7 @@
 </g>
 <text x="222" y="1287" fill="#006F62" font-size="32" font-weight="680" text-anchor="middle" class="" letter-spacing="0">原文支持</text>
 <text x="222" y="1330" fill="#163839" font-size="25" font-weight="600" text-anchor="middle" class="" letter-spacing="0">保留条件和出处</text>
-<text x="222" y="1367" fill="#496461" font-size="23" font-weight="500" text-anchor="middle" class="" letter-spacing="0">复核通过再入库</text>
+<text x="222" y="1367" fill="#496461" font-size="23" font-weight="500" text-anchor="middle" class="" letter-spacing="0">常规项标明 Agent 已核</text>
 <path d="M600 1092V1133" fill="none" stroke="#B43E29" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round" />
 <g transform="translate(600 1133) rotate(90)">
 <path d="M-12 -9L0 0L-12 9" fill="none" stroke="#B43E29" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round" />
@@ -143,7 +143,7 @@
 </g>
 <text x="600" y="1287" fill="#B43E29" font-size="32" font-weight="680" text-anchor="middle" class="" letter-spacing="0">反例推翻</text>
 <text x="600" y="1330" fill="#163839" font-size="25" font-weight="600" text-anchor="middle" class="" letter-spacing="0">排除这条误读</text>
-<text x="600" y="1367" fill="#496461" font-size="23" font-weight="500" text-anchor="middle" class="" letter-spacing="0">另记方源当时的打算</text>
+<text x="600" y="1367" fill="#496461" font-size="23" font-weight="500" text-anchor="middle" class="" letter-spacing="0">请人确认受影响的记录</text>
 <path d="M600 1092H978V1133" fill="none" stroke="#97601D" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 10"/>
 <g transform="translate(978 1133) rotate(90)">
 <path d="M-12 -9L0 0L-12 9" fill="none" stroke="#97601D" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
@@ -156,7 +156,7 @@
 </g>
 <text x="978" y="1287" fill="#97601D" font-size="32" font-weight="680" text-anchor="middle" class="" letter-spacing="0">证据不足</text>
 <text x="978" y="1330" fill="#163839" font-size="25" font-weight="600" text-anchor="middle" class="" letter-spacing="0">保留异文或标待核</text>
-<text x="978" y="1367" fill="#496461" font-size="23" font-weight="500" text-anchor="middle" class="" letter-spacing="0">补查版本与上下文</text>
+<text x="978" y="1367" fill="#496461" font-size="23" font-weight="500" text-anchor="middle" class="" letter-spacing="0">请人判断分歧</text>
 <circle cx="600" cy="1092" r="5" fill="#163839" stroke="none" stroke-width="2"/>
 <rect x="0" y="1410" rx="0" width="1200" height="150" fill="#163839" stroke="none" stroke-width="1"/>
 <text x="57" y="1468" fill="#F5D9A4" font-size="28" font-weight="680" text-anchor="start" class="" letter-spacing="0">怎么查漏？</text>
