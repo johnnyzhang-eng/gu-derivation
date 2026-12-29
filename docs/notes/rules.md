@@ -1,6 +1,6 @@
 # 六类规则的原文核查
 
-[第一阶段](../phase-one/README.md) · [总管任务 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34) · [逐章异文](source-check/editions.csv) · [旧候选索引](source-check/claims.md) · [图册](../atlas/README.md)
+[第一阶段](../phase-one/README.md) · [总管任务 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34) · [三道追问](three-questions.md) · [图谱引用与反例](source-check/graph-check.md) · [逐章异文](source-check/editions.csv) · [旧候选索引](source-check/claims.md) · [图册](../atlas/README.md)
 
 下表的结论限定在对应的原文场景。每篇都标出当事人说法、可回查的经过和仍缺的证据。原作蛊真人《蛊真人》。统一使用 [30d1bdc 底本](https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library)，行号从题头起算。文件号与题号不同时并列标注。
 
