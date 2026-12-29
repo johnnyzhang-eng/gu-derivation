@@ -29,32 +29,32 @@ const Reader = (() => {
         const s=data.sources[k];
         return s && key(s.volume,s.file)<=end;
       }) && c.parents.every(k=>all.get(k)?.verdict==='支持' && keep(k))
-        && !(c.fallbackFor || []).some(keep);
+        && !(c.fallbackFor || []).some(k=>all.get(k)?.verdict==='支持' && keep(k));
       visiting.delete(id);
       active.set(id,ok);
       return ok;
     }
     const visible=e.claims.filter(c=>keep(c.id));
-    const pending=visible.filter(c=>c.verdict==='支持');
+    const supporting=visible.filter(c=>c.verdict==='支持');
+    const pending=supporting.filter(c=>c.role==='fact'&&c.statement);
+    const locators=supporting.filter(c=>c.role==='locator');
     if(!pending.length)return null;
-    const allowed=new Set(pending.map(c=>c.id)),has=k=>allowed.has(k);
-    const select=ids=>ids.filter(has).map(id=>all.get(id));
+    const allowed=new Set(supporting.map(c=>c.id)),has=k=>allowed.has(k);
+    const select=ids=>ids.filter(id=>has(id)&&all.get(id).role==='fact').map(id=>all.get(id));
     const name=e.nameNeeds&&!has(e.nameNeeds)?e.early:e.name;
     const terms=e.aliases.filter(a=>has(a.claim)).flatMap(a=>a.terms);
     const category=data.topics.find(t=>t.id===e.category).label;
     const aliases=Array.from(new Set([category,...terms]));
     const question=e.questionNeeds&&!has(e.questionNeeds)?'读到这里，书中交代了什么？':e.question;
-    // When reading at one of the case-study cutoffs, surface that chapter's event.
-    const here=(e.spotlight||[]).filter(id=>has(id)&&
-      Math.max(...all.get(id).refs.map(k=>key(data.sources[k].volume,data.sources[k].file)))===end);
-    const intro=select([...new Set([...e.lead,...here])]);
+    // A chapter can add a setting, never promote a character case into an entry.
+    const intro=select(e.lead);
     const lead=intro.length?intro:[pending[0]];
     const withoutLead=rows=>rows.filter(c=>!lead.includes(c));
     const simulation=e.simulation?.parents.every(has)?e.simulation:null;
     return {
-      id:e.id,name,category,aliases,question,pending,
+      id:e.id,name,category,aliases,question,pending,locators,
       issues:visible.filter(c=>c.verdict!=='支持'),simulation,
-      lead,details:withoutLead(select(e.details)),more:withoutLead(select(e.more)),
+      lead,details:withoutLead(select(e.details)),
       search:[name,...aliases,...pending.flatMap(c=>[c.id,c.relation,c.statement])]
     };
   }
@@ -72,7 +72,12 @@ const Reader = (() => {
     if(options.draft){
       const draft={pending:e.pending.map(({fallbackFor,...row})=>row)};
       if(options.issues&&e.issues.length)draft.issues=e.issues;
-      const shown=[...draft.pending,...(draft.issues||[])];
+      // A locator has no statement. Include a reference for an active parent even
+      // with the source index closed, so fallback calculations are traceable.
+      const needed=new Set([...draft.pending,...(draft.issues||[])].flatMap(c=>c.parents));
+      const notes=e.locators.filter(c=>options.evidence||needed.has(c.id));
+      if(notes.length)draft.source_locators=notes.map(c=>({id:c.id,role:c.role,relation:c.relation,refs:c.refs,revision:c.revision}));
+      const shown=[...draft.pending,...(draft.issues||[]),...notes];
       draft.sources=Object.fromEntries([...new Set(shown.flatMap(c=>c.refs))].map(k=>[k,data.sources[k]]));
       result.editor_preview=draft;
       if(options.simulation&&e.simulation)result.simulation_example=e.simulation;
