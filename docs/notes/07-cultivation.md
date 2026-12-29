@@ -2,7 +2,7 @@
 
 [六类核查](rules.md) · [#34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34) · 蛊真人《蛊真人》[底本 30d1bdc](https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library) · 题号同文件号时省略 · 候选记录
 
-**方源先用酒虫精炼出中阶真元，随后才冲开窍壁。** 反过来也有一例。到 [卷1 文件70 行71–74](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第70章.txt#L71-L74)，他本人仍在中阶，手里已经有高阶真元。单看真元颜色会把两个时点都判早。
+**方源先用酒虫精炼出中阶真元，随后才冲刷窍壁，使光膜转为水膜。** 后来又有一例。到 [卷1 文件70 行71–74](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第70章.txt#L71-L74)，他本人仍在中阶，手里已经有高阶真元。单看真元颜色会把两个时点都判早。
 
 ## 先分清是在炼蛊，还是在晋阶
 
