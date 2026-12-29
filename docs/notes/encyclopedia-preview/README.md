@@ -1,10 +1,39 @@
 # 蛊·衍化　设定百科试读
 
-**[下载完整交互版](gu-reader.zip?raw=true)**　解压后用浏览器打开 `gu-reader.html`，无需安装。也可以[只取 HTML](gu-reader.html)，点文件右上角的下载按钮。
+**[在线搜全部 16 个词条](search/v6-174.csv)**　·　[按阅读进度选章](#按阅读进度选章)　·　[展开词条看出处](#先试三问)
 
-想直接在 GitHub 看，点下面任意一个问题。这里可以展开概览、出处和争议。下载版还可以搜词、切换阅读进度、查看 AI 会收到的资料。
+用浏览器打开，直接在表格上方的搜索框里输入 **肉体改造** 或 **月兰花瓣**。换章时返回本页，点另一个数字。每张表只收录当时能读到的候选，争议和模拟价另放在下面的词条中。
 
-> 这是 [#35](https://github.com/johnnyzhang-eng/gu-derivation/issues/35) 的编辑样张。下方折叠内容均为候选，含后文信息。16 个词条、59 条判断都只做过自查，所以下载版打开时先显示「暂无已复核答案」。点 **试读待核词条** 就能阅读。
+| 想查的事 | 先看卷一 | 再看卷一 |
+| --- | --- | --- |
+| 白豕蛊 · 能扛起野猪就算练足了吗？ | [第 71 节](search/v1-071.csv) | [第 79 节](search/v1-079.csv) |
+| 酒虫 · 方源的打算后来如何？ | [第 17 节](search/v1-017.csv) | [第 19 节](search/v1-019.csv) |
+| 头名榜单 · 方正何时听说？ | [第 20 节](search/v1-020.csv) | [第 21 节](search/v1-021.csv) |
+
+## 按阅读进度选章
+
+<details>
+<summary>选择卷和文件章，范围包括所选章。相邻章节没有新增候选时共用一张表。</summary>
+
+**卷一**　1–16 暂无样张　[17–18](search/v1-017.csv)　[19](search/v1-019.csv)　[20](search/v1-020.csv)　[21–22](search/v1-021.csv)　[23–25](search/v1-023.csv)　[26–38](search/v1-026.csv)　[39–44](search/v1-039.csv)　[45–46](search/v1-045.csv)　[47–57](search/v1-047.csv)　[58–59](search/v1-058.csv)　[60–61](search/v1-060.csv)　[62–63](search/v1-062.csv)　[64–70](search/v1-064.csv)　[71–78](search/v1-071.csv)　[79–109](search/v1-079.csv)　[110](search/v1-110.csv)　[111–112](search/v1-111.csv)　[113–121](search/v1-113.csv)　[122–199](search/v1-122.csv)
+
+**卷二**　[1–26](search/v1-122.csv)　[27–31](search/v2-027.csv)　[32–33](search/v2-032.csv)　[34–206](search/v2-034.csv)
+
+**卷三**　[1–4](search/v2-034.csv)　[5–198](search/v3-005.csv)　[199–200](search/v3-199.csv)　[201–244](search/v3-201.csv)
+
+**卷四**　[1–51](search/v3-201.csv)　[52–66](search/v4-052.csv)　[67](search/v4-067.csv)　[68–347](search/v4-068.csv)　[348–372](search/v4-348.csv)
+
+**卷五**　[1–330](search/v4-348.csv)　[331–519](search/v5-331.csv)　[520–945](search/v5-520.csv)
+
+**卷六**　[1–11](search/v5-520.csv)　[12–173](search/v6-012.csv)　[174–368](search/v6-174.csv)
+
+表名记录上一次候选内容变化的卷和文件章。比如读到卷一第 75 节，点 71–78 即可。出处按卷、文件章和行号标记，原题号有差异时另列。第一个样张从卷一第 17 节开始。
+
+</details>
+
+> [#35](https://github.com/johnnyzhang-eng/gu-derivation/issues/35) 编辑样张。已复核 0 条。下方是全书范围的折叠版，共 16 个词条、61 条判断，其中 55 条候选可搜，另有 6 条排除、未证或冲突。只想看进度以内的内容，请用上面的选章表。
+
+需要在同一页切换章节、点开逐句证据或查看 AI 资料时，可以[下载完整单页包](gu-reader.zip?raw=true)，解压后用浏览器打开 gu-reader.html。也可[单独取 HTML](gu-reader.html)。点 **试读待核词条** 阅读候选。
 
 ## 先试三问
 
@@ -12,6 +41,8 @@
 <summary><strong>白豕蛊</strong>　白豕蛊带来的力量能留住吗？</summary>
 
 白豕蛊能改造蛊师的身体。用得久了，力气便一点点长起来。已经长出的力气归蛊师自己，即使蛊死也会留下。白豕蛊能增加的力量有上限，书中以一猪之力描述。方源已经能扛起一头野猪，自己却认为还能再练。能扛起来，和能同它角力，是两回事。
+
+**到第 79 节**　方源回想，三天前起就不再增力。叙述随后确认了他已练到一猪之力。
 
 **追问**　「即使蛊死也能留住」说明这一种效果。方源那只白豕蛊后来怎样了？可继续看[合炼和力量变化](../three-questions.md)。
 
@@ -30,6 +61,10 @@
   扛起一头猪不能单独证明已经练足一猪之力。
 - **喂养个案**　这次练习后，方源把猪肉喂给了白豕蛊。 [卷1 文件71 行28](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第71章.txt#L28)
   这一次的做法没有交代固定日粮。
+- **何时停止增力**　到第 79 节，方源回想，白豕蛊从三天前起就没再让他长力气。他据此判断自己已练足一猪之力。 [卷1 文件79 行7](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第79章.txt#L7)
+  三天从这次自述往前算，不能倒推成第 76 节，也不能据此断言他停止了练习。
+- **叙述中确认的力量**　同节叙述者也明确写到，方源借白豕蛊已练到一猪之力。 [卷1 文件79 行38](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第79章.txt#L38)
+  这段确认了力量大小，没有单独确认具体哪天达到上限。
 
 </details>
 
