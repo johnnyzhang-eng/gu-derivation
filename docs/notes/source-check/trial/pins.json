@@ -1,0 +1,17 @@
+{
+  "packets": [
+    "2fee76ac69e4e6c2b5bc7e0f71598aaa72512378828e5b1ad4d70626b15744b6",
+    "b5339ec61e291a0f354147e853dbb981eeac061d3af7cb5307ecaf4b9022120f"
+  ],
+  "records": {
+    "round1/jade.json": "4a44d3a504fa6309af4e0f634fa16e9daceba022ca4c57310d3d67ceb5c1431d",
+    "round1/lake.json": "035fe225ab5cb18ab94d07cd04fffeae9fffe4655a38ffa8a81743494da99c0b",
+    "round1/pine.json": "6429cf438e471bf21f1503a21982e75db36d135ab192a64007fa772b2e75ce0d",
+    "round1/selected.json": "1387f385574335a0f65f87c3c07861c9f6d6ba760d3ebfedb3477150a5fe3bf0",
+    "round2/phase2.json": "851a136615b607159340122c0ac8f4559c378fcc24ae99b5dc83d6f977bd7fb6",
+    "round2/river.json": "565de30e5a8dac4e46150c1964b53f0589bf2040a724b54b180b5f2de8ea6fb9",
+    "round2/rock.json": "7f5d2fe9f4456ceb2f2734dd29d9aac71337dc635381b7fd2d399f4001938f38",
+    "round2/wind.json": "ecf2db808b6e5fe62f94a8389390c73e3e9c1405af256ed28d1866b18649571b",
+    "scores.csv": "f72ff89fcbf68c7a1b837a62c7de5ce9328cb046207bb083599a5ed1a1b8bbc1"
+  }
+}

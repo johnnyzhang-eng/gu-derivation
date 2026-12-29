@@ -1,0 +1,62 @@
+[
+  {
+    "tag": "A",
+    "path": "data/raw/gu-zhen-ren-main/第1卷：魔性不改/第32章.txt",
+    "sha": "3d91a4bdaf192572c0fc710507334625cfc0433d7db1268a8e9152bb9289c0a1",
+    "start": 33,
+    "end": 42,
+    "file": 32,
+    "title": "第三十二节：戏耍",
+    "vol": 1
+  },
+  {
+    "tag": "B",
+    "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第96章.txt",
+    "sha": "73751b0cd98d07bf1e14897468de89bd84ee7b68d1563e805ac0b47d7f0fe174",
+    "start": 38,
+    "end": 47,
+    "file": 96,
+    "title": "第九十六节：其实，我也是受害者",
+    "vol": 2
+  },
+  {
+    "tag": "C",
+    "path": "data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第107章.txt",
+    "sha": "d5f976c997f797cc9718d0432498fe9dbd52afa7ac41c8ca533abb6899ccf2ba",
+    "start": 37,
+    "end": 46,
+    "file": 107,
+    "title": "第一百零七节：可靠的盟友",
+    "vol": 3
+  },
+  {
+    "tag": "D",
+    "path": "data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第72章.txt",
+    "sha": "39ae12468f569fefc101883bdc98c02b80a69905d72611ea8e6d61ddb74957be",
+    "start": 42,
+    "end": 51,
+    "file": 72,
+    "title": "第七十二节：走肉树",
+    "vol": 4
+  },
+  {
+    "tag": "E",
+    "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第130章.txt",
+    "sha": "a294fde76533716af9659e47beefa976a96e574ff5318470827ad05fc6f8aed1",
+    "start": 62,
+    "end": 71,
+    "file": 130,
+    "title": "第一百三十节：乱流海战（下）",
+    "vol": 5
+  },
+  {
+    "tag": "F",
+    "path": "data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第356章.txt",
+    "sha": "009b02d8378100de396da986da37365bdf38bfce192879e384429923a5f81aba",
+    "start": 49,
+    "end": 58,
+    "file": 356,
+    "title": "第三百五十六节：星宿之谋",
+    "vol": 6
+  }
+]
