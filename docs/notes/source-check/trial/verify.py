@@ -76,10 +76,26 @@ def verify():
     for s in scores:
         for field,maximum in zip(['读者一','读者二'],cases[s['题']]):
             require(all(1<=int(i)<=maximum for i in s[field].lstrip('~').split('+') if i!='U'), s)
-    for name,group in [('首轮新段','1A 1C 1D 1E 1F'),('旧校记对照','1B'),('全章复测','2C 2E'),('全章新段','2G 2H 2I')]:
-        subset=[s for s in scores if s['题'][:2] in group.split()]
-        one,two=[{s['题'] for s in subset if not s[f].startswith('~')} for f in ('读者一','读者二')]
-        print(name, '总点数/读者一/读者二/共同/并集',len(subset),len(one),len(two),len(one&two),len(one|two))
+    groups = {
+        '第一轮新段 A、C、D、E、F，只给十行': '1A 1C 1D 1E 1F',
+        '第一轮 B，旧笔记提过，单列': '1B',
+        '第二轮 G、H、I，提供同章全文的新段': '2G 2H 2I',
+        '第二轮 C、E，已知问题换人复测': '2C 2E',
+    }
+    report = (ROOT / 'README.md').read_text(encoding='utf-8').splitlines()
+    rows = [[c.strip() for c in line.strip('|').split('|')]
+            for line in report if line.startswith('| 第一轮') or line.startswith('| 第二轮')]
+    require(len(rows) == len(groups) and {r[0] for r in rows} == set(groups), 'README samples')
+    require({k for group in groups.values() for k in group.split()} ==
+            {k[:2] for k in cases}, 'sample coverage')
+    for name, *published in rows:
+        group = groups[name].split()
+        subset = [s for s in scores if s['题'][:2] in group]
+        one, two = [{s['题'] for s in subset if not s[f].startswith('~')}
+                    for f in ('读者一', '读者二')]
+        counts = [len(subset), len(one), len(two), len(one & two), len(one | two)]
+        require(list(map(str, counts)) == published, ('README counts', name, counts, published))
+        print(name, '总点数/读者一/读者二/共同/并集', *counts)
 
 
 if __name__ == '__main__':

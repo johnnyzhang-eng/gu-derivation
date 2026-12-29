@@ -11,6 +11,7 @@
     "round2/phase2.json": "851a136615b607159340122c0ac8f4559c378fcc24ae99b5dc83d6f977bd7fb6",
     "round2/river.json": "565de30e5a8dac4e46150c1964b53f0589bf2040a724b54b180b5f2de8ea6fb9",
     "round2/rock.json": "7f5d2fe9f4456ceb2f2734dd29d9aac71337dc635381b7fd2d399f4001938f38",
-    "round2/wind.json": "ecf2db808b6e5fe62f94a8389390c73e3e9c1405af256ed28d1866b18649571b"
+    "round2/wind.json": "ecf2db808b6e5fe62f94a8389390c73e3e9c1405af256ed28d1866b18649571b",
+    "scores.csv": "f72ff89fcbf68c7a1b837a62c7de5ce9328cb046207bb083599a5ed1a1b8bbc1"
   }
 }

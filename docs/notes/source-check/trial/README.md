@@ -53,4 +53,4 @@
 - 第一轮的[范围与文件校验值](round1/selected.json)、[甲](round1/jade.json)、[乙](round1/pine.json)、[独立题目](round1/lake.json)均原样保留。每段最多五条，另列不能推出的判断。
 - 第二轮的[范围和顺序](round2/phase2.json)依次为 G、E、H、C、I。[甲](round2/wind.json)、[乙](round2/river.json)、[独立题目](round2/rock.json)均原样保留。每段三条，分别写片段、全章位置和核定句。
 - [计分表](scores.csv)中首位是轮次，字母后是该轮题号。读者列是其答卷里从 1 开始的记录序号，+ 表示合看，U 对应未知，~ 表示缺少限制。两轮同一代号的题目可不同。原答留作复查，不直接写入事实库。
-- 在根目录运行 `python3 docs/notes/source-check/trial/verify.py`，从底本重建两次输入摘要，核对文件、原始答卷、题目和计数。不同上下文与目录提供工作隔离，没有物理隔离或跨模型保证。复算不替代换人回读。
+- 在根目录运行 `python3 docs/notes/source-check/trial/verify.py`，从底本重建两次输入摘要，核对文件、原始答卷、题目和评分表摘要，再逐行比对上表的五列计数。不同上下文与目录提供工作隔离，没有物理隔离或跨模型保证。复算不替代换人回读。
