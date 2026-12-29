@@ -4,6 +4,7 @@
 
 | 想做什么 | 从这里进 |
 | --- | --- |
+| 核对原文和资料 | [怎样交叉验证](../docs/notes/source-check/README.md) · [逐章比对](../docs/notes/source-check/editions.csv) · [按 102 条旧判断查原文](../docs/notes/source-check/claims.md) |
 | 按卷读原著 | [卷一](data/raw/gu-zhen-ren-main/第1卷：魔性不改) · [卷二](data/raw/gu-zhen-ren-main/第2卷：魔子出山) · [卷三](data/raw/gu-zhen-ren-main/第3卷：魔头乱世) · [卷四](data/raw/gu-zhen-ren-main/第4卷：魔君纵横) · [卷五](data/raw/gu-zhen-ren-main/第5卷：魔王雄霸) · [卷六](data/raw/gu-zhen-ren-main/第6卷：魔尊永生) · [序](data/raw/gu-zhen-ren-main/·序/序.txt) |
 | 按题名找章节 | [六卷目录](docs/chapter_index.csv) · [JSON](docs/chapter_index.json) · [逐行对照](notes/六卷目录逐行对照.csv) · [目录差异](notes/目录差异14处.csv) · [衔接](docs/CHAPTER_CONTINUITY_REVIEW.md) · [异文](docs/CHAPTER_VARIANTS.md) |
 | 练习核对 | [第一批原文定位](notes/首批原文定位.csv) · [喂养与传承](docs/research/evidence.md) · [青茅山规则卡](docs/QINGMAO_RULE_CARDS.md) · [三人共研手册](docs/三人共研手册.md) |
