@@ -1,0 +1,52 @@
+[
+  {
+    "tag": "G",
+    "path": "data/raw/gu-zhen-ren-main/第2卷：魔子出山/第169章.txt",
+    "sha": "1989dc764821c21dbc343ed7e7cb9cb9b21516fcd3e7e9f04491088753707a91",
+    "start": 42,
+    "end": 51,
+    "file": 169,
+    "title": "第一百六十九节：撕了童子",
+    "vol": 2
+  },
+  {
+    "tag": "E",
+    "path": "data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第130章.txt",
+    "sha": "a294fde76533716af9659e47beefa976a96e574ff5318470827ad05fc6f8aed1",
+    "start": 62,
+    "end": 71,
+    "file": 130,
+    "title": "第一百三十节：乱流海战（下）",
+    "vol": 5
+  },
+  {
+    "tag": "H",
+    "path": "data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第182章.txt",
+    "sha": "e2bffca613481977551f1e7f63203ebee90ee605bb703071ea4b92b94c34fcca",
+    "start": 32,
+    "end": 41,
+    "file": 182,
+    "title": "第一百八十二节：依旧第一",
+    "vol": 4
+  },
+  {
+    "tag": "C",
+    "path": "data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第107章.txt",
+    "sha": "d5f976c997f797cc9718d0432498fe9dbd52afa7ac41c8ca533abb6899ccf2ba",
+    "start": 37,
+    "end": 46,
+    "file": 107,
+    "title": "第一百零七节：可靠的盟友",
+    "vol": 3
+  },
+  {
+    "tag": "I",
+    "path": "data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第206章.txt",
+    "sha": "097d6d29b56fa550418d037e42ceb36d7de68ff48f4d8a762cb02e80344c5d80",
+    "start": 51,
+    "end": 60,
+    "file": 206,
+    "title": "第二百零六节：入魔",
+    "vol": 6
+  }
+]
