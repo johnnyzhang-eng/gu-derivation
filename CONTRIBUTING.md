@@ -35,6 +35,8 @@
 
 **提交。** 按 [PR 模板](.github/PULL_REQUEST_TEMPLATE.md)写明验证结果和待核问题，链接到具体证据。资料 PR 用 `Refs #9` 并关联所属方向和本次任务。只有完成独立任务时才用 `Closes`。
 
+**审阅重点。** 先用一句话说明这次改动对读者或使用者有什么影响。邀请多人时，按领域或职责分别列出要看的文件或段落、需要判断的问题和期望的反馈。优先给出一个能暴露问题的场景，避免要求每位审阅人重复通读全部材料。
+
 **请求审阅。** 草稿可提前征求意见。PR 准备就绪后，在 **Reviewers** 中请求审阅。第一阶段按长期 Issue 的负责人分工，具体账号见各 Issue 的 **Assignees**。
 
 - [规则与全库核查 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34) 的负责人提交时，同时邀请[版本与检索 #31](https://github.com/johnnyzhang-eng/gu-derivation/issues/31)和[人物与事件 #32](https://github.com/johnnyzhang-eng/gu-derivation/issues/32)的负责人。
