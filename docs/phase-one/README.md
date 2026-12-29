@@ -1,14 +1,14 @@
-# 第一阶段 · 三条长期任务，十二类可选问题
+# 第一阶段考据目录
 
-从 [#9](https://github.com/johnnyzhang-eng/gu-derivation/issues/9) 进入，按疑问选一批。想换题、搭档或自己提出新题都可以。负责人负责接住成果，不意味着要独自做完每一项。
+[任务总览 #9](https://github.com/johnnyzhang-eng/gu-derivation/issues/9)汇总进度。下表列出十二类问题的研究范围。选定一个具体问题后，在对应 Issue 查看负责人和已有工作。
 
-| 牵头 | 这条线最终能回答什么 | 第一批 | 疑难项请谁看 |
-| --- | --- | --- | --- |
-| Johnny · [#34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34) | 一条规则在什么条件下成立？全库有多少旧记录受一次纠错影响？ | 全库批量筛查、独立复测、万军蚁穴第一份规则 | Hansen 或其他未参与者 |
-| Hansen · [#32](https://github.com/johnnyzhang-eng/gu-derivation/issues/32) | 当时谁在何处、知道什么、做了什么？后来的解释改变了哪一条？ | 先复核 [#30](https://github.com/johnnyzhang-eng/gu-derivation/pull/30)，再做两组异文 | Johnny 或其他未参与者 |
-| Frank · [#31](https://github.com/johnnyzhang-eng/gu-derivation/issues/31) | 同一章能否从不同编号和写法找回？ | 处理本人 #30 的反馈，任选一处章题，先跑通再补余下五处 | Johnny 或其他未参与者 |
+| 研究方向 | 范围 | 核查示例 |
+| --- | --- | --- |
+| [原著版本与检索](#原著版本与检索) · [#31](https://github.com/johnnyzhang-eng/gu-derivation/issues/31) | 01 原著全文 | 同一章有多个题号时，怎样定位到同一份原文？ |
+| [人物与事件](#人物与事件) · [#32](https://github.com/johnnyzhang-eng/gu-derivation/issues/32) | 02–06 地理、时间线、人物、势力、种族与生灵 | [头名榜单](../notes/notice.md)公布前，谁已经知道了结果？ |
+| [规则与全库核查](#规则与全库核查) · [#34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34) | 07–12 修炼体系、蛊虫、流派与道痕、资源与经济、杀招与传承、天地法则 | 一条规则在什么条件下成立？修正它会影响哪些记录？ |
 
-## 每批怎样走
+## 核查流程
 
 ```mermaid
 flowchart TD
@@ -19,8 +19,8 @@ flowchart TD
     D --> E
     E --> F[再对旧资料与异本，追到后文]
     F --> G{有矛盾或漏项吗}
-    G -->|有| H[带证据请本人判断，保留两说或修订引用]
-    H --> I[提交一批 PR]
+    G -->|有| H[列出证据，保留分歧或修订引用]
+    H --> I[提交 PR]
     G -->|没有| I
     I --> J{独立 Agent 查同版全章}
     J -->|未复现| F
@@ -36,15 +36,15 @@ flowchart TD
     N -->|通过| O[更新阶段入口，只推进获准范围]
 ```
 
-常规项交给独立 Agent，遇到难判断的条目才请上表里的成员复查。独立阅读者只拿到原文和问题。已经读过下方例子的成员可做公开复查，另选没看过答案的段落测遗漏。每批新稿按 `docs/notes/类别编号-主题短名.md` 命名，已有单指定路径就沿用。一个人可以提一个问题，不必先承担整个类别。
+独立阅读者先看原文和问题，再对照已有记录。读过示例后可做公开复查，盲读应另选未读过的段落。新稿保存在 `docs/notes/类别编号-主题短名.md`，已有约定路径时沿用原路径。提交和审阅流程见[贡献指南](../../CONTRIBUTING.md)。
 
-## Frank · 原著版本与检索
+## 原著版本与检索
 
 ### 01 原著全文
 
 **同一章出现多个题号时，如何避免把重号报成缺章？** [先看六处章题](../notes/source-check/README.md#章题如何检索)。用卷五文件 331 的“莬 / 菟”试一次双向检索，再查文件 320、518、736 的邻章衔接及卷六 366、368 的附注和标点。每项留原题、异题、卷与文件号、来源和不能确定之处。另一人用两种写法都能回到同一文件就可交这一项。后续按需增补别名或有来源的勘误。正文通查与工具交给 #34。
 
-## Hansen · 人物与事件
+## 人物与事件
 
 ### 02 地理
 
@@ -66,7 +66,7 @@ flowchart TD
 
 **个体表现能推广到整个族群吗？** 从卷一文件 122 的兽群迁移出发，补青茅山外另一种生灵。比较季节、栖息地、食物、数量变化与外力驱赶。交两场有定位的观察，区分明示原因和推断。战斗中临时受到刺激不算长期习性。
 
-## Johnny · 规则与全库核查
+## 规则与全库核查
 
 [六类原文核查与遗留问题](../notes/rules.md) · [头名榜单的相对时序](../notes/notice.md)
 
@@ -94,12 +94,12 @@ flowchart TD
 
 **同一个人在不同历史里保留了什么？** 对照两次重生前后的记忆、蛊、炼化关系与代价。再查察运、气运变化及被观察者是否知道。交两条带时点的记录，分清人物预期、实际结果和例外。
 
-## 总管还要维护什么
+## 跨主题核查
 
 - [六卷差异](../notes/source-check/editions.csv)按题名和正文分别排查，给各板块提供可复用的定位。版本修订后重跑受影响的批次。
 - [候选索引](../notes/source-check/claims.md)逐条追到原文，和[图谱疑点](../notes/source-check/triage.md)分开计数。先查高影响错项，不要求其他人通读几千行。
 - [独立复测](../notes/source-check/trial/README.md)保留初答与纠错依据。每批回看会影响多少判断、索引、图和规则。按[协作说明](../../CONTRIBUTING.md)组织复核，解决跨板块矛盾，回应成员提出的新题和阶段提议。
 
-**交叉协作示例**　Hansen 查出某角色依据过时消息逃走，把时点和认知交给 Johnny。Johnny 检查资源、战力和关系记录是否误把传闻写成现状。只有遇到编号歧义才请 Frank 查原题。三人引用同一原文，各写一份负责的结果。
+**例子。** 某人因过时的消息撤退。时间线记录他当时听到的说法，战力表另查对方当时的实际状态。两处引用同一段原文，分别说明这段话能证明什么。若章号不一致，先查版本对照。
 
-[回到 #9](https://github.com/johnnyzhang-eng/gu-derivation/issues/9) · [已有原文定位](../../library/notes/首批原文定位.csv) · [资料馆](../../library/README.md) · [提问题或阶段建议](https://github.com/johnnyzhang-eng/gu-derivation/issues/new/choose)
+[任务总览 #9](https://github.com/johnnyzhang-eng/gu-derivation/issues/9) · [已有原文定位](../../library/notes/首批原文定位.csv) · [资料馆](../../library/README.md) · [提问题或阶段建议](https://github.com/johnnyzhang-eng/gu-derivation/issues/new/choose)

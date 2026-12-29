@@ -1,6 +1,6 @@
 # 图谱待核表
 
-[首见差异 1,121 项](first-review.csv) · [关系缺口 4,941 条](edge-review.csv) · [图谱原引行号与反例](graph-check.md) · [核查说明](README.md) · [总管任务 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34)
+[首见差异 1,121 项](first-review.csv) · [关系缺口 4,941 条](edge-review.csv) · [图谱原引行号与反例](graph-check.md) · [核查说明](README.md) · [全库核查 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34)
 
 2026-12-29。以蛊真人《蛊真人》的[本库六卷底本](https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library)核对 [OborozukiNoYume 的图谱](https://github.com/OborozukiNoYume/reverend-insanity-knowledge-graph/tree/0cb8be293e87e1c4e7956c7382424ec89bdaa372/data)。两表只列机器筛出的疑点。排除在表外的记录仍需核实。
 
