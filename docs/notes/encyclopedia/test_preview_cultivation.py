@@ -23,6 +23,7 @@ class CultivationTests(unittest.TestCase):
     def setUpClass(cls):
         cls.catalog = build.materials(build.NOTES.read_text(encoding="utf-8"), all_notes=True)
         cls.packet = build.select(cls.catalog)
+        cls.packet["entries"] = [e for e in cls.packet["entries"] if e["id"] in preview.WITH_CULTIVATION]
         cls.templates = {
             commit: build.git_file(commit, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
             for commit in (build.READER, build.READER_V2, build.READER_V3)
@@ -41,6 +42,7 @@ class CultivationTests(unittest.TestCase):
                 self.assertIn("九题考据", page)
                 self.assertNotIn("16 个", page.split(preview.DATA_OPEN)[0])
                 self.assertIn("17 个试读词条" if commit == build.READER else "17 个词条", page)
+                self.assertIn("限章或撤回证据后，目录只列仍有依据的词条。", page)
                 result = data(page)
                 self.assertEqual(result["entries"][:-1], eight["entries"])
                 self.assertEqual(entries(result)["wine"], original["wine"])

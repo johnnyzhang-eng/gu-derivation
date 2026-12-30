@@ -15,6 +15,7 @@ DATA_OPEN = '<script type="application/json" id="source-data">'
 ALL_NOTES = EXTENDED | {"bid", "marks"}
 WITH_TREASURE = ALL_NOTES | {"treasure"}
 WITH_CULTIVATION = WITH_TREASURE | {"cultivation"}
+WITH_REBIRTH = WITH_CULTIVATION | {"rebirth"}
 TEXT_FIELDS = ("id", "relation", "statement", "kind", "source", "condition",
                "limit", "life", "review_reason")
 
@@ -99,6 +100,7 @@ V2_LEAD = {
     "bid": ("bid.slip", "bid.policy", "bid.record"),
     "treasure": ("treasure.kind", "treasure.leave"),
     "cultivation": ("cultivation.quality",),
+    "rebirth": ("rebirth.memory",),
 }
 
 
@@ -116,6 +118,7 @@ ATTRIBUTES = {
     "bid": ("slip", "highest", "signed", "window", "policy", "secret", "exception", "settlement", "record"),
     "treasure": ("kind", "leave", "block", "got", "slope", "platform", "chamber", "jade"),
     "cultivation": ("quality", "steps", "wall"),
+    "rebirth": ("memory", "formation", "grade", "tree", "anchor", "need", "power"),
 }
 
 # 有些行同时记载了人物动作和属性。只摘出该次观察、说法或记录能支持的部分。
@@ -241,9 +244,13 @@ def _columns(entry, sources, attributes):
                 v, f = max((sources[k]["volume"], sources[k]["file"]) for k in row["refs"])
                 links.append([f"{v}-{f}", V2_NAV[name][row["id"]]])
         entry["chapterLinks"] = links
-    if name in {"treasure", "cultivation"}:
+    if name in {"treasure", "cultivation", "rebirth"}:
         links = {}
-        for row in claims:
+        # 同章有多项时，重生题先用概览对应的判断，避免文件 353 只标出开头的“仍需时间”。
+        rows = claims
+        if name == "rebirth":
+            rows = sorted(claims, key=lambda c: (c["id"] not in lead, c["id"] not in entry["lead"]))
+        for row in rows:
             if row["id"] in ids:
                 date = max((sources[k]["volume"], sources[k]["file"]) for k in row["refs"])
                 links.setdefault(date, row["relation"].split(" · ")[-1])
@@ -317,8 +324,8 @@ def render(template: str, packet: dict) -> str:
     if not isinstance(entries, list) or not all(isinstance(e, dict) for e in entries):
         raise ValueError("缺少词条列表")
     targets = _ids([e.get("id") for e in entries], "词条")
-    if targets not in (TARGETS, EXTENDED, ALL_NOTES, WITH_TREASURE, WITH_CULTIVATION):
-        raise ValueError("只支持三题、五题、七题、八题或九题完整考据")
+    if targets not in (TARGETS, EXTENDED, ALL_NOTES, WITH_TREASURE, WITH_CULTIVATION, WITH_REBIRTH):
+        raise ValueError("只支持三题、五题、七题、八题、九题或十题完整考据")
     replacements = {e["id"]: e for e in entries}
     withdrawn = _ids(packet.get("withdrawn"), "临时撤项")
     reserved = {c["id"] for e in data["entries"] if e["id"] not in targets for c in e["claims"]}
@@ -326,13 +333,26 @@ def render(template: str, packet: dict) -> str:
         raise ValueError("不可撤回本次考据以外的判断")
     reserved.update(withdrawn)
     _merge_sources(data["sources"], packet.get("sources"))
-    if targets == WITH_CULTIVATION:
-        # 三版样张都没有此词条。检索词随各条判断生效，酒虫仍沿用原稿。
-        entry = dict(id="cultivation", name="真元与修为", category="07", related=["08"],
-                     question="真元和蛊师的修为有什么关系？")
-        entry["keywords" if digest == TEMPLATE_SHA256 else "aliases"] = []
-        data["entries"].append(entry)
-        before = re.sub(r"16 个(?=样张|试读词条|词条)", f'{len(data["entries"])} 个', before)
+    # 三版样张都没有这两个词条。检索词随各条判断生效，酒虫仍沿用原稿。
+    for entry in (
+        dict(id="cultivation", name="真元与修为", category="07", related=["08"],
+             question="真元和蛊师的修为有什么关系？"),
+        dict(id="rebirth", name="重生与记忆", category="12", related=["08", "10"],
+             question="重生后，记得一件东西在哪里，就能拿到它吗？"),
+    ):
+        if entry["id"] in targets:
+            entry["keywords" if digest == TEMPLATE_SHA256 else "aliases"] = []
+            data["entries"].append(entry)
+    # 选入总数固定。目录由各版引擎按当前可见的支持项生成。
+    count = len(data["entries"])
+    scope = "限章或撤回证据后，目录只列仍有依据的词条。"
+    if digest == TEMPLATE_SHA256:
+        before = before.replace("检索 16 个样张", "检索试读词条")
+        before = before.replace("16 个试读词条，", f"本批选入 {count} 个试读词条。{scope}")
+    else:
+        if digest == V3_SHA256:
+            scope += "仅余人物经历的出处时不单列。"
+        before = before.replace("试读本从六卷中选取 16 个词条。", f"本批选入 {count} 个词条。{scope}")
     for entry in data["entries"]:
         if entry["id"] in replacements:
             _replace_entry(entry, replacements[entry["id"]], packet["sources"], reserved, digest)
@@ -351,12 +371,22 @@ def render(template: str, packet: dict) -> str:
             if after.count(anchor) != 1:
                 raise ValueError("无法定位试读页的章节导航")
             after = after.replace(anchor, replacement)
+    elif digest == V3_SHA256 and "rebirth" in targets:
+        # 早期章节可能只剩人物经历。保留原文索引，但不跳到词条尚未出现的目录。
+        anchor = "})))].sort((a,b)=>a-b);"
+        if after.count(anchor) != 1:
+            raise ValueError("无法定位属性版的章节导航")
+        after = after.replace(anchor, """})))].filter(date=>{
+    if(e.id!=='rebirth')return true;
+    const at=Math.floor(date/10000)+'-'+date%10000;
+    return Reader.list(data,at).some(row=>row.id===e.id);
+  }).sort((a,b)=>a-b);""")
     elif digest == TEMPLATE_SHA256:
         anchor = ".map(c=>c.statement)].some(term=>"
         if after.count(anchor) != 1:
             raise ValueError("无法定位试读页的候选检索")
         after = after.replace(anchor, ".flatMap(c=>[c.statement,...(c.aliases||[])])].some(term=>")
-        if targets == WITH_CULTIVATION:
+        if "cultivation" in targets:
             anchor = "c.refs.forEach(k=>body.append(reference(k)));"
             if after.count(anchor) != 1:
                 raise ValueError("无法定位试读页的纠误说明")
@@ -369,6 +399,8 @@ def render(template: str, packet: dict) -> str:
         label = "八题考据"
     if targets == WITH_CULTIVATION:
         label = "九题考据"
+    if targets == WITH_REBIRTH:
+        label = "十题考据"
     note = f'<p class="shelf note">{label}试读 · 本地资料预览 · {status}</p>'
     if digest != TEMPLATE_SHA256:
         state = "本次已撤项" if withdrawn or packet.get("withdrawn_lines") else "其余词条沿用试读样张"

@@ -384,8 +384,8 @@ class EvidenceTests(unittest.TestCase):
         packet = build.select(self.catalog, at, omit, lines)
         self.assertIsNone(packet["answer"])
         self.assertEqual(packet["verified_claims"], [])
-        self.assertEqual(len(packet["entries"]), 9)
-        self.assertEqual(len(packet["note_hashes"]), 7)
+        self.assertEqual(len(packet["entries"]), 10)
+        self.assertEqual(len(packet["note_hashes"]), 8)
         rows = {}
         for e in packet["entries"]:
             for row in e["claims"]:
@@ -402,6 +402,89 @@ class EvidenceTests(unittest.TestCase):
         for source in packet["sources"].values():
             self.assertLessEqual((source["volume"], source["file"]), at)
         return rows
+
+    def rebirth_at(self, n, *lines, omit=()):
+        return {k.split(".")[1]: c for k, c in self.all_rows((4, n), *lines, omit=omit).items()
+                if k.startswith("rebirth.")}
+
+    def test_directions_and_delivery(self):
+        self.assertEqual(self.rebirth_at(320), {})
+        before = self.rebirth_at(322)
+        self.assertEqual(set(before), {"return", "pause", "site", "want", "dig"})
+        now = self.rebirth_at(323)
+        self.assertTrue(all("义天山一役后" in c["life"] for c in now.values()))
+        self.assertIn("found", now)
+        self.assertNotIn("lack", now)
+        self.assertEqual(now["haul"]["amounts"], {"quantity": 18, "unit": "块", "transaction": "取得"})
+        self.assertEqual(now["left"]["verdict"], "未证")
+        self.assertEqual(now["aware"]["verdict"], "排除")
+        self.assertEqual(now["unknown"]["review_route"], "human")
+        for line, gone, kept in [
+                (4, "miss memory compare", "failed site haul"),
+                (9, "unknown aware", "guess trigger failed"),
+                (21, "pick memory compare", "haul formation"),
+                (22, "grade wing", "haul pick"),
+                (24, "haul compare left", "memory pick offer grade"),
+                (41, "offer deal left", "compare haul")]:
+            rows = self.rebirth_at(323, "4.323." + str(line))
+            self.assertFalse(set(gone.split()) & rows.keys())
+            self.assertTrue(set(kept.split()) <= rows.keys())
+        self.assertNotIn("failed", self.rebirth_at(323, "4.323.12"))
+        self.assertNotIn("failed", self.rebirth_at(323, "4.323.3", "4.323.5"))
+        self.assertIn("failed", self.rebirth_at(323, "4.323.3"))
+        self.assertEqual(self.rebirth_at(324, "4.323.12")["failed"]["refs"], ["4.324.33-34"])
+        self.assertEqual(self.rebirth_at(324, "4.323.12", "4.324.33")["failed"]["refs"], ["4.324.34-35"])
+        self.assertIn("compare", self.rebirth_at(323, omit=["rebirth.memory"]))
+        self.assertNotIn("grade", self.rebirth_at(323, "4.323.19"))
+        self.assertNotIn("memory", self.rebirth_at(323, omit=["rebirth.site"]))
+
+    def test_tree_and_fruit(self):
+        self.assertNotIn("before", self.rebirth_at(323, "4.323.93"))
+        self.assertIn("before", self.rebirth_at(323, "4.323.96"))
+        self.assertNotIn("fruit", self.rebirth_at(326))
+        cutoff = self.rebirth_at(324, "4.324.22")
+        self.assertNotIn("lack", cutoff)
+        self.assertEqual(cutoff["need"]["refs"], ["4.324.28-29"])
+        self.assertNotIn("need", self.rebirth_at(324, "4.324.22", "4.324.29"))
+        removed = []
+        for n, key, line in [(327, "picked", "4.327.82"), (330, "more", "4.330.3"), (331, "all", "4.331.83")]:
+            rows = self.rebirth_at(n, *removed)
+            self.assertEqual(rows["fruit"]["parents"], ["rebirth." + key])
+            self.assertEqual("all" in rows, n == 331)
+            removed.append(line)
+            self.assertNotIn("fruit", self.rebirth_at(n, *removed))
+        self.assertIn("all", self.rebirth_at(331, "4.331.80"))
+        self.assertNotIn("period", self.rebirth_at(331, "4.331.80"))
+        self.assertNotIn("all", self.rebirth_at(331, "4.331.81"))
+        self.assertEqual(self.rebirth_at(331)["period"]["refs"], ["4.331.80", "4.331.81", "4.331.83"])
+        after = self.rebirth_at(331, removed[-1])
+        self.assertNotIn("period", after)
+        self.assertTrue({"picked", "more", "fruit"} <= after.keys())
+
+    def test_when_control_changes(self):
+        self.assertIn("news", self.rebirth_at(348, "4.348.53"))
+        self.assertIn("out", self.rebirth_at(348, "4.348.45"))
+        self.assertIn("start", self.rebirth_at(352))
+        self.assertNotIn("control", self.rebirth_at(352))
+        self.assertNotIn("title", self.rebirth_at(352))
+        self.assertIn("title", self.rebirth_at(353))
+        self.assertNotIn("enter", self.rebirth_at(353))
+        self.assertEqual(self.rebirth_at(353)["control"]["refs"], ["4.353.32-33"])
+        lines = ["4.353.33", "4.353.34", "4.353.59"]
+        self.assertIn("control", self.rebirth_at(353, *lines[:2], "4.353.61"))
+        for count, refs in enumerate([["4.353.31", "4.353.34"], ["4.353.59"], ["4.354.83-87"]], 1):
+            rows = self.rebirth_at(354, *lines[:count])
+            self.assertNotIn("finish", rows)
+            self.assertEqual(rows["control"]["refs"], refs)
+        self.assertNotIn("control", self.rebirth_at(353, *lines))
+        dropped = self.rebirth_at(360, *lines, "4.354.87")
+        self.assertNotIn("arc", dropped)
+        self.assertTrue({"use", "pilot", "again", "gone"} <= dropped.keys())
+        self.assertNotIn("gone", self.rebirth_at(359, "4.359.99"))
+        self.assertEqual(self.rebirth_at(360, "4.359.99")["gone"]["refs"], ["4.360.62"])
+        self.assertNotIn("gone", self.rebirth_at(360, "4.359.99", "4.360.62"))
+        self.assertIn("control", self.rebirth_at(360))
+        self.assertNotIn("arc", self.rebirth_at(360, "4.323.12", "4.324.34"))
 
     def cultivation_at(self, n, *lines):
         return {k.split(".")[1]: c for k, c in self.all_rows((1, n), *lines).items()
@@ -644,7 +727,7 @@ class EvidenceTests(unittest.TestCase):
                 return html.split("const Reader = ", 1)[1].split("</script>", 1)[0]
             self.assertEqual(engine(template), engine(page))
             result = data(page)
-            self.assertEqual(len(result["entries"]), len(original["entries"]) + ("cultivation" in incoming))
+            self.assertEqual(len(result["entries"]), len(original["entries"]) + len({"cultivation", "rebirth"} & incoming.keys()))
             for old, entry in zip(original["entries"], result["entries"]):
                 if old["id"] not in incoming:
                     self.assertEqual(old, entry)
