@@ -2,45 +2,82 @@
 
 [六类核查](rules.md) · [图谱反例](source-check/graph-check.md) · [问题来自 Hansen 的讨论 #35](https://github.com/johnnyzhang-eng/gu-derivation/issues/35) · [任务 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34)
 
-本页用现有资料手工试答，保留可单独撤回的依据。编号仅在本页使用。哪些判断可进默认答案仍待讨论。原作蛊真人《蛊真人》，[本库底本 30d1bdc](https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library)。下列文件号均与原题号相同，行号含章题。三题都问方源重生回青茅山后的这一世。
+原作蛊真人《蛊真人》 · [底本 30d1bdc](https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library) · [按章试读和撤回依据](encyclopedia/README.md)
+
+三题都问重生后的这一世。下表是待核的考据稿，每个编号对应一项可单独修改的判断。百科概览和结构化记录从表中读取同一句话。页内短答供读完全表后对照，按章试读只取截止章以内的记录。下引文件号与原题号一致，行号从章题起算。
 
 ## 方正看了榜单才知道哥哥拿头名吗？
 
-**贴榜前他就听到了消息。** 清晨侍卫告诉了他，他当场不信。能确认他没有料到哥哥会夺冠，不能断定这是他第一次听说。见榜 2、榜 3。
+**贴榜前，他已经听到了消息，起初还不信。** 侍卫说了什么、方正心里怎么想、学堂什么时候贴榜，可以分别查证。
 
-- **榜 1**　[卷1 文件20 行58–62](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第20章.txt#L58-L62)。前一问问炼成月光蛊没有，方源肯定。后一问问是不是第一，他的回答带有条件。只读到这里，尚不能拿这段对话确认名次。
-- **榜 2**　[卷1 文件21 行2–6](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L2-L6)、[卷1 文件21 行11–22](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L11-L22)。侍卫转述，方正惊讶。叙述交代了他没料到这个结果。此前可能不知情是推断，此前有无人告知仍未知。
-- **榜 3**　[卷1 文件21 行35–42](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L35-L42)。日出后学堂才贴出榜单，方源列在方正之前。这段没写方正本人看榜。去掉榜 2 就失去这一处贴榜前已听说的证据，榜单名次仍可核对。[事件卡](notice.md)保留待人判断的部分。
+| 判断 | 依据 | 可读到的内容 | 限制 |
+| --- | --- | --- | --- |
+| 榜 1 · 夜访<br>`notice.night` | 叙述 · [卷1 文件20 行34–39](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第20章.txt#L34-L39) | 方源夜里去了学堂，准备领取头名奖励。 | 动身领取不能证明钱已到手。 |
+| 榜 1 · 认人<br>`notice.identity` | 现场 · [卷1 文件20 行49–55](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第20章.txt#L49-L55) | 学堂家老把方源认成了方正，方源当面纠正。 | 家老开头的称赞说给他误认的人听。 |
+| 榜 1 · 两问<br>`notice.reply` | 对话 · [卷1 文件20 行58–63](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第20章.txt#L58-L63) | 方源肯定自己炼成了月光蛊。问到是否第一，他答得有条件，还得看有没有人更早。 | 家老在这段对话里没有明确宣布名次。 |
+| 榜 2 · 传话<br>`notice.heard` | 转述 · [卷1 文件21 行2–3](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L2-L3)、[卷1 文件21 行11–22](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L11-L22) | 次日天还没亮透，方正就听侍卫说哥哥已经领了头名奖励。他起初不信。 | 侍卫转述了领奖经过。这里没有写实际交接。 |
+| 榜 2 · 意外<br>`notice.belief` | 推断 · [卷1 文件21 行6](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L6)、[卷1 文件21 行13](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L13)、`notice.heard` | 方正本以为自己最快，没料到哥哥夺冠。由此推测，他此前可能不知道结果。 | 关于此前知情与否的推断，仍需成员判断。 |
+| 榜 2 · 此前<br>`notice.unknown` | 未证 · [卷1 文件21 行6](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L6)、[卷1 文件21 行11–22](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L11-L22) | 此前有没有人告诉过方正？ | 他的反应不能确定这是第一次听说。 |
+| 榜 2 · 心声<br>`notice.doubt` | 心声 · [卷1 文件21 行23–34](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L23-L34) | 方正心里反复质疑，为什么偏偏是哥哥拿了第一。 | 仅凭这段心声，无法还原是谁告诉他的。 |
+| 榜 3 · 公布<br>`notice.posted` | 叙述 · [卷1 文件21 行35–42](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第21章.txt#L35-L42) | 太阳升高后，学堂才贴出榜单，方源排在方正之前。 | 这段没写方正本人看榜，也没给出具体钟点。 |
+| 榜 3 · 先后<br>`notice.before` | 推断 · `notice.doubt`、`notice.posted` | 贴榜前，方正已经在想哥哥拿头名这件事。 | 这能排出先后，不能确定他何时相信。 |
+| 榜 4 · 领赏<br>`notice.receipt` | 心声 · [卷1 文件23 行50](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L50) | 方源盘点家底时，把头名奖励列为自己拿到的收入。 | 这是方源的回顾。它没有交代由谁发奖，也没有说明方正何时听说。 |
+
+撤回侍卫的转述，仍有方正的心声和其后贴榜的记录。能保留这两件事的先后，不能仅据心声补回传话人。两段写同一场景。另见[头名榜单事件卡与原稿署名](notice.md)。
 
 ## 白豕蛊死了，力气还在吗？能扛野猪就练到顶了吗？
 
-**已练出的力量能留下。能扛起野猪时，方源还觉得能再练。** 死亡是原文用来说明肉体改造效果的假设。方源这只白豕蛊后来合炼消失，另有实录。见豕 1 至豕 4。
+**已经练出的力气会留下。** 能把猪扛起来时，方源自己还觉得能再练。后来停了多久、是否练足、合炼后留下了什么，各有不同依据。
 
-| 依据 | 当时能确认什么 |
-| --- | --- |
-| 豕 1 · [卷1 文件62 行67–69](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第62章.txt#L67-L69) | 黑、白豕蛊逐渐改造身体。即使蛊死，既得力量仍在 |
-| 豕 2 · [卷1 文件71 行23–27](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第71章.txt#L23-L27) | 白豕蛊的增力上限为一猪之力。方源认为能扛还不能说明可以直接角力 |
-| 豕 3 · [卷1 文件79 行7](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第79章.txt#L7)、[卷1 文件79 行38](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第79章.txt#L38) | 方源称三天前已停止增力，后文叙述也确认此时已达一猪之力。不能把达标提前到第 71 节 |
-| 豕 4 · [卷1 文件99 行43–53](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第99章.txt#L43-L53)、[卷1 文件100 行19](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第100章.txt#L19)、[卷1 文件105 行20–21](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第105章.txt#L20-L21) | 白豕蛊与玉皮蛊合炼成白玉蛊。已有力量保留，新蛊能加强防御，却不能继续增力。另见[饲料变化](08-feeding.md) |
-| 豕 5 · [卷1 文件111 行75–77](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第111章.txt#L75-L77)、[卷1 文件120 行6](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第120章.txt#L6) | 白豕已增一猪，再用白豕不会继续增加。黑白可以叠加，后有方源自述两猪之力。没有把第二只白豕记成一次实测 |
-| 豕 6 · [卷2 文件98 行26–33](../../library/data/raw/gu-zhen-ren-main/第2卷：魔子出山/第98章.txt#L26-L33)、[卷2 文件98 行49–51](../../library/data/raw/gu-zhen-ren-main/第2卷：魔子出山/第98章.txt#L49-L51)、[卷2 文件98 行66](../../library/data/raw/gu-zhen-ren-main/第2卷：魔子出山/第98章.txt#L66) | 后来他主动消去一头山猪虚影。不能把“蛊死仍留”说成“永远无法消去”。这里未指明消去的是黑豕还是白豕带来的那一份 |
+| 判断 | 依据 | 可读到的内容 | 限制 |
+| --- | --- | --- | --- |
+| 豕 1 · 增力<br>`boar.body` | 叙述 · [卷1 文件62 行67](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第62章.txt#L67) | 白豕蛊能改造蛊师的身体，从根本上增长气力。 | 没有每次增长多少的定值。 |
+| 豕 1 · 留力<br>`boar.lasting` | 叙述 · [卷1 文件62 行69](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第62章.txt#L69) | 白豕蛊带来的力气一点点积累。即使蛊死了，练出的力量仍留在蛊师身上。 | 这里用死亡作假设，没说方源的蛊已死。 |
+| 豕 1 · 比较<br>`boar.short` | 叙述 · [卷1 文件62 行68](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第62章.txt#L68) | 蛮力天牛蛊一下能添一牛之力，却只能维持五个呼吸。 | 五个呼吸是蛮力天牛蛊的时限。 |
+| 豕 1 · 路线<br>`boar.route` | 叙述 · [卷1 文件64 行30](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第64章.txt#L30) | 白豕蛊可以和玉皮蛊合炼成二转白玉蛊。 | 这里讲的是晋升路线，尚不能据此断定方源已经炼成。 |
+| 豕 1 · 食量<br>`boar.ration` | 叙述 · [卷1 文件64 行69–72](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第64章.txt#L69-L72) | 白豕蛊每五天吃一顿，每顿要一整头成年猪的肉。 | 这里的五天是两顿之间的间隔。 |
+| 豕 1 · 实喂<br>`boar.hunt` | 叙述 · [卷1 文件70 行57–63](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第70章.txt#L57-L63) | 这次白豕蛊吃掉野猪身上绝大部分的肉，方源打算五天后再来猎猪。 | 没称过这头野猪的肉重，下一次行猎也还只是打算。 |
+| 豕 1 · 催动<br>`boar.practice` | 叙述 · [卷1 文件70 行77–85](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第70章.txt#L77-L85) | 白光使力量融入肌肉。方源感到剧痛便停了下来，文中说每天约用一刻钟。 | 一刻钟是每天催动的时长，不能用来给已经练出的力量计时。 |
+| 豕 2 · 上限<br>`boar.cap` | 叙述 · [卷1 文件71 行26](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第71章.txt#L26) | 白豕蛊最多能添一猪之力。 | 知道上限，仍要查当时是否练足。 |
+| 豕 2 · 自评<br>`boar.test` | 自述 · [卷1 文件71 行23](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第71章.txt#L23)、[卷1 文件71 行27](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第71章.txt#L27) | 方源能扛起一头野猪，自己仍觉得可以再练。扛得起和能直接角力有别。 | 只凭扛猪，无法断定已到上限。 |
+| 豕 2 · 喂养<br>`boar.food` | 叙述 · [卷1 文件71 行28](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第71章.txt#L28) | 方源把这次猎得的猪肉喂给了白豕蛊。 | 一次投喂不能说明日常食量。 |
+| 豕 3 · 回忆<br>`boar.recall` | 自述 · [卷1 文件79 行7](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第79章.txt#L7) | 方源回想，三天前起白豕蛊就没再给他添力了。他据此判断自己练足了一猪之力。 | 三天前指故事中的时间，不能倒推三个章节。 |
+| 豕 3 · 印证<br>`boar.confirmed` | 叙述 · [卷1 文件79 行38](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第79章.txt#L38) | 叙述者确认，方源借白豕蛊练到了一猪之力。 | 这一句没有标明从哪一天起停止增力。 |
+| 豕 4 · 合炼<br>`boar.fusion` | 叙述 · [卷1 文件99 行43–53](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第99章.txt#L43-L53) | 方源用玉皮蛊和白豕蛊合炼成二转白玉蛊。 | 这次写的是合炼成功。 |
+| 豕 4 · 留存<br>`boar.retained` | 叙述 · [卷1 文件100 行19](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第100章.txt#L19)、[卷1 文件100 行51](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第100章.txt#L51) | 白豕蛊与玉皮蛊合炼成白玉蛊后，原先练出的力量仍在方源体内。 | 合炼使原蛊消失，这个例子不能单独证明蛊死后的结果。 |
+| 豕 4 · 换食<br>`boar.diet` | 叙述 · [卷1 文件100 行51–53](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第100章.txt#L51-L53) | 合炼后，方源不用再为白豕蛊备猪肉。白玉蛊吃玉石，每二十天八两。 | 旧蛊所添的力气与新蛊要吃什么，各有依据。 |
+| 豕 4 · 能力<br>`boar.defense` | 叙述 · [卷1 文件105 行20–21](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第105章.txt#L20-L21) | 白玉蛊强化了玉皮蛊的防御，却不能像白豕蛊那样继续增力。 | 新蛊的能力与蛊师已练出的力气须分别看。 |
+| 豕 5 · 叠加<br>`boar.stack` | 叙述 · [卷1 文件111 行75–77](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第111章.txt#L75-L77) | 白豕蛊已经添足一猪之力，再换一只白豕蛊也不会多添。黑豕蛊的力量却能与之叠加。 | 文中设想了再用一只白豕蛊的情形，没有记载第二次实测。 |
+| 豕 5 · 实得<br>`boar.pair` | 心声 · [卷1 文件120 行6](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第120章.txt#L6) | 方源自述先用白豕蛊，再用黑豕蛊，共添了两猪之力。 | 两猪之力是增量，另有他原本的力量。 |
+| 豕 5 · 旁证<br>`boar.strength` | 叙述 · [卷1 文件134 行28](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第134章.txt#L28) | 叙述者写到方源有两猪之力。 | 单凭这句话不能确定两只蛊的使用次序。 |
+| 豕 6 · 主动消力<br>`boar.remove` | 叙述 · [卷2 文件98 行26–33](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第2卷：魔子出山/第98章.txt#L26-L33)、[卷2 文件98 行49–51](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第2卷：魔子出山/第98章.txt#L49-L51)、[卷2 文件98 行66](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第2卷：魔子出山/第98章.txt#L66) | 方源后来主动消去了一猪之力。 | 两份猪力中消去了一份，未指明来自哪一种蛊。 |
 
-只读到卷一第 71 节，用豕 1、豕 2 回答。第 79 节才补豕 3。若撤回豕 1，豕 4 仍能证明这次合炼保留力量，却无法独自回答死亡的假设。另见[推动圆石的经过](11-inheritance.md)。
+撤回第 62 节关于蛊死的说明，第 100 节仍能证明这次合炼后旧力留存。撤回第 79 节的自述，叙述者对一猪之力的确认仍在，具体停了几天则失去依据。另见[饲料变化](08-feeding.md)和[推动圆石的经过](11-inheritance.md)。
 
 ## 一块元石买的月兰花瓣能喂多久？
 
-**按方源这笔成交，只喂月光蛊、只用花瓣，够五顿。** 每日早晚各一顿，相当于两天半的用量。五天指保存期限。见花 1 至花 4。
+**这笔买卖的十片花瓣，单喂一只月光蛊够五顿，合两天半的量。** 五天是保存期限。改用搭配喂法，还得另算知心草。
 
-| 依据 | 条件与结果 |
-| --- | --- |
-| 花 1 · [卷1 文件23 行29–31](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L29-L31) | 方源付一块元石，江牙交十片，方源验过。仅记这次成交 |
-| 花 2 · [卷1 文件23 行36](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L36) | 月光蛊每顿两片，每天两顿 |
-| 花 3 · 花 1 与花 2 合算 | 十片除以每顿两片得五顿，再除以每日两顿得两天半用量 |
-| 花 3 补证 · [卷1 文件23 行47](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L47) | 方源在客栈心算，一块买十片，每日用四片。这也是价量依据，来自同一次经历，不能多算一次成交 |
-| 花 4 · [卷1 文件23 行67](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L67) | 无存储手段只能存五天，不能用保质期换算喂食次数 |
-| 花 5 · [卷1 文件39 行53–58](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第39章.txt#L53-L58)、[卷1 文件39 行61–64](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第39章.txt#L61-L64)、[卷1 文件44 行4–8](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第44章.txt#L4-L8) | 若每顿另加一根知心草，只需一片花瓣。凑足十根且花瓣未坏，十片才够十顿。方源当晚赶时间没买，回来时推断草已售完。草价按斤，另见[成本条件](10-expenses.md) |
+| 判断 | 依据 | 可读到的内容 | 限制 |
+| --- | --- | --- | --- |
+| 花 1 · 成交<br>`price.trade` | 现场 · [卷1 文件23 行29–31](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L29-L31) | 方源在江牙这里用一块元石买了十片月兰花瓣，当面验过。 | 只记录这一笔买卖。 |
+| 花 2 · 食量<br>`price.meal` | 叙述 · [卷1 文件23 行36](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L36) | 只用花瓣喂月光蛊，每顿两片，每日早晚各一顿。 | 数量按一只月光蛊计算。 |
+| 花 3 · 心算<br>`price.mental` | 心声 · [卷1 文件23 行47](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L47) | 方源心算，一块元石能买十片花瓣，月光蛊每天用四片。 | 这里记录他的算法，不能再算一笔成交。 |
+| 花 4 · 保存<br>`price.keep` | 叙述 · [卷1 文件23 行67](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L67) | 没有存储手段，月兰花瓣只能存放五天。 | 保存期限不能当成能喂的天数。 |
+| 花 4 · 购量<br>`price.pack` | 叙述 · [卷1 文件23 行67](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L67) | 受保存期限所限，方源每次只买一包月兰花瓣。 | 这是他当时的买法，无法推出每隔几天买一次。 |
+| 花 5 · 叫卖<br>`price.ask` | 现场 · [卷1 文件39 行53](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第39章.txt#L53) | 摊主叫卖知心草，每斤两块元石。 | 叫价不能证明方源买了，也没有给出每斤几根。 |
+| 花 5 · 搭配<br>`price.mix` | 叙述 · [卷1 文件39 行57](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第39章.txt#L57) | 单喂每顿两片。若每顿另加一根知心草，月光蛊吃一片月兰花瓣就饱了。 | 这是搭配喂法，没有记录实际喂了几顿。 |
+| 花 5 · 比价<br>`price.quote` | 叙述 · [卷1 文件39 行58](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第39章.txt#L58) | 比较两种喂法时，文中按十片花瓣一块元石、知心草一斤两块元石计价，说搭配着喂更省钱。 | 从斤到根缺少换算，不能推出每顿实付多少。 |
+| 花 5 · 离摊<br>`price.leave` | 叙述 · [卷1 文件39 行61–64](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第39章.txt#L61-L64) | 方源急着去找另一件东西，当晚经过摊位时没有买知心草。 | 有钱购买与实际买到要分开。 |
+| 花 5 · 回访<br>`price.cart` | 心声 · [卷1 文件44 行2–8](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第44章.txt#L2-L8) | 次日中午，方源见原处只剩空车，推想知心草已经售完。 | 售罄是方源的判断，没有成交数量。 |
+| 花 6 · 购处<br>`price.shop` | 自述 · [卷1 文件69 行43–44](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第69章.txt#L43-L44) | 方源对江鹤说，此前他每次买月兰花瓣都去江牙的店。 | 只说明他自述的购买地点，不能复原某一次交付的数量、价格或验货经过。 |
+| 花 7 · 枯萎<br>`price.wilt` | 叙述 · [卷1 文件128 行37](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第128章.txt#L37) | 月兰花瓣几天内便会枯萎。 | 这一处只给了大致时长。能久存的是参须。 |
+| 花 8 · 远行<br>`price.storage` | 叙述 · [卷1 文件156 行71–72](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第156章.txt#L71-L72) | 方源考虑远行时，月兰花瓣难储、只能保质数天，成了他取舍合炼配方的理由。 | 这段没有给出精确天数。断粮的顾虑针对当时讨论的三种蛊。 |
+| 花 3 · 顿数<br>`price.five` | 换算 · `price.trade` + `price.meal` 或 `price.trade` + `price.mix` 或 `price.mental` + `price.meal` 或 `price.mental` + `price.mix` 或 `price.quote` + `price.meal` 或 `price.quote` + `price.mix` | 按一块元石十片、单喂每顿两片计算，够五顿。 | 十片除以每顿两片。这里只按所列价量换算。 |
+| 花 3 · 日数<br>`price.days` | 换算 · `price.mental` 或 `price.five` + `price.meal` | 按每天四片算，十片相当于两天半的用量。 | 不能据此确定最后一顿的时刻。 |
+| 花 5 · 配食<br>`price.ten` | 换算 · `price.mix` | 若另有十根知心草，十片未变质的花瓣可以搭配着喂十顿。 | 按手头已有十片计算，须另备草料。 |
+| 花 5 · 成本<br>`price.threshold` | 换算 · `price.mix` + `price.quote` 或 `price.mix` + `price.ask` + `price.trade` 或 `price.mix` + `price.ask` + `price.mental` | 按每十片花瓣一块元石、每斤草两块计算，配一根草就少用一片花瓣。每斤恰有二十根时两种喂法同价，超过二十根才省钱。 | 每片值 0.1 块，每根合 2 除以每斤可用根数。假定整斤用完且无损耗。二十根是持平条件，实际根数未知。 |
 
-**撤回一条会怎样？** 只读到第 23 节，先排除花 5。下面两次只是假设某段材料暂时不可用，原始资料保留。
+**试着撤回一条依据。** 只读到卷一第 23 节，撤回花 1，仍可用方源的心算和食量推出五顿。若连心算也撤回，[另一次提到纸包](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L40)无法独自说明价量。五天的保存期限仍有依据。读到第 39 节，比价又能给出十片的价格，却不能补回江牙当时的交付经过。
 
-1. 撤回花 1。概览与按价回答都要删去“按方源这笔成交”。第 47 行仍能支持“按方源心算”的两天半用量，结合花 2 仍得五顿。[卷1 文件23 行40](../../library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第23章.txt#L40)还提到买了一包，但没有价量。
-2. 再撤回花 3 补证。这时本题已列的依据里没有一块元石能买多少片，两处都撤下按价折算的结果。若改问“手上已有十片”，凭题给数量和花 2 仍可算出五顿。花 4 不受影响。放回第 39 节后，还要区分价格说法与江牙这笔成交。
+[喂养记录](08-feeding.md) · [实际支出与成本条件](10-expenses.md) · [复算三题](encyclopedia/README.md)
