@@ -15,7 +15,7 @@ class EvidenceTests(unittest.TestCase):
     def setUpClass(cls):
         cls.notes = build.NOTES.read_text(encoding="utf-8")
         # 固定提交的文件只读一次，仍用真实底本解析每组输入。
-        for name in ("git_file", "index"):
+        for name in ("git_file", "git_blob", "index"):
             cache = patch.object(build, name, lru_cache(None)(getattr(build, name)))
             cache.start()
             cls.addClassCleanup(cache.stop)
@@ -127,6 +127,80 @@ class EvidenceTests(unittest.TestCase):
         rows = self.claims((1, 39), *both)
         self.assertIn("price.quote", rows["price.five"]["parents"])
         self.assertNotIn("price.cart", rows)
+
+    def test_appearance_and_comparison_require_a_subject(self):
+        rows = self.claims((1, 62), lines=["1.62.57-58", "1.62.66-67", "1.62.69", "1.62.73"])
+        self.assertFalse([k for k in rows if k.startswith("boar.")])
+        rows = self.claims((1, 62), lines=["1.62.67"])
+        self.assertEqual(rows["boar.short"]["parents"], ["boar.lasting"])
+        rows = self.claims((1, 71), lines=["1.64.27"])
+        self.assertIn("boar.rank", rows)
+        self.assertNotIn("boar.peer", rows)
+        self.assertIn("boar.next", rows)
+        rows = self.claims((1, 71), lines=["1.64.30"])
+        self.assertFalse({"boar.route", "boar.next"} & rows.keys())
+        self.assertIn("boar.peer", rows)
+
+    def test_five_days_do_not_require_a_purchase(self):
+        rows = self.claims((1, 23))
+        sale = rows["price.trade"]["amounts"]
+        meal = rows["price.meal"]["amounts"]
+        self.assertEqual(sale, dict(quantity=10, unit="片", paid=1, currency="元石", transaction="成交"))
+        self.assertEqual(sale["quantity"] / meal["quantityPerMeal"], rows["price.five"]["amounts"]["meals"])
+        self.assertEqual(meal["quantityPerMeal"] * meal["mealsPerDay"] * 5,
+                         rows["price.fivedays"]["amounts"]["quantityForFiveDays"])
+        rows = self.claims((1, 23), "price.trade", "price.mental", "price.keep")
+        self.assertNotIn("price.five", rows)
+        self.assertEqual(rows["price.fivedays"]["parents"], ["price.meal"])
+        rows = self.claims((1, 23), "price.meal")
+        self.assertEqual(rows["price.fivedays"]["parents"], ["price.mental"])
+        self.assertNotIn("月兰", rows["price.fivedays"]["statement"])
+        rows = self.claims((1, 39), "price.meal", "price.mental")
+        self.assertNotIn("price.fivedays", rows)
+        self.assertNotIn("quantityForFiveDays", rows["price.five"]["amounts"])
+        with self.assertRaisesRegex(ValueError, "量词"):
+            build.build(self.notes.replace("每顿两片，每天两顿", "每顿三片，每天两顿"))
+
+    def test_two_balances(self):
+        rows = self.claims((1, 23))
+        self.assertEqual(rows["price.unsettled"]["verdict"], "未证")
+        self.assertEqual(rows["price.gap"]["refs"], ["1.23.50", "1.23.51-53"])
+        self.assertEqual(rows["price.prorated"]["refs"], ["1.23.47", "1.23.49"])
+        later = self.claims((1, 23), lines=["1.23.43"])["price.restock"]
+        self.assertNotIn("三块", later["statement"] + later["limit"])
+        self.assertNotIn("notice.receipt", self.claims((1, 23), lines=["1.23.50"]))
+        for line, gone, kept in [
+            (43, ["advance", "unsettled"], ["gap", "prorated"]),
+            (47, ["mental", "wine", "rate", "prorated"], ["gap", "period", "five"]),
+            (49, ["period", "prorated"], ["rate", "ledger", "gap"]),
+            (50, ["ledger", "recount", "gap", "unsettled"], ["prorated", "cash"]),
+            (53, ["cash", "gap", "unsettled"], ["prorated", "recount"]),
+            (65, ["restock"], ["gap", "advance", "unsettled"]),
+        ]:
+            with self.subTest(line=line):
+                rows = self.claims((1, 23), lines=[f"1.23.{line}"])
+                self.assertFalse({"price." + key for key in gone} & rows.keys())
+                self.assertTrue({"price." + key for key in kept} <= rows.keys())
+
+    def test_simulation_needs_the_five_day_quantity(self):
+        for commit in (build.READER, build.READER_V2):
+            template = build.git_file(commit, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
+            for key in (None, "price.fivedays", "price.five", "price.trade", "price.meal", "price.keep"):
+                with self.subTest(commit=commit, key=key):
+                    packet = build.build(self.notes, withdrawn=[key] if key else [])
+                    html = preview.render(template, packet)
+                    data = json.loads(html.split(preview.DATA_OPEN)[1].split("</script>")[0])
+                    entry = next(e for e in data["entries"] if e["id"] == "price")
+                    self.assertEqual("simulation" in entry, key in (None, "price.keep"))
+                    if key == "price.fivedays":
+                        self.assertIn("price.five", [c["id"] for c in entry["claims"]])
+                        self.assertNotIn("二十片", json.dumps(entry, ensure_ascii=False))
+
+    def test_review_scope(self):
+        rows = self.extended((6, 12))
+        for key in ["boar.test", "boar.recall", "price.mental", "luck.estimate", "luck.resist"]:
+            self.assertEqual(rows[key]["review_route"], "human", key)
+            self.assertEqual(rows[key]["review"], "pending", key)
 
     def test_shared_lines(self):
         self.assertIn("price.pack", self.claims((1, 23), "price.keep"))

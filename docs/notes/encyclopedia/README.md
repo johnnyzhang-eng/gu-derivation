@@ -67,7 +67,7 @@ python3 docs/notes/encyclopedia/test_build.py
 
 打开生成的副本，点「试读待核词条」。选择卷一文件 21 搜“头名”，在第二份副本里仍能看见方正的疑问和日出后的榜单。仅凭心声，不能再说消息由谁传来。展开「AI 能读到什么」对照判断编号与原文坐标。这里只演示结构化检索，没有调用模型。
 
-HTML 需要本地 Git 中有 [试读页固定提交](https://github.com/johnnyzhang-eng/gu-derivation/commit/5a277c527be25e0fe9696d9c1ceed5601673d43a)。程序替换副本里选中的考据材料，保留其余词条，给副本的检索补上当前可见判断的别名。可用“猪力”“喂养”和底本字形“黒豕蛊”试搜。后者随文件 111 和 120 的对应判断出现，不能提前到文件 110。HTML 包含全部试读材料，按章选择只影响页面展示。给外部程序提供限定范围时，使用带 `--through` 的 JSON。两种导出都需要[固定底本](https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library)。与固定提交不符时先复核差异。生成物不提交。原 PR 的页面、ZIP 和线上静态表不会随之更新。
+HTML 需要本地 Git 中有 [试读页固定提交](https://github.com/johnnyzhang-eng/gu-derivation/commit/5a277c527be25e0fe9696d9c1ceed5601673d43a)。程序替换副本里选中的考据材料，保留其余词条，给副本的检索补上当前可见判断的别名。可用“猪力”“喂养”和底本字形“黒豕蛊”试搜。底本写法“黒豕蛊”在卷一文件 62 的市价和文件 64 的齐名记录中已经出现。撤去这两处，叠加和实得记录到文件 111 和 120 才补上这一写法。HTML 包含全部试读材料，按章选择只影响页面展示。给外部程序提供限定范围时，使用带 `--through` 的 JSON。两种导出都需要[固定底本](https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library)。与固定提交不符时先复核差异。生成物不提交。原 PR 的页面、ZIP 和线上静态表不会随之更新。
 
 ## 怎样补一条判断
 
@@ -144,3 +144,22 @@ python3 docs/notes/encyclopedia/build.py --extended --through 4-347
 ```
 
 最后一例按文件号截止。文件 347 的原题为 348，能查到气囊蛊包装出售。再读一个文件才有本表所引的“胆识蛊是凡蛊”。“三转”属于气囊蛊，不给胆识蛊补转数。
+
+## 五天用量与两笔差额
+
+[三题账目](../three-questions.md#方源点钱时为什么和支出表差了三块)沿用[第 23 节的两本账](../10-expenses.md#第-23-节的两本账)。同一行可以支撑几件事。撤去第 50 行，列账、重算和三块差额一起退出，头名题中的方源自述也退出，点钱仍在。
+
+```sh
+python3 docs/notes/encyclopedia/build.py --through 1-23 --withdraw-lines 1.23.43
+python3 docs/notes/encyclopedia/build.py --through 1-23 --withdraw-lines 1.23.47
+python3 docs/notes/encyclopedia/build.py --through 1-23 --withdraw-lines 1.23.50
+python3 docs/notes/encyclopedia/build.py --through 1-39 --withdraw-lines 1.23.36 --withdraw-lines 1.23.47
+```
+
+- 第 43 行只影响预付款及其能否解释差额的问题。只扣原文列项仍算得 23 块，实点仍是 20 块。三块去向待核。
+- 第 47 行同属花瓣心算和青竹酒日耗。撤后不再给出按此次心算折出的 14.4 块。第 49 行仍记十六天花了 14.5 块。
+- 最后一例在第 39 节仍能按单喂每顿两片换算出五顿。两处日食量均已撤回，不再给出喂五天要二十片的说法。保存期另查第 67 行。
+
+结构化候选用 `amounts` 区分成交量和实付、单喂食量、折算顿数及五日用量。原模板的 `price.five.amounts.quantityForFiveDays` 移至 `price.fivedays.amounts.quantityForFiveDays`，只随日食量依据出现。人审标记沿用原模板的五处判断边界，包括方源当时的估计与回忆。所有记录仍为候选。
+
+两版试读副本都用五日用量作为模拟价的前提。只撤 `price.fivedays`，模拟价退出，已有成交、五顿换算和无存储手段时的保存期限仍能分别核对。
