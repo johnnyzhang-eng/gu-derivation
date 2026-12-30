@@ -19,10 +19,12 @@ TOPICS = {"notice": "榜", "boar": "豕", "price": "花"}
 EXTRA = {"luck": ("运", "12-luck.md"), "soul": ("魂", "07-soul.md")}
 SUPPLEMENT = {"marks": ("痕", "09-marks.md"), "bid": ("价", "10-bid.md")}
 DETAILS = {"notice.identity", "notice.night", "notice.belief", "notice.receipt",
-           "boar.series", "boar.rare", "boar.flight", "boar.fed",
+           "boar.series", "boar.rare", "boar.flight", "boar.fed", "boar.market", "boar.peer", "boar.next",
            "boar.short", "boar.food", "boar.ration", "boar.hunt", "boar.route", "boar.diet",
            "boar.practice", "boar.strength", "price.leave", "price.cart", "price.quote",
            "price.pack", "price.ask", "price.shop", "price.wilt", "price.storage", "price.threshold",
+           "price.advance", "price.wine", "price.period", "price.rate", "price.ledger", "price.recount",
+           "price.cash", "price.restock",
            "luck.reward", "luck.injury", "luck.recipient", "luck.duel", "luck.aid", "luck.twice", "luck.resist",
            "soul.local", "soul.choice", "soul.partial", "soul.estimate", "soul.field", "soul.direct",
            "soul.power", "soul.growth", "soul.thousand", "soul.first", "soul.stones", "soul.ease",
@@ -41,11 +43,13 @@ ALIASES = {
     "boar.look": ["外形", "长相", "形貌", "模样", "长啥样"],
     "boar.rank": ["几转", "转数"], "boar.rare": ["稀有"],
     "boar.body": ["肉体改造"], "boar.cap": ["猪力"], "boar.confirmed": ["猪力"],
+    "boar.market": ["黒豕蛊"], "boar.peer": ["黒豕蛊"],
     "boar.stack": ["黒豕蛊", "猪力"], "boar.pair": ["黒豕蛊", "猪力"],
     "boar.strength": ["猪力"], "boar.ration": ["喂养"], "boar.diet": ["喂养"],
     "price.mix": ["喂养", "配食"], "price.meal": ["喂养"],
     "price.trade": ["价钱"], "price.mental": ["价钱"], "price.quote": ["价钱"],
-    "price.threshold": ["临界点", "成本"],
+    "price.threshold": ["临界点", "成本"], "price.fivedays": ["五日用量", "五天用量"],
+    "price.gap": ["三块差额", "余额"], "price.prorated": ["日耗", "折算差额"],
     "price.wilt": ["保存"], "price.storage": ["保存"],
     "luck.see": ["运道", "察运蛊"], "luck.remaining": ["余量"], "luck.restriction": ["适用范围"],
     "marks.wound": ["互斥", "疗伤"], "marks.closure": ["治疗"], "marks.beast": ["治疗"],
@@ -66,8 +70,22 @@ SPEAKER = {"原文": "所引章题或正文", "现场": "现场经过", "对话"
            "叙述": "叙述者", "自述": "方源", "未证": "证据边界", "推断": "整理者", "换算": "整理者"}
 
 
+# 只转换下列已逐句核对的量词。考据改写后，先核对新句，避免交付旧数字。
+QUANTITIES = {
+    "price.trade": ("一块元石买了十片月兰花瓣", dict(quantity=10, unit="片", paid=1, currency="元石", transaction="成交")),
+    "price.meal": ("每顿两片，每天两顿", dict(mealsPerDay=2, quantityPerMeal=2, unit="片")),
+    "price.five": ("一块元石十片、单喂每顿两片计算，够五顿", dict(meals=5)),
+    "price.fivedays": ("每天四片花瓣计算，喂满五天需要二十片", dict(quantityForFiveDays=20, unit="片")),
+}
+
+
 def git_file(commit, path):
     return subprocess.check_output(["git", "show", f"{commit}:{path}"], cwd=ROOT)
+
+
+def git_blob(commit, path):
+    return subprocess.check_output(["git", "rev-parse", f"{commit}:{path}"],
+                                   cwd=ROOT, text=True).strip()
 
 
 def index():
@@ -93,8 +111,7 @@ def locate(link, chapters, cache, sources):
         raw = (ROOT / "library" / path).read_bytes()
         if sha256(raw).hexdigest() != row["sha256"] or raw != git_file(EDITION, "library/" + path):
             raise ValueError(f"底本有变化 {path}")
-        blob = subprocess.check_output(["git", "rev-parse", EDITION + ":library/" + path],
-                                       cwd=ROOT, text=True).strip()
+        blob = git_blob(EDITION, "library/" + path)
         cache[path] = raw, blob
     raw, blob = cache[path]
     lines = raw.splitlines(keepends=True)
@@ -226,6 +243,8 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
         human = kind in {"推断", "未证", "冲突"} or cid in {
             "boar.remove", "notice.identity", "price.cart", "luck.remaining", "luck.restriction",
             "soul.prior", "soul.supply", "soul.newformula",
+            "boar.test", "boar.recall", "price.mental", "luck.estimate", "luck.resist",
+            "price.ledger", "price.wine",
             "bid.policy", "bid.secret", "bid.exception", "bid.offer", "bid.motive",
             "bid.suspect", "bid.attention", "bid.estimate", "bid.missed", "bid.appeal",
             "bid.winner", "bid.buyer", "bid.unaware", "bid.rebuff", "bid.future",
@@ -245,6 +264,11 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
             if not rank:
                 raise ValueError(f"{note} 的转数须从判断原句中读取")
             claim["rank"] = rank.group(1)
+        if verdict == "支持" and cid in QUANTITIES:
+            phrase, amounts = QUANTITIES[cid]
+            if phrase not in statement:
+                raise ValueError(f"{note} 的量词已变，请复核结构化数值")
+            claim["amounts"] = amounts.copy()
         if verdict == "支持" and cid in ALIASES:
             claim["aliases"] = ALIASES[cid]
         entry["claims"].append(claim)

@@ -87,7 +87,7 @@ V2_LEAD = {
     "boar": ("boar.body", "boar.lasting"),
     "price": ("price.trade", "price.meal", "price.five"),
     "luck": ("luck.see", "luck.estimate", "luck.later"),
-    "soul": ("soul.nourish", "soul.heal", "soul.risk"),
+    "soul": ("soul.nourish", "soul.first", "soul.heal", "soul.risk"),
     "marks": ("marks.wound", "marks.clean", "marks.recovery"),
     "bid": ("bid.slip", "bid.policy", "bid.record"),
 }
@@ -173,8 +173,13 @@ def _replace_entry(entry, incoming, sources, reserved, columns):
         _columns(entry, sources)
     else:
         _narrow_search(entry, supported)
-    if "simulation" in entry and not set(entry["simulation"]["parents"]) <= supported:
-        del entry["simulation"]
+    if "simulation" in entry:
+        # 原示例按五天二十片估价，须同时保留单独拆出的用量判断。
+        parents = entry["simulation"]["parents"]
+        if name == "price" and "price.fivedays" not in parents:
+            parents.append("price.fivedays")
+        if not set(parents) <= supported:
+            del entry["simulation"]
 
 
 def render(template: str, packet: dict) -> str:
