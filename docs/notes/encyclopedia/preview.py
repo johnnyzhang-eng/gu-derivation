@@ -75,7 +75,7 @@ def _narrow_search(entry, supported):
 V2_IDS = {"soul.power": "soul.commandBasis", "bid.motive": "bid.recruitment"}
 # 只保留考据中有对应材料的章内导航。章号从当前所用出处取。
 V2_NAV = {
-    "boar": {"boar.body": "作用", "boar.ration": "喂养", "boar.test": "扛猪",
+    "boar": {"boar.body": "作用", "boar.look": "外形", "boar.ration": "喂养", "boar.test": "扛猪",
              "boar.confirmed": "练足", "boar.fusion": "合炼"},
     "price": {"price.meal": "花瓣", "price.mix": "配餐"},
     "soul": {"soul.local": "就地使用", "soul.purchase": "购入", "soul.stock": "持有",
