@@ -2,7 +2,7 @@
 
 [分工 #9](https://github.com/johnnyzhang-eng/gu-derivation/issues/9) · [逐章差异和行号](editions.csv) · [102 条候选逐条回查](claims.md) · [六处章题 #31](https://github.com/johnnyzhang-eng/gu-derivation/issues/31) · [异文核对 #32](https://github.com/johnnyzhang-eng/gu-derivation/issues/32) · [资料馆](../../../library/README.md)
 
-[两轮盲读与纠错](trial/README.md) · [万军蚁穴规则样例](trial/ant.md) · [图谱排查清单](triage.md) · [24,390 处引用与反例](graph-check.md) · [214 条引文缺口](gaps.md) · [十二类可选任务](../../phase-one/README.md)
+[两轮盲读与纠错](trial/README.md) · [万军蚁穴规则样例](trial/ant.md) · [图谱排查清单](triage.md) · [24,390 处引用与反例](graph-check.md) · [214 条引文缺口](gaps.md) · [581 处未匹配引用的分章回查](segments.md) · [十二类可选任务](../../phase-one/README.md)
 
 ![双向核对、酒虫反例和换段查漏](phase-one.png)
 
