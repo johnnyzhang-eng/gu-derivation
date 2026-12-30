@@ -384,8 +384,8 @@ class EvidenceTests(unittest.TestCase):
         packet = build.select(self.catalog, at, omit, lines)
         self.assertIsNone(packet["answer"])
         self.assertEqual(packet["verified_claims"], [])
-        self.assertEqual(len(packet["entries"]), 10)
-        self.assertEqual(len(packet["note_hashes"]), 8)
+        self.assertEqual(len(packet["entries"]), 11)
+        self.assertEqual(len(packet["note_hashes"]), 9)
         rows = {}
         for e in packet["entries"]:
             for row in e["claims"]:
@@ -727,7 +727,7 @@ class EvidenceTests(unittest.TestCase):
                 return html.split("const Reader = ", 1)[1].split("</script>", 1)[0]
             self.assertEqual(engine(template), engine(page))
             result = data(page)
-            self.assertEqual(len(result["entries"]), len(original["entries"]) + len({"cultivation", "rebirth"} & incoming.keys()))
+            self.assertEqual(len(result["entries"]), len(original["entries"]) + len({"cultivation", "rebirth", "feeding"} & incoming.keys()))
             for old, entry in zip(original["entries"], result["entries"]):
                 if old["id"] not in incoming:
                     self.assertEqual(old, entry)

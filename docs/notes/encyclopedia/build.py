@@ -21,7 +21,8 @@ EXTRA = {"luck": ("运", "12-luck.md"), "soul": ("魂", "07-soul.md")}
 SUPPLEMENT = {"marks": ("痕", "09-marks.md"), "bid": ("价", "10-bid.md"),
               "treasure": ("传", "11-inheritance.md"),
               "cultivation": ("修", "07-essence.md"),
-              "rebirth": ("忆", "12-memory.md")}
+              "rebirth": ("忆", "12-memory.md"),
+              "feeding": ("眠", "08-sleep.md")}
 DETAILS = {"notice.report", "notice.identity", "notice.night", "notice.belief", "notice.receipt",
            "boar.series", "boar.rare", "boar.flight", "boar.fed", "boar.market", "boar.peer", "boar.next",
            "boar.short", "boar.food", "boar.ration", "boar.hunt", "boar.route", "boar.diet",
@@ -37,6 +38,9 @@ DETAILS = {"notice.report", "notice.identity", "notice.night", "notice.belief", 
            "soul.spent", "soul.break", "soul.pack", "soul.newformula"}
 # 以下各篇仅将读者问题的直接回答放进概览，其余保留在逐条证据里。
 SUMMARY = {
+    "feeding": {"feeding.usual", "feeding.rare", "feeding.sleep", "feeding.woken",
+                "feeding.falsealarm", "feeding.which", "feeding.awake", "feeding.empty",
+                "feeding.excuse", "feeding.witness", "feeding.mimic", "feeding.revert"},
     "rebirth": {"rebirth.site", "rebirth.miss", "rebirth.memory", "rebirth.compare", "rebirth.haul",
                 "rebirth.found", "rebirth.lack", "rebirth.picked", "rebirth.all", "rebirth.start",
                 "rebirth.control", "rebirth.arc", "rebirth.gone"},
@@ -50,6 +54,16 @@ SUMMARY = {
 }
 # 别名随判断进入检索，撤回或限章时跟着判断一起移除。
 ALIASES = {
+    "feeding.usual": ["断粮", "饿死"], "feeding.rare": ["自封", "自我封印"],
+    "feeding.silk": ["酒虫结茧", "白色蚕茧"], "feeding.moon": ["灰石"],
+    "feeding.woken": ["唤醒先例"], "feeding.warning": ["误杀"],
+    "feeding.stone": ["石中石"], "feeding.which": ["第五块出蛊"],
+    "feeding.awake": ["唤醒蟾蛊", "轻鸣"], "feeding.named": ["癞土蛤蟆"],
+    "feeding.empty": ["空石", "末石落空"], "feeding.excuse": ["托辞"],
+    "feeding.said": ["开出来的"], "feeding.story": ["第六块开出酒虫"],
+    "feeding.witness": ["店员证词"], "feeding.retell": ["江鹤"],
+    "feeding.mimic": ["模拟封印", "黄金花液"],
+    "feeding.route": ["白虫茧", "蒙汗蝶"], "feeding.revert": ["退化还原"],
     "rebirth.site": ["义天山"], "rebirth.want": ["惊鸿乱斗台", "仙蛊屋"],
     "rebirth.miss": ["地下未见", "义天山", "惊鸿乱斗台"], "rebirth.trigger": ["白凝冰", "砚石老人"],
     "rebirth.unknown": ["方源不知情"], "rebirth.failed": ["提前取台未成"],
@@ -259,6 +273,13 @@ def build(notes, through=None, withdrawn=(), withdrawn_lines=(), extended=False,
     return select(materials(notes, extended, all_notes), through, withdrawn, withdrawn_lines)
 
 
+def feeding_rule(cid):
+    return cid in {"feeding.usual", "feeding.delay", "feeding.rare", "feeding.condition", "feeding.sleep",
+                   "feeding.moon", "feeding.shell", "feeding.silk", "feeding.woken", "feeding.certain",
+                   "feeding.probe", "feeding.gentle", "feeding.weak", "feeding.flower", "feeding.earth",
+                   "feeding.mimic", "feeding.different", "feeding.ability", "feeding.same"}
+
+
 def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
     chapters, rows, sources, hashes, topics = catalog
     if through is not None and through not in chapters:
@@ -286,6 +307,12 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
         # 全书导出也采用最早足以证明此项的一组依据，供试读页向前切章。
         _, refs, parents = min(choices, key=lambda x: x[0])
         human = kind in {"推断", "未证", "冲突", "排除"} or cid in {
+            "feeding.usual", "feeding.delay", "feeding.rare", "feeding.condition", "feeding.sleep", "feeding.woken",
+            "feeding.suspect", "feeding.odds", "feeding.probe", "feeding.gentle", "feeding.rumour",
+            "feeding.which", "feeding.weak", "feeding.named", "feeding.species", "feeding.cost",
+            "feeding.prior", "feeding.excuse", "feeding.possible", "feeding.origin", "feeding.cave",
+            "feeding.shop", "feeding.said", "feeding.story", "feeding.witness", "feeding.retell",
+            "feeding.loss", "feeding.route", "feeding.ability", "feeding.butterfly", "feeding.revert",
             "rebirth.return", "rebirth.pause", "rebirth.site", "rebirth.want", "rebirth.guess",
             "rebirth.trigger", "rebirth.unknown", "rebirth.wait", "rebirth.centre", "rebirth.wing",
             "rebirth.sand", "rebirth.route", "rebirth.before", "rebirth.early", "rebirth.period",
@@ -310,7 +337,11 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
                      condition="、".join(parents) if parents else "限所列原文和当时情境",
                      refs=refs, limit=limit, grade=None if verdict != "支持" else "B" if kind in {"推断", "换算"} else "A",
                      verdict=verdict, parents=parents, review="pending",
-                     life=("义天山一役后回到炼蛊时这一轮，前事按文中回顾区分"
+                     life=("方源前世的经历，由本世叙述追记" if cid in {"feeding.loss", "feeding.rumour"}
+                           else "花酒行者生前至身后的回顾" if cid in {"feeding.butterfly", "feeding.revert"}
+                           else "卷一叙述的条件与举例，未指明特定一世"
+                           if feeding_rule(cid)
+                           else "义天山一役后回到炼蛊时这一轮，前事按文中回顾区分"
                            if entry["id"] == "rebirth" else "方源重生回青茅山后这一世"),
                      revision=1, review_route="human" if human else "independent_agent",
                      review_reason="请未参与者核对判断边界" if human else "核对同版原文和适用条件",
@@ -348,7 +379,7 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--extended", action="store_true", help="三题之外，一并载入察运和魂魄考据")
-    parser.add_argument("--all-notes", action="store_true", help="加载十题，含道痕、树屋竞价、力量传承、真元修为与重生记忆")
+    parser.add_argument("--all-notes", action="store_true", help="加载十一题，含道痕、树屋竞价、力量传承、真元修为、重生记忆与断粮唤醒")
     parser.add_argument("--through", help="截止卷和文件号，例如 1-71")
     parser.add_argument("--withdraw", action="append", default=[], help="临时撤回判断，可重复")
     parser.add_argument("--withdraw-lines", action="append", default=[], metavar="卷.文件.首行[-末行]",

@@ -16,6 +16,7 @@ ALL_NOTES = EXTENDED | {"bid", "marks"}
 WITH_TREASURE = ALL_NOTES | {"treasure"}
 WITH_CULTIVATION = WITH_TREASURE | {"cultivation"}
 WITH_REBIRTH = WITH_CULTIVATION | {"rebirth"}
+WITH_FEEDING = WITH_REBIRTH | {"feeding"}
 TEXT_FIELDS = ("id", "relation", "statement", "kind", "source", "condition",
                "limit", "life", "review_reason")
 
@@ -101,6 +102,7 @@ V2_LEAD = {
     "treasure": ("treasure.kind", "treasure.leave"),
     "cultivation": ("cultivation.quality",),
     "rebirth": ("rebirth.memory",),
+    "feeding": ("feeding.usual", "feeding.rare"),
 }
 
 
@@ -118,6 +120,8 @@ ATTRIBUTES = {
     "bid": ("slip", "highest", "signed", "window", "policy", "secret", "exception", "settlement", "record"),
     "treasure": ("kind", "leave", "block", "got", "slope", "platform", "chamber", "jade"),
     "cultivation": ("quality", "steps", "wall"),
+    "feeding": ("usual", "rare", "condition", "delay", "sleep", "moon", "shell", "silk", "woken",
+                "probe", "gentle", "weak", "flower", "earth", "mimic", "ability"),
     "rebirth": ("memory", "formation", "grade", "tree", "anchor", "need", "power"),
 }
 
@@ -244,11 +248,11 @@ def _columns(entry, sources, attributes):
                 v, f = max((sources[k]["volume"], sources[k]["file"]) for k in row["refs"])
                 links.append([f"{v}-{f}", V2_NAV[name][row["id"]]])
         entry["chapterLinks"] = links
-    if name in {"treasure", "cultivation", "rebirth"}:
+    if name in {"treasure", "cultivation", "rebirth", "feeding"}:
         links = {}
         # 同章有多项时，重生题先用概览对应的判断，避免文件 353 只标出开头的“仍需时间”。
         rows = claims
-        if name == "rebirth":
+        if name in {"rebirth", "feeding"}:
             rows = sorted(claims, key=lambda c: (c["id"] not in lead, c["id"] not in entry["lead"]))
         for row in rows:
             if row["id"] in ids:
@@ -324,8 +328,8 @@ def render(template: str, packet: dict) -> str:
     if not isinstance(entries, list) or not all(isinstance(e, dict) for e in entries):
         raise ValueError("缺少词条列表")
     targets = _ids([e.get("id") for e in entries], "词条")
-    if targets not in (TARGETS, EXTENDED, ALL_NOTES, WITH_TREASURE, WITH_CULTIVATION, WITH_REBIRTH):
-        raise ValueError("只支持三题、五题、七题、八题、九题或十题完整考据")
+    if targets not in (TARGETS, EXTENDED, ALL_NOTES, WITH_TREASURE, WITH_CULTIVATION, WITH_REBIRTH, WITH_FEEDING):
+        raise ValueError("只支持三题、五题、七题、八题、九题、十题或十一题完整考据")
     replacements = {e["id"]: e for e in entries}
     withdrawn = _ids(packet.get("withdrawn"), "临时撤项")
     reserved = {c["id"] for e in data["entries"] if e["id"] not in targets for c in e["claims"]}
@@ -333,12 +337,14 @@ def render(template: str, packet: dict) -> str:
         raise ValueError("不可撤回本次考据以外的判断")
     reserved.update(withdrawn)
     _merge_sources(data["sources"], packet.get("sources"))
-    # 三版样张都没有这两个词条。检索词随各条判断生效，酒虫仍沿用原稿。
+    # 三版样张都没有以下词条。检索词随各条判断生效，酒虫仍沿用原稿。
     for entry in (
         dict(id="cultivation", name="真元与修为", category="07", related=["08"],
              question="真元和蛊师的修为有什么关系？"),
         dict(id="rebirth", name="重生与记忆", category="12", related=["08", "10"],
              question="重生后，记得一件东西在哪里，就能拿到它吗？"),
+        dict(id="feeding", name="断粮与唤醒", category="08", related=["07", "11"],
+             question="蛊虫沉睡，是因为断了粮吗？"),
     ):
         if entry["id"] in targets:
             entry["keywords" if digest == TEMPLATE_SHA256 else "aliases"] = []
@@ -377,10 +383,16 @@ def render(template: str, packet: dict) -> str:
         if after.count(anchor) != 1:
             raise ValueError("无法定位属性版的章节导航")
         after = after.replace(anchor, """})))].filter(date=>{
-    if(e.id!=='rebirth')return true;
+    if(e.id!=='rebirth'&&e.id!=='feeding')return true;
     const at=Math.floor(date/10000)+'-'+date%10000;
     return Reader.list(data,at).some(row=>row.id===e.id);
   }).sort((a,b)=>a-b);""")
+        if "feeding" in targets:
+            # 08 中的喂养专题没有自身的转数。保留其他蛊虫的原标签。
+            rank = "else if(e.category==='蛊虫')$('entryTitle').append"
+            if after.count(rank) != 1:
+                raise ValueError("无法定位属性版的转数标签")
+            after = after.replace(rank, "else if(e.category==='蛊虫'&&e.id!=='feeding')$('entryTitle').append")
     elif digest == TEMPLATE_SHA256:
         anchor = ".map(c=>c.statement)].some(term=>"
         if after.count(anchor) != 1:
@@ -401,6 +413,8 @@ def render(template: str, packet: dict) -> str:
         label = "九题考据"
     if targets == WITH_REBIRTH:
         label = "十题考据"
+    if targets == WITH_FEEDING:
+        label = "十一题考据"
     note = f'<p class="shelf note">{label}试读 · 本地资料预览 · {status}</p>'
     if digest != TEMPLATE_SHA256:
         state = "本次已撤项" if withdrawn or packet.get("withdrawn_lines") else "其余词条沿用试读样张"
