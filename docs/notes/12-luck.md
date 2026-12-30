@@ -10,7 +10,8 @@ Refs #9、#34、#35、#42
 
 | 判断 | 依据 | 可读到的内容 | 限制 |
 | --- | --- | --- | --- |
-| 运 1 · 观察<br>`luck.see` | 现场 · [卷3 文件199 行77–82](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第199章.txt#L77-L82) | 方源在塔顶催动察运蛊。黑楼兰的气运像青色巨柱，太白云生的气运像一片火烧云。 | 他用的是五转凡蛊。这两道气运格外显眼，房屋也挡不住。 |
+| 运 1 · 用途<br>`luck.scout` | 叙述 · [卷3 文件199 行78–80](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第199章.txt#L78-L80) | 察运蛊是用来观察气运的侦察蛊虫。 | 这里写的是五转凡蛊，适用对象还要另查。 |
+| 运 1 · 观察<br>`luck.see` | 现场 · [卷3 文件199 行77–82](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第199章.txt#L77-L82) | 方源在塔顶催动察运蛊，见到许多气运，其中两道格外浑厚。黑楼兰的气运像青色巨柱，太白云生的气运像一片火烧云。 | 他用的是五转凡蛊。这两道气运格外显眼，房屋也挡不住。 |
 | 运 1 · 奖励<br>`luck.reward` | 心声 · [卷3 文件199 行83–85](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第199章.txt#L83-L85) | 方源回想，太白云生每次得到他暗中安排的宙道心得，火云就更鲜亮。他猜成仙的把握也随之增加。 | 他还在摸索运道，没说胜算究竟有几成。 |
 | 运 2 · 预期<br>`luck.estimate` | 心声 · [卷3 文件201 行27–31](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第201章.txt#L27-L31) | 方源再看太白云生，见红运更旺，又记得他前世成功升仙，估计今生也有把握。 | 前世的结果可以解释方源为何看好他，今生的结果尚未揭晓。 |
 | 运 2 · 反噬<br>`luck.injury` | 叙述 · [卷3 文件201 行29–36](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第201章.txt#L29-L36) | 太白云生碎窍引动天地之气，方源继续察看时，察运蛊受创，双眼灼痛，他立即停用。 | 这次反噬发生在升仙引动天地之气的范围内，不能推定每次察运都伤眼。 |
@@ -27,7 +28,7 @@ Refs #9、#34、#35、#42
 | 运 4 · 竞价<br>`luck.restriction` | 心声 · [卷4 文件111 行67–68](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第111章.txt#L67-L68) | 方源退出竞价时想，自己已有察运蛊，凡蛊又对仙人无效。 | 这是他衡量凡道蛊方价值时的判断。 |
 | 运 4 · 适用范围<br>`luck.conflict` | 冲突 · `luck.ascended` + `luck.decrease` + `luck.restriction` 或 `luck.ascended` + `luck.later` + `luck.restriction` 或 `luck.duel` + `luck.later` + `luck.restriction` | 卷三写太白云生成仙后，方源仍能用五转察运蛊看见他的气运。卷四方源却认为察运凡蛊对仙人无效。 | 两处并列，通用规则待核。原文在这两处都没有解释差别。 |
 | 运 4 · 自察<br>`luck.self` | 叙述 · [卷4 文件174 行9–13](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第174章.txt#L9-L13) | 成为仙僵的方源无法用手中的察运凡蛊查看自己，想到可以改看与他连运的三名凡人。 | 这里明确的是他看不了自己这具仙僵之身。 |
-| 运 5 · 逆势<br>`luck.resist` | 叙述 · [卷6 文件12 行33–36](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第12章.txt#L33-L36) | 战后方源运势低迷，事情容易往坏处发展。凭当时的实力，他仍有能力抵抗不利的变化。 | 能抵抗不利变化，仍不保证事事如愿。 |
+| 运 5 · 逆势<br>`luck.resist` | 叙述 · [卷6 文件12 行33–36](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第12章.txt#L33-L36) | 战后方源运势低迷，意味着变化趋势不利。凭当时的实力，他仍有能力抵抗不利的变化。 | 能抵抗不利变化，仍不保证事事如愿。 |
 
 **撤回一条依据会怎样？** 撤去卷三第 206 节第 7 行，仍可读到方源看见红运又少了一小半，不能再引他的归因和余量估计。撤去卷四第 111 节的竞价判断，两处说法的冲突就缺了一边。卷三的成仙和察运经过、卷四第 25 节仙僵方源自察无果的经历仍可分别查证。
 

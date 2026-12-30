@@ -378,14 +378,14 @@ class EvidenceTests(unittest.TestCase):
                     self.assertFalse(any("十八只" in row["statement"] + row["limit"]
                                          for cid, row in rows.items() if cid.startswith("soul.")))
 
-    def seven(self, at, *lines, omit=()):
+    def all_rows(self, at, *lines, omit=()):
         if not hasattr(self, "catalog"):
             self.catalog = build.materials(self.notes, all_notes=True)
         packet = build.select(self.catalog, at, omit, lines)
         self.assertIsNone(packet["answer"])
         self.assertEqual(packet["verified_claims"], [])
-        self.assertEqual(len(packet["entries"]), 7)
-        self.assertEqual(len(packet["note_hashes"]), 5)
+        self.assertEqual(len(packet["entries"]), 8)
+        self.assertEqual(len(packet["note_hashes"]), 6)
         rows = {}
         for e in packet["entries"]:
             for row in e["claims"]:
@@ -404,71 +404,71 @@ class EvidenceTests(unittest.TestCase):
         return rows
 
     def test_healing_stages(self):
-        early = self.seven((4, 68))
+        early = self.all_rows((4, 68))
         self.assertNotIn("marks.clean", early)
         self.assertIn("治疗", early["marks.beast"]["aliases"])
         self.assertIn("治疗", early["marks.closure"]["aliases"])
-        rows = self.seven((4, 69), "4.69.7")
+        rows = self.all_rows((4, 69), "4.69.7")
         self.assertNotIn("marks.clean", rows)
         self.assertTrue({"marks.return", "marks.partial", "marks.recovery"} <= rows.keys())
-        rows = self.seven((4, 69), "4.69.20")
+        rows = self.all_rows((4, 69), "4.69.20")
         self.assertIn("marks.clean", rows)
         self.assertNotIn("marks.recovery", rows)
-        rows = self.seven((4, 72), "4.72.44")
+        rows = self.all_rows((4, 72), "4.72.44")
         self.assertNotIn("marks.organs", rows)
         self.assertIn("marks.bed", rows)
         self.assertIn("marks.progress", rows)
-        self.assertNotIn("marks.progress", self.seven((4, 72), "4.72.38"))
+        self.assertNotIn("marks.progress", self.all_rows((4, 72), "4.72.38"))
 
     def test_healing_examples(self):
-        self.assertNotIn("marks.scope", self.seven((5, 119)))
-        rows = self.seven((5, 120), "5.120.57")
+        self.assertNotIn("marks.scope", self.all_rows((5, 119)))
+        rows = self.all_rows((5, 120), "5.120.57")
         self.assertTrue({"marks.ice", "marks.scope"}.isdisjoint(rows))
         self.assertTrue({"marks.mortal", "marks.heart", "marks.remain"} <= rows.keys())
-        rows = self.seven((6, 174), "6.174.77")
+        rows = self.all_rows((6, 174), "6.174.77")
         self.assertNotIn("marks.environment", rows)
         self.assertIn("marks.counter", rows)
-        self.assertIn("marks.blood", self.seven((6, 366)))
+        self.assertIn("marks.blood", self.all_rows((6, 366)))
 
     def test_bidding(self):
-        rows = self.seven((1, 111), "1.111.47")
+        rows = self.all_rows((1, 111), "1.111.47")
         self.assertNotIn("bid.difference", rows)
         self.assertTrue({"bid.estimate", "bid.exception", "bid.secret"} <= rows.keys())
         self.assertNotIn("bid.record", rows)
-        rows = self.seven((1, 113), "1.113.52")
+        rows = self.all_rows((1, 113), "1.113.52")
         self.assertNotIn("bid.motive", rows)
         self.assertTrue({"bid.offer", "bid.missed", "bid.record", "bid.gap"} <= rows.keys())
-        rows = self.seven((1, 113), "1.113.51")
+        rows = self.all_rows((1, 113), "1.113.51")
         self.assertEqual(rows["bid.bought"]["refs"], ["1.113.50"])
-        rows = self.seven((1, 113), "1.113.47-48", "1.113.51")
+        rows = self.all_rows((1, 113), "1.113.47-48", "1.113.51")
         self.assertNotIn("bid.record", rows)
         self.assertTrue({"bid.read", "bid.offer", "bid.talent", "bid.bought"} <= rows.keys())
-        self.assertNotIn("bid.bought", self.seven((1, 113), "1.113.51", "1.113.50"))
-        self.assertNotIn("bid.gap", self.seven((1, 113), omit=["bid.record"]))
+        self.assertNotIn("bid.bought", self.all_rows((1, 113), "1.113.51", "1.113.50"))
+        self.assertNotIn("bid.gap", self.all_rows((1, 113), omit=["bid.record"]))
 
     def test_wine_purchase_and_use(self):
-        self.assertNotIn("bid.fusion", self.seven((1, 120)))
-        rows = self.seven((1, 121), "1.121.68")
+        self.assertNotIn("bid.fusion", self.all_rows((1, 120)))
+        rows = self.all_rows((1, 121), "1.121.68")
         self.assertTrue({"bid.fusion", "bid.brew", "bid.reward"} <= rows.keys())
         self.assertNotIn("bid.expense", rows)
-        rows = self.seven((1, 121), "1.121.69")
+        rows = self.all_rows((1, 121), "1.121.69")
         self.assertNotIn("bid.reward", rows)
         self.assertEqual(rows["bid.balance"]["refs"], ["1.121.68", "1.121.70"])
-        self.assertNotIn("bid.balance", self.seven((1, 121), "1.121.68-69"))
-        self.assertNotIn("bid.balance", self.seven((1, 121), "1.121.70"))
-        rows = self.seven((1, 120))
+        self.assertNotIn("bid.balance", self.all_rows((1, 121), "1.121.68-69"))
+        self.assertNotIn("bid.balance", self.all_rows((1, 121), "1.121.70"))
+        rows = self.all_rows((1, 120))
         self.assertIn("bid.order", rows)
         self.assertNotIn("bid.reward", rows)
-        rows = self.seven((1, 121), "1.120.59")
+        rows = self.all_rows((1, 121), "1.120.59")
         self.assertNotIn("bid.order", rows)
         self.assertTrue({"bid.reward", "bid.balance"} <= rows.keys())
-        rows = self.seven((1, 124), "1.123.66")
+        rows = self.all_rows((1, 124), "1.123.66")
         self.assertNotIn("bid.unavailable", rows)
         self.assertTrue({"bid.refusal", "bid.appeal", "bid.fusion", "bid.buyer"} <= rows.keys())
-        rows = self.seven((1, 147), "1.147.85")
+        rows = self.all_rows((1, 147), "1.147.85")
         self.assertTrue({"bid.supplied", "bid.need", "bid.identity", "bid.purpose"}.isdisjoint(rows))
         self.assertIn("bid.rebuff", rows)
-        self.assertIn("bid.supplied", self.seven((1, 147), "1.147.88"))
+        self.assertIn("bid.supplied", self.all_rows((1, 147), "1.147.88"))
 
     def test_draft_edit(self):
         template = build.git_file(build.READER, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
@@ -482,6 +482,73 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(edited["name"], "头名奖励")
         self.assertNotIn("放榜", edited["keywords"])
         self.assertEqual(edited["keywords"], notice(self.notes, ["notice.posted"])["keywords"])
+
+    def test_inheritance_reading_order(self):
+        def chapter(f):
+            return {i.split(".")[1] for i in self.all_rows((1, f)) if i.startswith("treasure.")}
+        self.assertEqual(chapter(59), set())
+        self.assertEqual(chapter(60), {"kind", "leave", "powder"})
+        self.assertEqual(chapter(61) - chapter(60), {"block", "collapse", "tools"})
+        self.assertEqual(chapter(62), chapter(61))
+        self.assertEqual(chapter(63) - chapter(62), {"purpose", "soil", "light", "got"})
+        self.assertEqual(chapter(64) - chapter(63), {"held", "infer"})
+        self.assertEqual(chapter(70) - chapter(69), {"use", "refining"})
+        self.assertEqual(chapter(71) - chapter(70), {"fail", "weight"})
+        self.assertEqual(chapter(78), chapter(71))
+        self.assertTrue({"prior", "roll", "fifty", "pass", "door"} <= chapter(79) - chapter(78))
+
+    def test_inheritance_recollection_and_observation(self):
+        rows = self.all_rows((1, 79))
+        for key in ("collapse", "purpose", "infer", "weight", "prior", "risk", "threshold",
+                    "refining", "strength"):
+            self.assertEqual(rows["treasure." + key]["review_route"], "human")
+        self.assertEqual(rows["treasure.weight"]["source"], "当事人")
+        self.assertEqual(rows["treasure.prior"]["source"], "方源")
+        self.assertEqual(rows["treasure.threshold"]["verdict"], "未证")
+        self.assertEqual(rows["treasure.refining"]["verdict"], "未证")
+        for ref, gone, kept in [
+            ("1.63.46", {"light"}, {"got", "held", "use"}),
+            ("1.63.92", {"got", "refining"}, {"held", "infer", "use"}),
+            ("1.71.39", {"fail"}, {"weight", "prior", "roll"}),
+            ("1.71.40", {"weight"}, {"fail", "prior"}),
+            ("1.79.7", {"threshold"}, {"prior", "roll", "fifty", "pass"}),
+            ("1.79.12", {"prior", "threshold"}, {"roll", "fifty", "pass"}),
+            ("1.79.22", {"fifty"}, {"platform", "pass", "chamber"}),
+            ("1.79.23", {"fifty", "platform"}, {"pass", "chamber"}),
+            ("1.79.24", {"pass", "chamber"}, {"platform", "fifty", "door"}),
+            ("1.79.32", {"refined", "order"}, {"jade", "door"}),
+            ("1.79.46", {"order"}, {"door", "strength", "refined"}),
+            ("1.79.47", {"door", "strength"}, {"refined", "order", "pass"}),
+        ]:
+            with self.subTest(ref=ref):
+                active = self.all_rows((1, 79), ref)
+                for key in gone:
+                    self.assertNotIn("treasure." + key, active)
+                for key in kept:
+                    self.assertIn("treasure." + key, active)
+
+    def test_rock_location_and_later_account(self):
+        key = "treasure.block"
+        self.assertNotIn(key, self.all_rows((1, 62), "1.61.67"))
+        self.assertEqual(self.all_rows((1, 63), "1.61.67")[key]["refs"], ["1.63.43", "1.63.51"])
+        self.assertNotIn(key, self.all_rows((1, 70), "1.61.67", "1.63.43"))
+        self.assertEqual(self.all_rows((1, 71), "1.61.67", "1.63.43")[key]["refs"], ["1.71.34-36"])
+        self.assertNotIn("treasure.flowers", self.all_rows((1, 80)))
+        rows = self.all_rows((1, 81), "1.63.92")
+        self.assertIn("treasure.flowers", rows)
+        self.assertNotIn("treasure.got", rows)
+        self.assertNotIn("treasure.refining", rows)
+
+    def test_separate_stone_and_door(self):
+        rows = self.all_rows((1, 79), omit=["treasure.platform", "treasure.refined"])
+        self.assertNotIn("treasure.fifty", rows)
+        self.assertNotIn("treasure.order", rows)
+        self.assertIn("treasure.pass", rows)
+        self.assertIn("treasure.jade", rows)
+        self.assertIn("treasure.door", rows)
+        self.assertIn("treasure.strength", rows)
+        self.assertNotIn("boar.fusion", rows)
+        self.assertIn("boar.fusion", self.all_rows((1, 99)))
 
     def test_bad_notes(self):
         for old, new in (("第23章.txt#L29-L31)", "第23章.txt#L29-L32)"),
