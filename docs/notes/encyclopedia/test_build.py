@@ -327,6 +327,58 @@ class EvidenceTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, f"第 {line} 行"):
                     build.build(self.notes.replace(old, new))
 
+    def test_columns(self):
+        if subprocess.run(["git", "cat-file", "-e", build.READER_V2], cwd=build.ROOT).returncode:
+            self.skipTest("本地没有栏目版提交")
+        template = build.git_file(build.READER_V2, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
+
+        def data(html):
+            return json.loads(html.split(preview.DATA_OPEN)[1].split("</script>")[0])
+
+        original = data(template)
+        for args in ({}, {"extended": True}, {"all_notes": True},
+                     {"all_notes": True, "withdrawn": ["price.trade", "notice.posted", "soul.power"]},
+                     {"all_notes": True, "withdrawn_lines": ["1.121.69", "1.23.30"]},
+                     {"all_notes": True, "withdrawn": ["price.keep", "boar.ration"]}):
+            packet = build.build(self.notes, **args)
+            incoming = {e["id"]: e for e in packet["entries"]}
+            page = preview.render(template, packet)
+            def engine(html):
+                return html.split("const Reader = ", 1)[1].split("</script>", 1)[0]
+            self.assertEqual(engine(template), engine(page))
+            result = data(page)
+            self.assertEqual(len(result["entries"]), len(original["entries"]))
+            for old, entry in zip(original["entries"], result["entries"]):
+                if old["id"] not in incoming:
+                    self.assertEqual(old, entry)
+                    continue
+                notes = incoming[old["id"]]["claims"]
+                self.assertEqual([c["noteId"] for c in entry["claims"]], [c["id"] for c in notes])
+                for row, source in zip(entry["claims"], notes):
+                    self.assertNotIn("note", row)
+                    self.assertEqual(row["notePath"], source["note"])
+                    self.assertEqual(row["refs"], source["refs"])
+                    self.assertEqual(row["statement"], source["statement"])
+                ids = {c["id"] for c in entry["claims"] if c["verdict"] == "支持"}
+                self.assertEqual(ids, set(entry["lead"] + entry["details"]))
+                self.assertFalse({"soul.power", "bid.motive"} & ids)
+                self.assertTrue(all(a["claim"] in ids for a in entry["aliases"]))
+                words = {t for a in entry["aliases"] for t in a["terms"]}
+                if old["id"] == "boar":
+                    self.assertNotIn(["1-63", "外形"], entry["chapterLinks"])
+                    self.assertEqual(["1-64", "喂养"] in entry["chapterLinks"], "boar.ration" in ids)
+                    self.assertEqual("口粮" in words, "boar.ration" in ids)
+                if old["id"] == "price":
+                    self.assertEqual("保质期" in words, "price.keep" in ids)
+                if old["id"] == "soul":
+                    self.assertEqual(entry["category"], "07")
+                if old["id"] == "price" and "price.trade" not in ids:
+                    self.assertNotIn("simulation", entry)
+            self.assertEqual(set(result["sources"]), {k for e in result["entries"]
+                             for c in e["claims"] for k in c["refs"]})
+        with self.assertRaises(ValueError):
+            preview.render(template + " ", self.full)
+
     def test_preview(self):
         if subprocess.run(["git", "cat-file", "-e", build.READER], cwd=build.ROOT).returncode:
             self.skipTest("本地没有试读页提交")

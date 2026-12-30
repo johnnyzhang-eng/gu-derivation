@@ -97,3 +97,23 @@ python3 docs/notes/encyclopedia/build.py --all-notes --through 1-123 --withdraw-
 | 卷一 123 行 66 | 第 121 节实际合炼与第 123 节当面拒售 | 青书登门时方源已拿不出原蛊的明说 |
 
 卷五 76 的自身道痕和 120 的伤口残痕要分别看。卷一 111 的调货提议与 147 的既往购买也各自保留，能否对应同一只酒虫仍待查。打开争议栏可以逐条复读。若指定的概览项全部退出，原试读模板会在概览显示其余仍有依据的候选。试读页只用这份材料预览，默认已核答复仍为空。
+
+## 在栏目版里查同一批考据
+
+[栏目版模板 7052cd6](https://github.com/johnnyzhang-eng/gu-derivation/commit/7052cd609565f2a8e8de169206323b85ba4b71b3) 与上面的试读页格式名相同，但检索词和出处字段的用法不同。用本地已有的固定提交生成另一份 HTML。加上 `--extended` 载入五题，加上 `--all-notes` 载入七题。原来的 `--html` 仍使用先前的模板。
+
+```sh
+python3 docs/notes/encyclopedia/build.py --all-notes --html-v2 > /tmp/gu-columns.html
+python3 docs/notes/encyclopedia/build.py --all-notes --html-v2 --withdraw price.trade > /tmp/gu-columns-no-sale.html
+```
+
+打开副本，启用待核试读。卷一 23 搜“月兰花瓣”，第二份里应能根据心算和食量折算五顿，模拟购买栏随成交退出。切到卷一 63 搜“花酒”，两份都可查到取蛊。按章限制机器输入仍用 `--through` 导出 JSON。
+
+每份副本只替换本次载入的词条。选七题即用七题考据判断，其他九个词条和检索引擎保持原样。副本里的按章跳转只列本批有出处的项目。口粮随食量判断出现，保质期随保存判断出现。所选词条中仅在模板里出现的材料（如白豕蛊的外形、转数）不会自动补入考据表。魂魄与修炼归入修炼体系，避免将整个修炼问题列为一只待查转数的蛊虫。
+
+栏目版里 `note` 用于底本校记。来自考据表的记录用 `notePath` 保留笔记位置，用 `noteId` 回查和撤项。以下两项与模板已有编号含义不同，限本副本换用独立编号。原考据和原模板均不改号。
+
+| 考据编号 | 栏目副本编号 | 考据内容 | 模板原编号所指 |
+| --- | --- | --- | --- |
+| `soul.power` | `soul.commandBasis` | 魂魄底蕴对驭兽的影响 | 胆识蛊壮魂 |
+| `bid.motive` | `bid.recruitment` | 招揽正合方源心意 | 有意让部分报价落空 |

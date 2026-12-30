@@ -5,8 +5,9 @@ import json
 import re
 
 
-# 只适配 5a277c5 的 gu-reader.html。页面脚本、结构和数据格式一起核对。
+# 两版 gu-reader.html 的格式名相同，按已复核的页面字节区分。
 TEMPLATE_SHA256 = "127d66b94d2f9dfa394e7e96033e525c510c95cbddd59a1d9100e6fc1942284c"
+V2_SHA256 = "56b96be49b6f51d28aa68705d9293d5ba4d1d276a2b648c99a52e814af8bc27d"
 TARGETS = {"boar", "notice", "price"}
 EXTENDED = TARGETS | {"soul", "luck"}
 DATA_OPEN = '<script type="application/json" id="source-data">'
@@ -70,7 +71,76 @@ def _narrow_search(entry, supported):
                          or (k == "肉体改造" and "boar.body" in supported)]
 
 
-def _replace_entry(entry, incoming, sources, reserved):
+# 栏目版的这两个编号已用于胆识蛊壮魂、故意落价，不能改作别义。
+V2_IDS = {"soul.power": "soul.commandBasis", "bid.motive": "bid.recruitment"}
+# 只保留考据中有对应材料的章内导航。章号从当前所用出处取。
+V2_NAV = {
+    "boar": {"boar.body": "作用", "boar.ration": "喂养", "boar.test": "扛猪",
+             "boar.confirmed": "练足", "boar.fusion": "合炼"},
+    "price": {"price.meal": "花瓣", "price.mix": "配餐"},
+    "soul": {"soul.local": "就地使用", "soul.purchase": "购入", "soul.stock": "持有",
+             "soul.used": "使用", "soul.change": "携带"},
+}
+V2_LEAD = {
+    "notice": ("notice.heard", "notice.doubt", "notice.posted"),
+    "boar": ("boar.body", "boar.lasting"),
+    "price": ("price.trade", "price.meal", "price.five"),
+    "luck": ("luck.see", "luck.estimate", "luck.later"),
+    "soul": ("soul.heal", "soul.risk"),
+    "marks": ("marks.wound", "marks.clean", "marks.recovery"),
+    "bid": ("bid.slip", "bid.policy", "bid.record"),
+}
+
+
+def _columns(entry, sources):
+    """只投影考据表的判断。其余词条和检索引擎不改。"""
+    def mapped(cid):
+        return V2_IDS.get(cid, cid)
+
+    # 只继承含义相同的别名。治疗与兼修各有独立依据，按表内判断入场。
+    terms = {a["claim"]: a["terms"] for a in entry["aliases"]}
+    rename = {"boar.ration": "boar.feed", "price.mental": "price.calc", "price.quote": "price.compare"}
+    claims = []
+    aliases = []
+    for item in entry["claims"]:
+        cid = item["id"]
+        row = dict(item, id=mapped(cid), noteId=cid)
+        # 栏目版 note 专指底本校记对象，考据表路径另存。
+        row["notePath"] = row.pop("note")
+        row["parents"] = [mapped(k) for k in item["parents"]]
+        if row["parents"]:
+            row["condition"] = "、".join(row["parents"])
+        claims.append(row)
+        if row["verdict"] == "支持":
+            inherited = terms.get(rename.get(cid, row["id"]), [])
+            if cid in {"marks.wound", "marks.environment"}:
+                inherited = [t for t in inherited if t not in {"治疗", "兼修"}]
+            words = list(dict.fromkeys(row.get("aliases", []) + inherited))
+            if words:
+                aliases.append(dict(claim=row["id"], terms=words))
+    _ids([c["id"] for c in claims], "栏目版判断")
+    ids = [c["id"] for c in claims if c["verdict"] == "支持"]
+    name = entry["id"]
+    lead = [k for k in V2_LEAD[name] if k in ids] or ids[:1]
+    if name in V2_NAV:
+        links = []
+        for row in claims:
+            if row["id"] in ids and row["id"] in V2_NAV[name]:
+                v, f = max((sources[k]["volume"], sources[k]["file"]) for k in row["refs"])
+                links.append([f"{v}-{f}", V2_NAV[name][row["id"]]])
+        entry["chapterLinks"] = links
+    # 按章突出的判断仍在详情中。原页会在进入概览时自动从详情中去重。
+    entry.update(claims=claims, aliases=aliases, lead=lead,
+                 spotlight=[mapped(k) for k in entry["lead"]],
+                 details=[k for k in ids if k not in lead], more=[])
+    if name == "soul":
+        entry.update(name="魂魄与修炼", category="07", related=["08", "10"],
+                     question="怎样区分疗伤、壮魂和凝练？")
+    if name == "marks":
+        entry["questionNeeds"] = "marks.environment"
+
+
+def _replace_entry(entry, incoming, sources, reserved, columns):
     name = entry["id"]
     claims = incoming.get("claims")
     if not isinstance(claims, list):
@@ -98,15 +168,20 @@ def _replace_entry(entry, incoming, sources, reserved):
     if not _ids(incoming.get("lead"), name) <= supported:
         raise ValueError(f"概览引用了无支持的判断 {name}")
     entry.update(claims=claims, lead=incoming["lead"])
-    _narrow_search(entry, supported)
+    if columns:
+        _columns(entry, sources)
+    else:
+        _narrow_search(entry, supported)
     if "simulation" in entry and not set(entry["simulation"]["parents"]) <= supported:
         del entry["simulation"]
 
 
 def render(template: str, packet: dict) -> str:
     """返回独立的 HTML 字符串，不修改模板、调用方的数据或文件。"""
-    if not isinstance(template, str) or sha256(template.encode()).hexdigest() != TEMPLATE_SHA256:
-        raise ValueError("试读页模板与 5a277c5 不符")
+    digest = sha256(template.encode()).hexdigest() if isinstance(template, str) else None
+    if digest not in (TEMPLATE_SHA256, V2_SHA256):
+        raise ValueError("试读页模板与已核版本不符")
+    columns = digest == V2_SHA256
     before, _, rest = template.partition(DATA_OPEN)
     raw, _, after = rest.partition("</script>")
     data = json.loads(raw)
@@ -130,21 +205,34 @@ def render(template: str, packet: dict) -> str:
     _merge_sources(data["sources"], packet.get("sources"))
     for entry in data["entries"]:
         if entry["id"] in replacements:
-            _replace_entry(entry, replacements[entry["id"]], packet["sources"], reserved)
+            _replace_entry(entry, replacements[entry["id"]], packet["sources"], reserved, columns)
     used = {k for e in data["entries"] for c in e["claims"] for k in c["refs"]}
     data["sources"] = {k: s for k, s in data["sources"].items() if k in used}
 
     # 顶部只显示状态，撤回的编号与内容可能涉及读者尚未看到的章节。
     # 仅从已过章节和父项过滤的可用判断中补检索词，旧页面文件保持不变。
-    anchor = ".map(c=>c.statement)].some(term=>"
-    if after.count(anchor) != 1:
-        raise ValueError("无法定位试读页的候选检索")
-    after = after.replace(anchor, ".flatMap(c=>[c.statement,...(c.aliases||[])])].some(term=>")
+    if columns:
+        # 栏目页原有跳转为静态表。副本只为已替换的词条使用当前导航。
+        for anchor, replacement in (
+            ("const next={boar:", "const next=data.entries.find(row=>row.id===e.id).chapterLinks??{boar:"),
+            ("if(next){", "if(next?.length){"),
+        ):
+            if after.count(anchor) != 1:
+                raise ValueError("无法定位试读页的章节导航")
+            after = after.replace(anchor, replacement)
+    else:
+        anchor = ".map(c=>c.statement)].some(term=>"
+        if after.count(anchor) != 1:
+            raise ValueError("无法定位试读页的候选检索")
+        after = after.replace(anchor, ".flatMap(c=>[c.statement,...(c.aliases||[])])].some(term=>")
     status = "临时撤项仅在本副本生效" if withdrawn or packet.get("withdrawn_lines") else "原题保留，未撤项"
     label = "三题考据与察运、魂魄" if targets == EXTENDED else "三题考据"
     if targets == ALL_NOTES:
         label = "七题考据"
     note = f'<p class="shelf note">{label}试读 · 本地资料预览 · {status}</p>'
+    if columns:
+        state = "本次已撤项" if withdrawn or packet.get("withdrawn_lines") else "其余词条沿用试读样张"
+        note = f'<p style="text-align:center;font-size:14px">{label} · 本地副本 · {state}</p>'
     before = before.replace("</header>", "</header>\n" + note)
     # HTML 解析器先于 JSON 解析器运行，须防止材料中的 </script> 提前结束数据块。
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
