@@ -1,4 +1,4 @@
-"""从三题的 Markdown 表生成限章候选。只读固定底本，不请求模型或网络。"""
+"""从考据表生成限章候选。只读固定底本，不请求模型或网络。"""
 
 import argparse
 import csv
@@ -15,10 +15,14 @@ EDITION = "30d1bdc087c14e40a91e89be39f7a37f7f65daa9"
 READER = "5a277c527be25e0fe9696d9c1ceed5601673d43a"
 BASE = f"https://github.com/johnnyzhang-eng/gu-derivation/blob/{EDITION}/library/"
 TOPICS = {"notice": "榜", "boar": "豕", "price": "花"}
+EXTRA = {"luck": ("运", "12-luck.md"), "soul": ("魂", "07-soul.md")}
 DETAILS = {"notice.identity", "notice.night", "notice.belief", "notice.receipt",
            "boar.short", "boar.food", "boar.ration", "boar.hunt", "boar.route", "boar.diet",
            "boar.practice", "boar.strength", "price.leave", "price.cart", "price.quote",
-           "price.pack", "price.ask", "price.shop", "price.wilt", "price.storage", "price.threshold"}
+           "price.pack", "price.ask", "price.shop", "price.wilt", "price.storage", "price.threshold",
+           "luck.reward", "luck.injury", "luck.recipient", "luck.duel", "luck.aid", "luck.twice", "luck.resist",
+           "soul.local", "soul.choice", "soul.partial", "soul.estimate", "soul.field", "soul.direct",
+           "soul.power", "soul.growth", "soul.thousand", "soul.change"}
 # 别名随判断进入检索，撤回或限章时跟着判断一起移除。
 ALIASES = {
     "notice.posted": ["放榜", "榜单"], "notice.heard": ["第一名"],
@@ -28,8 +32,12 @@ ALIASES = {
     "price.mix": ["喂养", "配食"], "price.meal": ["喂养"],
     "price.trade": ["价钱"], "price.mental": ["价钱"], "price.quote": ["价钱"],
     "price.threshold": ["临界点", "成本"],
+    "price.wilt": ["保存"], "price.storage": ["保存"],
+    "luck.see": ["运道", "察运蛊"], "luck.remaining": ["余量"], "luck.restriction": ["适用范围"],
+    "soul.heal": ["壮魂"], "soul.risk": ["凝练"], "soul.command": ["驭狼"],
+    "soul.refine": ["炼魂"], "soul.pending": ["千人级狼人魂"], "soul.change": ["气囊蛊"],
 }
-SPEAKER = {"现场": "现场经过", "对话": "当事人对话", "转述": "侍卫", "心声": "当事人",
+SPEAKER = {"现场": "现场经过", "对话": "当事人对话", "转述": "侍卫", "心声": "当事人", "冲突": "证据边界",
            "叙述": "叙述者", "自述": "方源", "未证": "证据边界", "推断": "整理者", "换算": "整理者"}
 
 
@@ -74,7 +82,7 @@ def locate(link, chapters, cache, sources):
     return key
 
 
-def parse(notes, chapters):
+def parse(notes, chapters, topics=TOPICS, filename="three-questions.md"):
     """每行是一个判断。父项必须已出现。依次尝试可选依据，不能只取半条路径。"""
     sources, cache, rows = {}, {}, {}
     for number, line in enumerate(notes.splitlines(), 1):
@@ -93,7 +101,7 @@ def parse(notes, chapters):
             cid = token.strip("`")
             topic, name = cid.split(".")
             kind, items = evidence.split(" · ", 1)
-            if (topic not in TOPICS or not title.startswith(TOPICS[topic] + " ")
+            if (topic not in topics or not title.startswith(topics[topic] + " ")
                     or not re.fullmatch("[a-z]+", name) or token != f"`{cid}`" or cid in rows
                     or kind not in SPEAKER or not statement or not limit):
                 raise ValueError("判断编号、类型或内容有误")
@@ -109,11 +117,11 @@ def parse(notes, chapters):
                     else:
                         refs.append(locate(item, chapters, cache, sources))
                 paths.append((refs, parents))
-            rows[cid] = (number, title, kind, paths, statement, limit)
+            rows[cid] = (f"docs/notes/{filename}#L{number}", title, kind, paths, statement, limit)
         except (ValueError, KeyError) as exc:
-            raise ValueError(f"three-questions.md 第 {number} 行有误，{exc}") from exc
-    if set(k.split(".")[0] for k in rows) != set(TOPICS):
-        raise ValueError("缺少整组考据")
+            raise ValueError(f"{filename} 第 {number} 行有误，{exc}") from exc
+    if set(k.split(".")[0] for k in rows) != set(topics):
+        raise ValueError(f"{filename} 缺少整组考据")
     return rows, sources
 
 
@@ -133,24 +141,34 @@ def excluded_refs(ranges, chapters, sources):
                 if (row["volume"], row["file"]) == (v, f)
                 and row["first"] <= b and a <= row["last"]}
         if not hits:
-            raise ValueError(f"三题没有引用这段原文 {spec}")
+            raise ValueError(f"本次考据没有引用这段原文 {spec}")
         excluded.update(hits)
     return excluded
 
 
-def build(notes, through=None, withdrawn=(), withdrawn_lines=()):
+def build(notes, through=None, withdrawn=(), withdrawn_lines=(), extended=False):
     chapters = index()
     if through is not None and through not in chapters:
         raise ValueError("截止章不在底本目录内")
     rows, sources = parse(notes, chapters)
+    hashes = {NOTES.name: sha256(notes.encode()).hexdigest()}
+    topics = list(TOPICS)
+    if extended:
+        for topic, (prefix, filename) in EXTRA.items():
+            text = (NOTES.parent / filename).read_text(encoding="utf-8")
+            extra_rows, extra_sources = parse(text, chapters, {topic: prefix}, filename)
+            rows.update(extra_rows)
+            sources.update(extra_sources)
+            hashes[filename] = sha256(text.encode()).hexdigest()
+            topics.append(topic)
     excluded = excluded_refs(withdrawn_lines, chapters, sources)
     unknown = set(withdrawn) - rows.keys()
     if unknown:
         raise ValueError(f"撤回的判断不存在 {sorted(unknown)}")
-    entries = {name: dict(id=name, claims=[], lead=[]) for name in TOPICS}
+    entries = {name: dict(id=name, claims=[], lead=[]) for name in topics}
     active = {}
     visible = {}
-    for cid, (line, title, kind, paths, statement, limit) in rows.items():
+    for cid, (note, title, kind, paths, statement, limit) in rows.items():
         if cid in withdrawn:
             continue
         choices = []
@@ -165,16 +183,17 @@ def build(notes, through=None, withdrawn=(), withdrawn_lines=()):
             continue
         # 全书导出也采用最早足以证明此项的一组依据，供试读页向前切章。
         _, refs, parents = min(choices, key=lambda x: x[0])
-        human = kind in {"推断", "未证"} or cid in {"boar.remove", "notice.identity", "price.cart"}
-        verdict = "未证" if kind == "未证" else "支持"
+        human = kind in {"推断", "未证", "冲突"} or cid in {
+            "boar.remove", "notice.identity", "price.cart", "luck.remaining", "luck.restriction"}
+        verdict = kind if kind in {"未证", "冲突"} else "支持"
         entry = entries[cid.split(".")[0]]
         claim = dict(id=cid, relation=title, statement=statement, kind=kind, source=SPEAKER[kind],
                      condition="、".join(parents) if parents else "限所列原文和当时情境",
-                     refs=refs, limit=limit, grade=None if kind == "未证" else "B" if kind in {"推断","换算"} else "A",
+                     refs=refs, limit=limit, grade=None if verdict != "支持" else "B" if kind in {"推断", "换算"} else "A",
                      verdict=verdict, parents=parents, life="方源重生回青茅山后这一世", review="pending",
                      revision=1, review_route="human" if human else "independent_agent",
                      review_reason="请未参与者核对判断边界" if human else "核对同版原文和适用条件",
-                     note=f"docs/notes/three-questions.md#L{line}")
+                     note=note)
         if verdict == "支持" and cid in ALIASES:
             claim["aliases"] = ALIASES[cid]
         entry["claims"].append(claim)
@@ -185,23 +204,24 @@ def build(notes, through=None, withdrawn=(), withdrawn_lines=()):
                 entry["lead"].append(cid)
     return dict(edition=EDITION, through=through, withdrawn=sorted(set(withdrawn)),
                 withdrawn_lines=sorted(set(withdrawn_lines)),
-                notes_sha256=sha256(notes.encode()).hexdigest(), entries=list(entries.values()),
+                notes_sha256=hashes[NOTES.name], note_hashes=hashes, entries=list(entries.values()),
                 sources=visible, verified_claims=[], answer=None)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--extended", action="store_true", help="三题之外，一并载入察运和魂魄考据")
     parser.add_argument("--through", help="截止卷和文件号，例如 1-71")
     parser.add_argument("--withdraw", action="append", default=[], help="临时撤回判断，可重复")
     parser.add_argument("--withdraw-lines", action="append", default=[], metavar="卷.文件.首行[-末行]",
-                        help="试撤三题引用的原文，如 1.21.15 或 1.23.29-31，可重复")
+                        help="试撤考据引用的原文，如 1.21.15 或 1.23.29-31，可重复")
     parser.add_argument("--html", action="store_true", help="输出全书试读页副本，在页内切章")
     args = parser.parse_args()
     if args.through and args.html:
         parser.error("HTML 请用页面内的截止章选择器")
     try:
         through = tuple(map(int, args.through.split("-"))) if args.through is not None else None
-        packet = build(NOTES.read_text(encoding="utf-8"), through, args.withdraw, args.withdraw_lines)
+        packet = build(NOTES.read_text(encoding="utf-8"), through, args.withdraw, args.withdraw_lines, args.extended)
         if args.html:
             from preview import render
             template = git_file(READER, "docs/notes/encyclopedia-preview/gu-reader.html").decode()

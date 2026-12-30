@@ -1,4 +1,4 @@
-"""将上游已处理撤项、按依赖排序的三题材料装入试读页副本。"""
+"""将上游已处理撤项、按依赖排序的考据材料装入试读页副本。"""
 
 from hashlib import sha256
 import json
@@ -8,6 +8,7 @@ import re
 # 只适配 5a277c5 的 gu-reader.html。页面脚本、结构和数据格式一起核对。
 TEMPLATE_SHA256 = "127d66b94d2f9dfa394e7e96033e525c510c95cbddd59a1d9100e6fc1942284c"
 TARGETS = {"boar", "notice", "price"}
+EXTENDED = TARGETS | {"soul", "luck"}
 DATA_OPEN = '<script type="application/json" id="source-data">'
 TEXT_FIELDS = ("id", "relation", "statement", "kind", "source", "condition",
                "limit", "life", "review_reason")
@@ -108,14 +109,16 @@ def render(template: str, packet: dict) -> str:
     if packet.get("through") is not None:
         raise ValueError("试读页只能接收未截章的数据，请在页内选择章节")
     entries = packet.get("entries")
-    if (not isinstance(entries, list) or not all(isinstance(e, dict) for e in entries)
-            or _ids([e.get("id") for e in entries], "词条") != TARGETS):
-        raise ValueError("材料应恰好包含 boar、notice、price 三题")
+    if not isinstance(entries, list) or not all(isinstance(e, dict) for e in entries):
+        raise ValueError("缺少词条列表")
+    targets = _ids([e.get("id") for e in entries], "词条")
+    if targets not in (TARGETS, EXTENDED):
+        raise ValueError("仅接收完整三题或三题加察运及魂魄")
     replacements = {e["id"]: e for e in entries}
     withdrawn = _ids(packet.get("withdrawn"), "临时撤项")
-    reserved = {c["id"] for e in data["entries"] if e["id"] not in TARGETS for c in e["claims"]}
-    if reserved & withdrawn or any(cid.partition(".")[0] not in TARGETS for cid in withdrawn):
-        raise ValueError("不可撤回三题以外的判断")
+    reserved = {c["id"] for e in data["entries"] if e["id"] not in targets for c in e["claims"]}
+    if reserved & withdrawn or any(cid.partition(".")[0] not in targets for cid in withdrawn):
+        raise ValueError("不可撤回本次考据以外的判断")
     reserved.update(withdrawn)
     _merge_sources(data["sources"], packet.get("sources"))
     for entry in data["entries"]:
@@ -131,7 +134,8 @@ def render(template: str, packet: dict) -> str:
         raise ValueError("无法定位试读页的候选检索")
     after = after.replace(anchor, ".flatMap(c=>[c.statement,...(c.aliases||[])])].some(term=>")
     status = "临时撤项仅在本副本生效" if withdrawn or packet.get("withdrawn_lines") else "原题保留，未撤项"
-    note = f'<p class="shelf note">三题考据试读 · 本地资料预览 · {status}</p>'
+    label = "三题考据与察运、魂魄" if targets == EXTENDED else "三题考据"
+    note = f'<p class="shelf note">{label}试读 · 本地资料预览 · {status}</p>'
     before = before.replace("</header>", "</header>\n" + note)
     # HTML 解析器先于 JSON 解析器运行，须防止材料中的 </script> 提前结束数据块。
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)

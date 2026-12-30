@@ -117,6 +117,101 @@ class EvidenceTests(unittest.TestCase):
             with self.subTest(spec=spec), self.assertRaises(ValueError):
                 build.build(self.notes, withdrawn_lines=[spec])
 
+    def extended(self, chapter, *lines):
+        data = build.build(self.notes, chapter, withdrawn_lines=lines, extended=True)
+        self.assertIsNone(data["answer"])
+        self.assertFalse(data["verified_claims"])
+        self.assertEqual(len(data["note_hashes"]), 3)
+        for ref in data["sources"].values():
+            self.assertLessEqual((ref["volume"], ref["file"]), chapter)
+        rows = {}
+        for entry in data["entries"]:
+            for c in entry["claims"]:
+                self.assertEqual(c["review"], "pending")
+                if c["verdict"] != "支持":
+                    self.assertNotIn(c["id"], entry["lead"])
+                    self.assertIsNone(c["grade"])
+                    self.assertEqual(c["review_route"], "human")
+                for parent in c["parents"]:
+                    self.assertEqual(rows[parent]["verdict"], "支持")
+                    self.assertTrue(set(rows[parent]["refs"]) <= set(c["refs"]))
+                rows[c["id"]] = c
+        return rows
+
+    def test_observer(self):
+        rows = self.extended((3, 203))
+        self.assertIn("luck.doubt", rows)
+        self.assertNotIn("luck.ascended", rows)
+        rows = self.extended((3, 206), "3.206.7")
+        self.assertIn("luck.decrease", rows)
+        self.assertNotIn("luck.remaining", rows)
+        self.assertNotIn("luck.later", rows)
+        self.assertNotIn("luck.conflict", self.extended((4, 110)))
+        self.assertIn("luck.blind", self.extended((4, 25)))
+        self.assertNotIn("luck.self", self.extended((4, 25)))
+        rows = self.extended((4, 111))
+        self.assertEqual(rows["luck.conflict"]["verdict"], "冲突")
+        self.assertIn("luck.decrease", rows["luck.conflict"]["parents"])
+        self.assertIn("luck.later", self.extended((4, 111), "3.206.6")["luck.conflict"]["parents"])
+        self.assertNotIn("luck.conflict", self.extended((4, 111), "3.206.6", "3.213.6"))
+        rows = self.extended((4, 174), "4.111.68")
+        self.assertNotIn("luck.conflict", rows)
+        self.assertTrue({"luck.self", "luck.decrease", "luck.ascended"} <= rows.keys())
+
+    def test_identity_must_match_the_sighting(self):
+        missing = ("3.204.49-60", "3.206.28-30")
+        rows = self.extended((4, 111), *missing)
+        self.assertNotIn("luck.ascended", rows)
+        self.assertEqual(rows["luck.conflict"]["parents"], ["luck.duel", "luck.later", "luck.restriction"])
+        rows = self.extended((4, 111), *missing, "3.213.6")
+        self.assertTrue({"luck.decrease", "luck.duel", "luck.restriction"} <= rows.keys())
+        self.assertNotIn("luck.conflict", rows)
+
+    def test_soul(self):
+        rows = self.extended((3, 5), "3.5.44")
+        self.assertNotIn("soul.heal", rows)
+        self.assertIn("soul.risk", rows)
+        self.assertNotIn("soul.turn", self.extended((3, 38)))
+        self.assertIn("soul.turn", self.extended((3, 49)))
+        rows = self.extended((3, 96), "3.96.52")
+        self.assertNotIn("soul.dilution", rows)
+        self.assertIn("soul.relief", rows)
+        self.assertIn("soul.pending", rows)
+        self.assertNotIn("soul.change", rows)
+        self.assertIn("soul.change", self.extended((4, 52)))
+
+    def test_wolf_inventory_by_chapter(self):
+        order = ["soul.purchase", "soul.stock", "soul.used", "soul.search"]
+        for chapter, count in [(87, 0), (88, 1), (95, 1), (96, 2), (102, 2), (103, 4)]:
+            with self.subTest(chapter=chapter):
+                rows = self.extended((3, chapter))
+                self.assertEqual([key for key in rows if key in order], order[:count])
+                self.assertEqual("soul.whereabouts" in rows, count >= 2)
+        self.assertEqual(rows["soul.stock"]["kind"], "心声")
+        self.assertIn("十八只", rows["soul.purchase"]["statement"])
+        self.assertIn("最高为四转", rows["soul.used"]["statement"])
+        self.assertNotIn("十八只", rows["soul.used"]["statement"])
+
+    def test_wolf_inventory_withdrawals(self):
+        evidence = {"soul.purchase": "3.88.63", "soul.stock": "3.96.56",
+                    "soul.used": "3.103.16", "soul.search": "3.103.17"}
+        for mask in range(16):
+            omit = [line for i, line in enumerate(evidence.values()) if mask & (1 << i)]
+            with self.subTest(omit=omit):
+                rows = self.extended((3, 103), *omit)
+                kept = [cid for cid, line in evidence.items() if line not in omit]
+                self.assertEqual([cid for cid in evidence if cid in rows], kept)
+                self.assertIn("soul.relief", rows)
+                if "soul.purchase" in kept and len(kept) >= 2:
+                    gap = rows["soul.whereabouts"]
+                    self.assertEqual(gap["verdict"], "未证")
+                    self.assertEqual(gap["parents"], kept[:2])
+                else:
+                    self.assertNotIn("soul.whereabouts", rows)
+                if "soul.purchase" not in kept:
+                    self.assertFalse(any("十八只" in row["statement"] + row["limit"]
+                                         for cid, row in rows.items() if cid.startswith("soul.")))
+
     def test_draft_edit(self):
         template = build.git_file(build.READER, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
         def notice(notes, withdrawn):
