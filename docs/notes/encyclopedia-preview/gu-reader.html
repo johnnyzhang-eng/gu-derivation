@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="color-scheme" content="light">
+<title>蛊真人 · 设定百科</title>
+<style>*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--paper:#f6f5ef;--ivory:#fffef9;--ink:#202f2a;--jade:#195b4c;--dark:#153f37;--muted:#606d64;--line:#dcded3;--gold:#865d26;--serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;--sans:"PingFang SC","Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.7 var(--sans);overflow-wrap:anywhere}
+button,select,input,textarea{font:inherit;color:inherit}a{color:var(--jade);text-underline-offset:4px}
+button,summary,select{cursor:pointer}button{border:none;background:none;padding:0}button:hover,summary:hover{color:var(--jade)}
+:focus-visible{outline:3px solid #ae7738;outline-offset:3px}button,input,select,summary,a{-webkit-tap-highlight-color:#d6e8df}
+::selection{background:#d5e9dd;color:#102920}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.45}h2{font-size:21px}h3{font-size:18px}
+.mast{background:var(--dark);color:#f6f1df;border-bottom:3px solid #b89b60}
+.bar,main,footer{width:min(1184px,calc(100% - 84px));margin:auto}
+.bar{display:flex;align-items:center;gap:62px;height:76px}
+#brand{display:flex;align-items:center;gap:13px;font-family:var(--serif);font-weight:bold;letter-spacing:.07em;font-size:23px;text-decoration:none;color:inherit;white-space:nowrap}
+.seal{font-size:23px;line-height:1;display:grid;place-items:center;letter-spacing:0;width:37px;height:38px;border:1px solid #ead69f;box-shadow:inset 0 0 0 3px #153f37,inset 0 0 0 4px #ceb583;border-radius:6px;color:#ffe5b2}
+.divider{color:#b6c1ae;font-weight:400;margin:0 10px}
+nav{display:flex;align-items:stretch;gap:30px;height:100%}
+nav button{color:#c9dad0;height:100%;padding:3px 2px 0;font-size:15px;border-bottom:3px solid transparent}
+nav button:hover,nav button[aria-current=page]{color:#ffebba}nav button[aria-current=page]{border-bottom-color:#efd59b}
+.edition{margin-left:auto;color:#d2ddcf;letter-spacing:.1em;font-size:13px}
+#controls{display:flex;align-items:center;gap:26px;padding:23px 0}
+.lookup{display:flex;align-items:center;border:1px solid #c5cfc2;border-radius:9px;background:var(--ivory);height:46px;padding:0 12px;gap:9px;width:293px;flex:none}
+.lookup:focus-within{outline:2px solid var(--jade);outline-offset:1px}
+.lookup svg{fill:none;stroke:#43665b;stroke-width:1.8;stroke-linecap:round;flex:none}
+.lookup input{min-width:0;width:100%;height:100%;background:none;outline:0;border:none;font-size:15px;padding:0}
+.lookup input::placeholder{color:#6e796e}
+kbd{border:1px solid var(--line);padding:0 6px;line-height:20px;border-radius:4px;color:#6b756b}
+.cut,#custom{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.cut{font-size:14px;color:var(--muted)}
+select,#chapter{min-height:40px;background:var(--ivory);border:1px solid #cdd3c9;border-radius:7px;padding:5px 9px;color:var(--ink)}
+#max{font-size:12px}#chapter{width:74px;font-variant-numeric:tabular-nums}#chapter[aria-invalid=true]{border-color:#a0492d}
+#rangeHint{font-size:13px;margin:-12px 0 14px;color:var(--muted)}
+.mode{margin-left:auto;font-size:14px;color:var(--jade);display:flex;gap:9px;align-items:center;flex:none;min-height:38px}
+.mode span{display:inline-flex;align-items:center;padding:3px;width:34px;height:20px;background:#77867e;border-radius:16px}
+.mode span:before{content:"";display:block;height:14px;width:14px;background:white;border-radius:50%}
+.mode[aria-pressed=true] span{background:var(--jade);justify-content:flex-end}
+.columns{display:grid;grid-template-columns:293px minmax(0,1fr);gap:26px;align-items:start}
+aside{min-width:0;position:sticky;top:12px}
+.indexHead{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--muted);padding:10px 9px 13px}
+#facet{max-width:62%;min-height:34px;border-color:#c9d4ca;color:var(--jade);font:600 14px var(--sans);letter-spacing:.03em;padding:5px 7px}
+#resultCount{font-size:13px}#foldIndex{display:none}
+#results{display:grid;gap:3px;max-height:calc(100vh - 76px);overflow:auto;padding:3px 4px 6px 2px;scrollbar-width:thin;scrollbar-color:#c9d0c5 transparent}
+#results button{display:flex;align-items:center;gap:13px;border-radius:7px;text-align:left;padding:10px 13px;min-height:47px;line-height:1.5;font-size:15px;position:relative}
+#results button:hover{background:#e9ece3}
+#results .kind{font-size:12px;color:#617366;letter-spacing:.05em;min-width:36px;text-align:center;border-right:1px solid #ced4c9;padding-right:10px;flex:none}
+#results button[aria-current=true]{background:#dbe8dd;color:#0d4d3c;font-weight:600}
+#results button[aria-current=true] .kind{color:#326453;border-color:#a8c2b4}
+#results button[aria-current=true]:before{content:"";position:absolute;width:3px;left:0;top:11px;bottom:11px;background:var(--jade);border-radius:5px}
+.sheet,.essay{border:1px solid #dadfd4;border-radius:13px;background:var(--ivory);box-shadow:0 4px 12px #2c3d271f,0 1px 2px #2c3d2705}
+.sheet{min-width:0;overflow:hidden;--pad:clamp(25px,3vw,46px)}
+#hero{display:flex;align-items:center;position:relative;justify-content:space-between;gap:14px;padding:33px var(--pad) 28px;border-bottom:1px solid var(--line);background:linear-gradient(115deg,#fffef9 28%,#eef2e8)}
+.headline{min-width:0;flex:auto;z-index:1}
+.brow{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px;font-weight:500;letter-spacing:.1em}
+#category{color:var(--jade);font-weight:600}.dot{color:#ad9565}
+h1{font-size:clamp(32px,3vw,44px);letter-spacing:.05em;font-weight:700;margin:11px 0 13px;display:flex;align-items:center;gap:15px;flex-wrap:wrap;line-height:1.28}
+#entryTitle:focus{outline:none}.rank{padding:4px 8px 3px;border:1px solid #ad7e49;letter-spacing:.12em;font-size:16px;font-weight:600;color:#89551f;border-radius:4px;background:#f9f3e4}
+.rank.unknown{font:13px var(--sans);color:var(--muted);background:none;border:1px solid #cad1c7;letter-spacing:0}
+#summary{font-family:var(--serif);font-size:18px;line-height:1.9;color:#2c4139;letter-spacing:.02em}
+#summary p+p{margin-top:5px}
+#portrait{width:29%;max-width:232px;flex:none;text-align:center;color:#637567;font:12px var(--serif);letter-spacing:.25em}
+#portrait svg{width:100%;display:block;overflow:visible}figcaption{margin-top:1px}
+#defaultInfo,#empty{padding:34px var(--pad) 40px;line-height:2}
+#defaultInfo p,#empty p,.essay p,.tools p,#sourceBody p,.inside p{color:var(--muted);margin:8px 0 15px}
+#empty strong{font:700 23px var(--serif)}
+.btn,.small{display:inline-flex;padding:9px 18px;min-height:42px;align-items:center;justify-content:center;border-radius:7px;font-size:14px;font-weight:500}
+.btn{color:white;background:var(--jade);text-decoration:none}.btn:hover{background:#103e34;color:white}
+.small{border:1px solid #bccbbf;color:var(--jade);background:#f7f9f3;padding:6px 12px;min-height:34px}
+#draft,.tools{padding:0 var(--pad)}
+#facts{padding:6px 0 8px}
+.fact{display:grid;grid-template-columns:102px minmax(0,1fr);gap:18px;padding:18px 0;align-items:baseline}
+.fact+.fact{border-top:1px solid #e6e7dd}
+.fact h3{font:600 15px/1.7 var(--sans);color:var(--jade);letter-spacing:.04em}
+.fact p,.issue p{font-size:16px;line-height:1.86;color:#293731;margin:0}
+.cite{display:inline-flex;align-items:center;gap:3px;vertical-align:baseline;color:var(--jade);font:13px/1.65 var(--sans);letter-spacing:0;white-space:nowrap;text-decoration:none;border-bottom:1px dotted #8cae9c;margin-left:7px}
+.cite:hover{border-color:var(--jade);background:#e2ede4}
+.cite svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.55}
+details{border-top:1px solid var(--line)}
+summary{display:flex;align-items:center;gap:9px;list-style:none;font-size:15px;min-height:56px;font-weight:600;color:#354c43;padding:12px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;height:7px;width:7px;transform:rotate(45deg);border:solid currentColor;border-width:0 1.5px 1.5px 0;margin:0 4px 4px auto}
+details[open]>summary:after{transform:rotate(225deg);margin-bottom:-4px}
+summary small{font:13px/1.6 var(--sans);color:var(--muted)}
+.inside{padding-bottom:18px}.inside .fact{padding:12px 0}.inside .fact h3{font-size:14px}
+#issues>summary,#simulation>summary{color:var(--gold)}#issues{border-color:#e8dcc4}
+.issue{background:#faf4e9;padding:17px 20px;border-radius:8px;margin-bottom:8px}
+.issue h3{font:600 14px var(--sans);margin-bottom:9px;color:#885727}.issue p+p{margin-top:8px}
+.issue p.limit{color:#705b42;font-size:14px}
+#evidence .inside details{border-color:#eaebe3}
+#evidence .inside summary{font-size:14px;min-height:43px;flex-wrap:wrap;font-weight:500}
+#evidence code{color:var(--muted);font-size:12px}
+.bodybox{padding:0 3px 14px;font-size:14px}.bodybox p{margin:2px 0 6px}
+#next{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:10px 0 20px;color:var(--muted);font-size:14px}
+#next:empty{display:none}
+#next button{color:var(--jade);text-decoration:underline;text-decoration-color:#c0ccc2;text-underline-offset:4px}
+.tools{background:#f6f7f1;border-top:1px solid var(--line)}
+.tools details:first-child{border-top:none}.tools summary{min-height:48px;font-size:14px;font-weight:500}
+.tools details[open]{padding-bottom:19px}textarea,pre{display:block;width:100%;font:14px/1.7 var(--sans);border:1px solid var(--line);background:#fffefb;padding:16px;border-radius:7px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;max-height:390px;margin:12px 0 0;resize:vertical}
+pre{font-family:Consolas,monospace;font-size:13px}.essay{margin-top:28px;max-width:880px;padding:40px}
+.essay h1{margin-bottom:20px}.essay h2{margin-top:26px}
+#topicgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#topicgrid button{text-align:left;border:1px solid var(--line);padding:11px;border-radius:6px}
+#topicgrid button[aria-pressed=true]{background:var(--jade);color:white}
+#topic-answer{margin-top:26px}
+footer{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px;padding:28px 0 34px}
+dialog{color:inherit;width:min(570px,94vw);max-height:86vh;border:1px solid var(--line);border-radius:12px;background:var(--ivory);padding:22px 28px;box-shadow:0 6px 45px #001d1740}
+dialog::backdrop{background:#11251e80}.dialogTop{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+#close{height:36px;width:36px;font-size:25px;line-height:1;color:var(--muted);flex:none}
+#sourceBody section+section{border-top:1px solid var(--line);margin-top:15px;padding-top:15px}
+#sourceBody input{display:block;max-width:100%;font-size:14px;margin-bottom:12px}
+#sourceBody pre{font:16px/1.9 var(--serif)}#sourceBody .msg{color:#834e2d}
+#notice{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#113f34;color:white;padding:10px 18px;border-radius:6px;z-index:8}
+@media(max-width:1080px){
+.bar,main,footer{width:calc(100% - 44px)}.bar{gap:32px}.edition{display:none}
+.columns{grid-template-columns:242px minmax(0,1fr);gap:18px}.lookup{width:242px}#controls{gap:18px}
+.sheet{--pad:25px}#hero{padding-top:25px;gap:5px}.fact{grid-template-columns:86px minmax(0,1fr);gap:13px}
+#summary{font-size:17px}.fact p{font-size:15px}
+}
+@media(max-width:880px){
+.columns{grid-template-columns:minmax(0,1fr);gap:10px}aside{position:static}
+#controls{flex-wrap:wrap;gap:12px;padding:16px 0 8px}.lookup{flex:auto}.mode{margin-left:auto}
+#rangeHint{margin:4px 0}#results{display:flex;overflow-x:auto;padding:3px 2px 7px;gap:6px;scrollbar-width:none;max-height:none}
+#results button{flex:none;border:1px solid #dce0d6;min-height:39px;background:#fefdf8;padding:7px 12px;font-size:14px}
+#results .kind,#results button[aria-current=true]:before{display:none}
+#results.expanded{flex-wrap:wrap;overflow:visible}
+.indexHead{justify-content:flex-start;padding:8px 1px 5px}.indexHead h2{font-size:13px}#foldIndex{margin-left:auto;display:block;color:var(--jade);font-size:13px;min-height:30px}
+#topicgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+.bar,main,footer{width:calc(100% - 28px)}.bar{gap:0;flex-wrap:wrap;justify-content:space-between;height:auto;padding-top:13px}
+#brand{font-size:19px;gap:9px}.seal{line-height:1;font-size:19px;width:31px;height:32px}.divider{margin:0 6px}
+nav{height:48px;gap:23px}nav button{font-size:14px}
+.lookup{width:100%;height:43px}.lookup input,#chapter,select{font-size:16px}kbd{display:none}
+#controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 5px;padding:12px 0 2px}
+.lookup{grid-column:1/-1}.mode{font-size:13px;gap:6px;grid-column:2;grid-row:2}
+.mode span{width:30px;height:18px}.mode span:before{height:12px;width:12px}
+.cut{display:contents}.cut>label{display:none}#range{grid-row:2;grid-column:1;min-width:0;max-width:100%;width:100%;font-size:14px;min-height:39px}
+#custom{grid-column:1/-1;grid-row:3}#max{font-size:13px}
+.sheet{--pad:19px;border-radius:10px}
+#hero{display:block;padding:22px var(--pad) 17px;min-height:120px}
+#hero.illustrated .brow,#hero.illustrated h1{max-width:calc(100% - 90px)}
+h1{font-size:30px;gap:9px;letter-spacing:.02em;margin:9px 0 13px}.rank{font-size:14px;padding:3px 5px}.rank.unknown{font-size:12px}
+#hero.illustrated h1{min-height:41px;margin-bottom:22px}#portrait{position:absolute;right:10px;top:4px;width:96px;font-size:10px;letter-spacing:.12em}
+#portrait svg{height:80px}
+#summary{font-size:16px;line-height:1.85;letter-spacing:0}
+.fact{display:block;padding:14px 0}.fact h3{margin:0 0 4px;font-size:14px}
+.fact p,.issue p{font-size:15px}.cite{font-size:13px;padding:3px 0 0}
+.essay{padding:20px;margin-top:16px}#topicgrid{gap:7px}#topicgrid button{font-size:14px;padding:9px}
+.issue{padding:13px}summary{min-height:49px;font-size:14px}.inside{padding-bottom:10px}
+#defaultInfo,#empty{padding:21px var(--pad) 29px}footer{flex-wrap:wrap}
+dialog{padding:16px}
+}
+@media(max-width:410px){.bar{display:block}.brow{font-size:12px}#topicgrid button{font-size:13px}#topicgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#controls{column-gap:7px}}
+@media(max-width:355px){.sheet{--pad:15px}.mode{font-size:12px}#range{padding:5px;font-size:13px}#hero.illustrated .brow,#hero.illustrated h1{max-width:calc(100% - 70px)}#portrait{width:75px;top:4px;right:5px}h1{font-size:27px}.rank{font-size:12px}.brow{letter-spacing:0}}
+@media(prefers-reduced-motion:no-preference){button{transition:color .15s,background .15s}}
+#next button[aria-current=true]{font-weight:700;text-decoration:none;color:var(--ink)}
+.noteHead{font-size:13px;padding-top:10px}</style>
+</head>
+<body>
+<header class="mast"><div class="bar">
+  <a id="brand" href="#draft=1" aria-label="蛊真人 · 设定百科，回到试读首页"><span class="seal" aria-hidden="true">蠱</span><span>蛊真人<span class="divider">/</span>设定百科</span></a>
+  <nav aria-label="栏目">
+    <button data-view="read" aria-current="page">查词条</button>
+    <button data-view="topics">十二类选题</button>
+    <button data-view="plan">编写说明</button>
+  </nav>
+  <span class="edition">卷一至六 · 试读本</span>
+</div></header>
+<noscript>交互查阅需要浏览器启用 JavaScript。也可以在组内 GitHub 打开按章索引。</noscript>
+<main id="read">
+<div id="controls">
+  <div class="lookup">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6"/></svg>
+    <input id="search" type="search" placeholder="搜词条、别名或作用" maxlength="80" autocomplete="off" aria-label="搜索词条、别名或作用">
+    <kbd aria-hidden="true">/</kbd>
+  </div>
+  <div class="cut">
+    <label for="range">读到</label>
+    <select id="range" aria-label="资料范围">
+      <option value="all">全书 · 所有样张</option>
+      <option value="choose">指定卷和章节</option>
+      <optgroup label="卷一">
+        <option value="1-17">卷一 · 第 17 节</option><option value="1-19">卷一 · 第 19 节</option>
+        <option value="1-23">卷一 · 第 23 节</option><option value="1-60">卷一 · 第 60 节</option>
+        <option value="1-62">卷一 · 第 62 节</option><option value="1-63">卷一 · 第 63 节</option>
+        <option value="1-64">卷一 · 第 64 节</option><option value="1-71">卷一 · 第 71 节</option>
+        <option value="1-79">卷一 · 第 79 节</option>
+      </optgroup>
+      <optgroup label="卷二">
+        <option value="2-27">卷二 · 第 27 节</option><option value="2-29">卷二 · 第 29 节</option>
+        <option value="2-32">卷二 · 第 32 节</option><option value="2-34">卷二 · 第 34 节</option>
+      </optgroup>
+      <option value="3-5">卷三 · 第 5 节</option><option value="4-348">卷四 · 文件 348</option>
+    </select>
+    <span id="custom" hidden>
+      <select id="vol" aria-label="卷次"><option value="1">卷一</option><option value="2">卷二</option><option value="3">卷三</option><option value="4">卷四</option><option value="5">卷五</option><option value="6">卷六</option></select>
+      <input id="chapter" type="number" value="63" min="1" max="199" step="1" inputmode="numeric" aria-label="文件章号">
+      <span id="max"></span>
+    </span>
+  </div>
+  <button class="mode" id="toggle" aria-pressed="false"><span></span>试读待核词条</button>
+</div>
+<p id="rangeHint" hidden></p>
+<div class="columns">
+  <aside aria-label="试读目录">
+    <div class="indexHead">
+      <select id="facet" aria-label="按栏目浏览"><option value="">全部栏目</option></select>
+      <span id="resultCount" role="status"></span>
+      <button id="foldIndex" aria-expanded="false" aria-controls="results">展开目录</button>
+    </div>
+    <div id="results"></div>
+  </aside>
+  <section class="sheet" id="reading">
+    <div id="empty" role="status" hidden><strong></strong><p></p><button class="btn" id="recover">清除搜索</button></div>
+    <article id="article" hidden>
+      <div id="hero">
+        <div class="headline">
+          <div class="brow"><span id="category"></span><span class="dot">·</span><span id="status"></span></div>
+          <h1 id="entryTitle" tabindex="-1"></h1>
+          <div id="summary"></div>
+        </div>
+        <figure id="portrait" hidden></figure>
+      </div>
+      <div id="defaultInfo" hidden>
+        <h2>这个词条还在核对</h2>
+        <p>默认答案只引用已复核的资料。你可以先读整理稿，逐条打开出处核对。</p>
+        <button class="btn" id="readDraft">试读待核词条</button>
+      </div>
+      <div id="draft" hidden>
+        <div id="facts"></div>
+        <div id="extensions"></div>
+        <div id="next"></div>
+      </div>
+      <div class="tools" id="tools">
+        <details id="ai"><summary>AI 能读到什么</summary>
+          <p>这是查询结果示例，没有调用模型。候选、争议和模拟按展开状态分别列出。仅作定位的材料与事实分开。</p>
+          <button class="small" id="copyAI">复制 JSON</button><pre id="machine"></pre>
+        </details>
+        <details id="promptbox"><summary>复制这条的核查提示词</summary><div></div></details>
+      </div>
+    </article>
+  </section>
+</div>
+</main>
+<main class="essay" id="topics" hidden>
+  <span class="brow">第一阶段 · 试读题单</span><h1>十二类选题</h1>
+  <p>为每一类资料选一个问题。点题名查看可复制的核查提示词。</p>
+  <div id="topicgrid"></div><section id="topic-answer"></section>
+</main>
+<main class="essay" id="plan" hidden>
+  <span class="brow">编写说明</span><h1>读一条，查一条</h1>
+  <h2>这本百科收了什么</h2>
+  <p>试读本从六卷中选取 16 个词条。词条按属性说明作用、外形和使用条件。个别经历只保留原文位置。目录可以搜待核的名称和别名，默认答案只引用已复核内容。目前没有样张进入默认答案。</p>
+  <h2>读到哪里，就看哪里</h2>
+  <p>范围按卷和文件章号计算，包含所选章节。文件号和原文题号不一致时分别保留。换章会保留试读开关，重新收起争议、模拟和原文。全书范围表示试读材料不设截止章，尚未提供全书正文搜索。</p>
+  <h2>怎样查看原文</h2>
+  <p>组内链接和离线版可以跳到 GitHub 底本的对应行，需用有权限的账号登录。公开页也可选择本机同版的章节文本，只在浏览器内核对并显示所选行。校记单独标出。网页不保存或上传所选文件。</p>
+  <h2>哪些内容需要复核</h2>
+  <p>自查后，由未参与写稿的独立 Agent 核对原文、编号和计算。人物所知、前后矛盾、版本差异和有歧义的推断由成员判断。每次变更需回查依赖它的词条。</p>
+  <p>A 表示原文明示，B 表示有依据的推导，C 表示另设前提的模拟。已撤回的判断不再参加检索和推导。即使有另一条足够的依据，也必须重新说明来源。</p>
+  <h2>使用范围</h2>
+  <p>供读者和整理者查阅。这里的检索不向游戏角色提供额外情报。AI 栏目只演示数据结构。所有正文位置均指向原作者蛊真人的作品《蛊真人》。</p>
+</main>
+<footer><span>《蛊真人》 · 原著 / 蛊真人</span><span id="footState">编辑试读本</span></footer>
+<dialog id="source" aria-labelledby="sourceTitle">
+  <div class="dialogTop"><h2 id="sourceTitle">查看原文</h2><button id="close" aria-label="关闭原文">×</button></div>
+  <div id="sourceBody"></div>
+</dialog>
+<div id="notice" role="status" hidden></div>
+<script type="application/json" id="source-data">{"format":"gu-reference-draft-1","author":"蛊真人","work":"蛊真人","edition":"30d1bdc087c14e40a91e89be39f7a37f7f65daa9","rule":"试读整理稿。候选、异议与模拟分别展示，均未进入默认答案。","topics":[{"id":"01","label":"原著全文","question":"卷五两个题 523，怎样找回想读的那个？","scope":"保留两条记录，按题名和文件号消歧。","guard":"不要按题号覆盖另一章。"},{"id":"02","label":"地理","question":"古月山寨的商队下一站在哪里？","scope":"对照预定路线与真正动身的地点、方向。","guard":"启程不能证明到达日期。"},{"id":"03","label":"时间线","question":"学堂的头名消息与榜单，什么时候各自公开？","scope":"分开核对申领时间、转述和张榜顺序。","guard":"转述的时间不能当作正式张榜时间。"},{"id":"04","label":"人物","question":"古月博对学堂培养族人有什么主张？","scope":"注明身份、立场和适用时段。","guard":"个人主张不等同于家族制度。"},{"id":"05","label":"势力","question":"古月学堂的补贴按什么周期发放？","scope":"区分补贴、奖励、职务待遇。","guard":"已宣布的待遇与实际发放分列。"},{"id":"06","label":"种族与生灵","question":"鲛人和水道有什么关系？","scope":"区分群体特性、个体数量和一次相遇。","guard":"不能用一面之缘判定效忠。"},{"id":"07","label":"修炼体系","question":"胆识蛊的作用和使用限制是什么？","scope":"区分壮魂、治疗魂伤、凝练和储存条件。","guard":"不要推算统一的单只疗效。"},{"id":"08","label":"蛊虫","question":"白豕蛊如何增力，怎样喂养？","scope":"按作用、转数、形态、食物、限制和升炼分项记录。","guard":"原著没有说明的重量、每日增幅和配方细节留空。"},{"id":"09","label":"流派与道痕","question":"道痕总是互相妨碍吗？","scope":"对照伤势、作用对象、环境、增幅和特殊例外。","guard":"单个伤口不能给出统一倍率。"},{"id":"10","label":"资源与经济","question":"一枚元石买的月兰花瓣够用几顿？","scope":"分别看成交、计量、食用、保存与搭配。","guard":"不能把保存天数写成食用天数。"},{"id":"11","label":"杀招与传承","question":"花酒行者的力量传承设有哪些关卡和物品？","scope":"核对传承条件、入口与所藏蛊虫。","guard":"个人猜想不能确定唯一的过关方法。"},{"id":"12","label":"天地法则","question":"察运能确定升仙结果吗？","scope":"把当下观察、前世回忆、今生判断和后续结果分开。","guard":"不能从运势反推必然结局。"}],"entries":[{"id":"boar","name":"白豕蛊","category":"08","related":["07","11"],"question":"白豕蛊如何增力，所得气力能否保留？","claims":[{"id":"boar.body","relation":"作用","statement":"白豕蛊能逐渐改造蛊师的身体，使气力日积月累地增长。","kind":"叙述","source":"叙述者","condition":"白豕蛊的增力方式","refs":["1.62.67-69"],"limit":"原文未给出固定的每日增幅。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"boar.rank","relation":"转数","statement":"一转，较为珍稀，与黑豕蛊齐名。","kind":"叙述","source":"叙述者","condition":"白豕蛊本身","refs":["1.64.27"],"limit":"升炼产物的转数另计。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","rank":"一转","role":"fact"},{"id":"boar.look","relation":"外形","statement":"形似瓢虫，通体乳白，约有拇指甲盖大。背面近圆，头小腹大，甲壳光亮，六只细足藏在腹下。","kind":"叙述","source":"叙述者","condition":"白豕蛊的外形","refs":["1.63.87-92"],"limit":"大小为原著中的相对描述。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","role":"fact"},{"id":"boar.lasting","relation":"持续性","statement":"白豕蛊死亡后，已经增长的气力仍会保留。","kind":"叙述","source":"叙述者","condition":"已经获得的气力","refs":["1.62.69"],"limit":"此处只说明已获得的气力。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"boar.cap","relation":"增力上限","statement":"有记载的增力上限为一猪之力。","kind":"原著记载","source":"叙述者","condition":"原著给出的增力量级","refs":["1.71.24-26"],"limit":"原文未比较不同体质的增力上限，也未给出统一的重量换算。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"boar.feed","relation":"喂养","statement":"以猪肉为食。每五天喂一次，每次需一整头成年猪的肉。","kind":"叙述","source":"叙述者","condition":"成年猪的肉量","refs":["1.64.69-72"],"limit":"原文未给出固定重量。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","role":"fact"},{"id":"boar.recipe","relation":"升炼","statement":"与玉皮蛊合炼可得二转白玉蛊。白玉蛊可再升炼为三转天蓬蛊。","kind":"叙述","source":"叙述者","condition":"白豕蛊的升炼路线","refs":["1.64.28-30"],"limit":"列出已知路线，未断定只有一种炼法。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","role":"fact"},{"id":"boar.test","relation":"增力进度的判断","statement":null,"kind":"人物判断","source":"原文所载","refs":["1.71.23-27"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":3,"review_route":"human","role":"locator"},{"id":"boar.food","relation":"食物记录","statement":null,"kind":"个案","source":"叙述者","refs":["1.71.28"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":3,"review_route":"independent_agent","role":"locator"},{"id":"boar.recall","relation":"停止增力的时间","statement":null,"kind":"人物判断","source":"原文所载","refs":["1.79.7"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":2,"review_route":"human","role":"locator"},{"id":"boar.confirmed","relation":"增力量级的确认","statement":null,"kind":"叙述","source":"叙述者","refs":["1.79.38"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":3,"review_route":"independent_agent","role":"locator"},{"id":"boar.short","relation":"短时增力的对照","statement":null,"kind":"叙述","source":"叙述者","refs":["1.62.68"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":3,"review_route":"independent_agent","role":"locator"}],"lead":["boar.body"],"details":["boar.rank","boar.look","boar.lasting","boar.cap","boar.feed","boar.recipe"],"aliases":[{"claim":"boar.body","terms":["肉体改造","增力","力气","白豕"]},{"claim":"boar.cap","terms":["猪力","最大增力"]},{"claim":"boar.look","terms":["长相","模样","长啥样","瓢虫"]},{"claim":"boar.feed","terms":["食量","口粮","吃什么"]},{"claim":"boar.recipe","terms":["升炼","进阶","晋升"]}]},{"id":"wine","name":"酒虫","category":"08","related":["03","04","12"],"question":"酒虫如何凝练真元，平时以什么为食？","claims":[{"id":"wine.power","relation":"作用","statement":"酒虫能凝练真元，可将一转初阶的青铜真元提纯至中阶品质。","kind":"功效说明","source":"原文叙述与使用说明","condition":"一转初阶的真元提纯","refs":["1.17.40-47"],"limit":"此处只写到一丝真元，未给出整片元海的转化比例。真元品质与蛊师修为需分开。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","role":"fact"},{"id":"wine.rank","relation":"转数","statement":"一转，比同转的月光蛊更珍稀，炼化难度也更高。","kind":"叙述","source":"叙述者","condition":"此处所述的一转酒虫","refs":["1.17.4"],"limit":"炼化耗费另受具体条件影响。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","rank":"一转","role":"fact"},{"id":"wine.look","relation":"外形与气味","statement":"形似白蚕，体态圆胖，双眼乌黑，体表泛着珍珠般的光泽。重约半个鸡蛋，自带淡淡的酒香。","kind":"叙述","source":"叙述者","condition":"酒虫的外形、重量与气味","refs":["1.17.37-41"],"limit":"重量为估量。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","role":"fact"},{"id":"wine.feed","relation":"喂养","statement":"以酒为食。一坛青竹酒可供四天。若改喂浊酒或米酒，每天需数坛。","kind":"叙述","source":"叙述者","condition":"不同酒类的用量","refs":["1.23.36","1.23.41"],"limit":"不同酒类的用量分别计算。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","role":"fact"},{"id":"wine.plan","relation":"本命蛊的选择意向","statement":null,"kind":"意图","source":"原文所载","refs":["1.17.46-48"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":2,"review_route":"independent_agent","role":"locator"},{"id":"wine.bond","relation":"原有炼化关系","statement":null,"kind":"叙述","source":"叙述者","refs":["1.19.51-58"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":3,"review_route":"human","role":"locator"},{"id":"wine.result","relation":"本命关系的确认","statement":null,"kind":"叙述","source":"叙述者","refs":["1.19.57-61"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":2,"review_route":"human","role":"locator"},{"id":"wine.reject","relation":"本命蛊的归属","statement":"选定酒虫作为本命蛊的意向足以证明本命关系已经成立。","kind":"反例","source":"编辑核对","condition":"仅限所引段落的本命关系","refs":["1.17.47","1.19.51-61"],"limit":"本命关系取决于具体蛊师，不能当作酒虫固有的属性。","grade":"B","verdict":"排除","parents":["wine.plan","wine.result"],"life":"所引段落的本命关系","review":"pending","revision":3,"review_route":"human","review_reason":"以反例修正旧说","correction":"选择意向不能证明本命关系已经成立，须核对实际炼化关系。","role":"issue"}],"lead":["wine.power"],"details":["wine.rank","wine.look","wine.feed"],"aliases":[{"claim":"wine.plan","terms":["本命蛊","酒虫与本命蛊","炼化"]},{"claim":"wine.look","terms":["长相","模样","长啥样","酒味"]},{"claim":"wine.power","terms":["凝练真元","提纯真元"]},{"claim":"wine.feed","terms":["喂养","口粮","吃什么","食物"]}]},{"id":"soul","name":"胆识蛊","category":"08","related":["07","10"],"question":"胆识蛊有什么作用，使用和保存有什么限制？","claims":[{"id":"soul.power","relation":"作用","statement":"胆识蛊能壮大魂魄，藏于荡魂山的部分胆石之中。","kind":"叙述","source":"叙述者","condition":"荡魂山的胆石","refs":["3.5.35-38"],"limit":"并非每块胆石都藏有胆识蛊。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","role":"fact"},{"id":"soul.treat","kind":"叙述","source":"叙述者","refs":["4.348.31-32"],"grade":"A","verdict":"支持","parents":[],"life":"此处记载的用途","review":"pending","revision":1,"review_route":"independent_agent","review_reason":"核对原文直接表述与使用条件","classification":"凡蛊","relation":"类别与疗效","role":"fact","statement":"胆识蛊属于凡蛊，可用于治疗魂魄上的伤势。","condition":"原文对胆识蛊的类别与疗效有直接说明","limit":"这里只能确认凡蛊这一类别，未交代具体转数、单只疗效或固定用量。"},{"id":"soul.look","relation":"显现形态","statement":"胆石破开时，蛊虫可化作一道灰色微光，没入体内。","kind":"形态与用法","source":"叙述者","condition":"取蛊时可见的形态","refs":["3.5.30-34","3.5.42"],"limit":"这段只描写出石时的光芒，未说明静止时的外形。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","role":"fact"},{"id":"soul.take","relation":"采集","statement":"胆石不能搬移，须在荡魂山上采集。胆识蛊离石后若不另行储存，只能存在一瞬。","kind":"叙述","source":"叙述者","condition":"未使用专门储存手段时","refs":["3.5.35","3.5.41-42"],"limit":"取用条件与储存条件应分开。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","role":"fact"},{"id":"soul.change","relation":"储存","statement":"气囊蛊可储存胆识蛊，使其能够离开荡魂山。","kind":"形态与用法","source":"原文展示与解说","condition":"使用专门的气囊蛊储存","refs":["4.52.45-61"],"limit":"三转、形似瓢虫的是气囊蛊。原文未给出其储量上限和保存时长。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"soul.risk","relation":"使用限制","statement":"魂魄不够凝练时，大量使用胆识蛊可能导致魂魄过度膨胀，后果极其严重。","kind":"叙述","source":"叙述者","condition":"魂魄不够凝练且用量大","refs":["3.5.50-52"],"limit":"原文未给出统一的安全用量。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"soul.heal","relation":"魂伤恢复记录","statement":null,"kind":"个案","source":"叙述者","refs":["3.5.32-34","3.5.42-45"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":3,"review_route":"independent_agent","role":"locator"}],"lead":["soul.power"],"details":["soul.treat","soul.look","soul.take","soul.change","soul.risk"],"aliases":[{"claim":"soul.power","terms":["壮魂","荡魂山","胆识蛊与魂魄"]},{"claim":"soul.look","terms":["外形","样子","长啥样"]},{"claim":"soul.risk","terms":["凝练","用量"]},{"claim":"soul.change","terms":["储藏","携带","保存"]},{"claim":"soul.treat","terms":["凡蛊","魂伤","治疗","疗伤"]}]},{"id":"price","name":"月兰花瓣","category":"10","related":["08"],"question":"月兰花瓣如何喂养月光蛊，食量、保存期和成交价各是多少？","claims":[{"id":"price.meal","relation":"用途","statement":"月兰花瓣是月光蛊的食物。单喂花瓣时，早晚各一顿，每顿两片。","kind":"叙述","source":"叙述者","condition":"只喂月兰花瓣","refs":["1.23.36"],"limit":"搭配其他食料时，用量可能变化。","grade":"A","verdict":"支持","parents":[],"amounts":{"mealsPerDay":2,"quantityPerMeal":2,"unit":"片"},"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"price.mix","relation":"搭配喂养","statement":"与知心草搭配时，每顿只需一片花瓣和一根知心草。","kind":"叙述","source":"叙述者","condition":"月光蛊的混合配餐","refs":["1.39.56-58"],"limit":"知心草按斤计价，原文未给出每斤根数。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"price.keep","relation":"保存","statement":"没有专门的储存手段时，月兰花瓣只能存放五天。","kind":"叙述","source":"叙述者","condition":"缺少储存手段","refs":["1.23.67"],"limit":"保存天数与可喂的顿数分别计算。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"price.trade","relation":"成交记录","statement":"一块元石购得十片月兰花瓣。","kind":"成交","source":"叙述者","condition":"原著所记的一笔成交","refs":["1.23.29-31"],"limit":"这笔价格只对应当时的交易。","grade":"A","verdict":"支持","parents":[],"amounts":{"quantity":10,"unit":"片","paid":1,"currency":"元石","transaction":"成交"},"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"price.five","relation":"用量折算","statement":"按这笔成交价和每顿两片的食量计算，一块元石可买够五顿。喂满五天需二十片。","kind":"推导","source":"编辑计算","condition":"只喂花瓣，早晚各一顿，无损耗","refs":["1.23.29-31","1.23.36"],"limit":"十片除以每顿两片得五顿。五天共十顿。","grade":"B","verdict":"支持","parents":["price.trade","price.meal"],"amounts":{"meals":5,"quantityForFiveDays":20,"unit":"片"},"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"independent_agent","review_reason":"条件明确的算术","role":"fact"},{"id":"price.by_calc","relation":"按心算单价折算","statement":"按估算喂养开支时采用的单价，一块元石折合十片花瓣。每顿两片，合计五顿。","kind":"推导","source":"编辑计算","condition":"按估算喂养开支时采用的单价计算，单喂花瓣，无损耗","refs":["1.23.47","1.23.36"],"limit":"心算单价只能用于折算，不能证明已交货。","grade":"B","verdict":"支持","parents":["price.calc","price.meal"],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对食量、单价前提与算术","fallbackFor":["price.five"],"role":"fact"},{"id":"price.by_compare","relation":"按比价折算","statement":"按原著比价时的单价，一块元石折合十片。只喂花瓣时，每顿两片，共可喂五顿。","kind":"推导","source":"编辑计算","condition":"仅依据比价和单喂食量，无损耗","refs":["1.39.56-58","1.23.36"],"limit":"比价不能证明已经交货。","grade":"B","verdict":"支持","parents":["price.compare","price.meal"],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对食量、单价前提与算术","fallbackFor":["price.five","price.by_calc"],"role":"fact"},{"id":"price.calc","relation":"心算单价","statement":null,"kind":"人物判断","source":"原文所载","refs":["1.23.47"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":2,"review_route":"human","role":"locator"},{"id":"price.compare","relation":"配餐比价","statement":null,"kind":"叙述","source":"叙述者","refs":["1.39.56-58"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":2,"review_route":"independent_agent","role":"locator"}],"simulation":{"grade":"C","review":"example_only","parents":["price.trade","price.meal","price.five"],"question":"另一天买够五天的用量，要付多少钱？","assumption":"假定仍只喂花瓣，卖家有货且沿用原来每十片一块元石的价格，保存条件足够。","estimate":"五天共十顿，需要二十片。按这个假设，估价为两块元石。","unknown":"这一天是否有货、是否涨价，仍然未知。这里只演示怎样写明假设。"},"lead":["price.meal"],"details":["price.mix","price.keep","price.trade","price.five","price.by_calc","price.by_compare"],"aliases":[{"claim":"price.meal","terms":["月光蛊","喂养","食量","食物"]},{"claim":"price.trade","terms":["成交","单价","价钱","柜台"]},{"claim":"price.keep","terms":["保质期","保存"]},{"claim":"price.calc","terms":["折算"]},{"claim":"price.compare","terms":["比价"]}]},{"id":"treasure","name":"花酒行者的力量传承","category":"11","related":["02","08"],"question":"花酒行者的力量传承怎样设置，传承中有哪些蛊虫？","claims":[{"id":"treasure.kind","relation":"传承条件","statement":"花酒行者设关考验后来人。通过考验可获得好处，只有通过最终考验，才能得到完整的力量传承。","kind":"叙述","source":"叙述者","condition":"花酒行者的力量传承","refs":["1.60.49-53"],"limit":"发现入口与获得完整传承分属不同阶段。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"复查直接表述与上下文","role":"fact"},{"id":"treasure.leave","relation":"入口","statement":"秘洞的入口是一道狭窄的石缝，洞内有一条向下倾斜的笔直甬道。","kind":"地形","source":"叙述者","condition":"花酒行者的力量传承入口","refs":["1.60.43-44","1.60.68-69"],"limit":"这里记录地形，未说明通关条件。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"treasure.got","relation":"所藏蛊虫","statement":"此处的地藏花蛊内藏有一只白豕蛊，取出时处于沉睡状态。","kind":"物品记录","source":"取蛊记录","condition":"花酒行者的力量传承中已取出的蛊虫","refs":["1.63.84-92"],"limit":"这一处只确认已取出白豕蛊。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"treasure.infer","relation":"推石过关的猜想（未证实）","statement":null,"kind":"人物判断","source":"原文所载","refs":["1.64.5-8","1.64.33-35"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":3,"review_route":"human","role":"locator"}],"lead":["treasure.kind"],"details":["treasure.leave","treasure.got"],"aliases":[{"claim":"treasure.kind","terms":["花酒遗藏","遗藏","花酒传承","藏宝"]},{"claim":"treasure.leave","terms":["入口","甬道"]},{"claim":"treasure.got","terms":["取蛊","地藏花"]},{"claim":"treasure.infer","terms":["巨石","推石"]}]},{"id":"twins","name":"百家兄妹","category":"04","related":["01","03","11"],"question":"百家兄妹的身份和去向有哪些记载？","claims":[{"id":"twins.vanish","relation":"人物概况","statement":"百花、百生是百家的一对兄妹。两人在白骨山的灰白火焰中消失，去向不明。","kind":"版本观察","source":"底本核读","condition":"白骨山的同一事件","refs":["2.27.90-93","2.27.96-99","2.27.135-140"],"limit":"原文提到传送，未交代目的地。","grade":"A","verdict":"支持","parents":[],"life":"此世 · 白骨山","review":"pending","revision":3,"review_route":"human","review_reason":"同一底本内有分歧","role":"fact"},{"id":"twins.speech","relation":"身份与说法","statement":"事后谈话称兄妹为百家的两位少主，并提及二人遇害的说法。","kind":"人物说法","source":"原文中的对话","condition":"当事人的说法","refs":["2.29.21","2.29.25-26"],"limit":"事后谈话不足以裁定最终生死。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"人物认知、版本或推断边界需要成员判断","role":"fact"},{"id":"twins.memory","relation":"前世","statement":"前世的百花和百生借骨肉团圆蛊成长为正道双星。","kind":"回忆","source":"原文中的前世回忆","condition":"关于前世的回忆","refs":["2.32.79"],"limit":"前世的经历不代替此世的结局。","grade":"A","verdict":"支持","parents":[],"life":"前世回忆","review":"pending","revision":3,"review_route":"human","review_reason":"前世与此世","role":"fact"},{"id":"twins.foresee","relation":"此世","statement":"白骨山之行后，原文记载兄妹失踪。","kind":"人物判断","source":"原文中的记叙与预感","condition":"此世的下落与有关预感","refs":["2.32.80-81"],"limit":"重逢仅是当时的预感，不能据此确认重逢或判定生死。","grade":"A","verdict":"支持","parents":[],"life":"此世 · 白骨山之行后","review":"pending","revision":2,"review_route":"human","review_reason":"人物认知、版本或推断边界需要成员判断","role":"fact"},{"id":"twins.clash","relation":"去向存疑","statement":"同一节既有传送至未知地点的说法，又有尸骸未留的措辞。","kind":"同一底本内的措辞冲突","source":"底本核读","condition":"同一底本内的两处记载","refs":["2.27.97","2.27.130"],"limit":"后一处未写发现尸骸，这两处不足以判定生死。","grade":null,"verdict":"冲突","parents":[],"life":"此世纪事","review":"pending","revision":3,"review_route":"human","review_reason":"同一底本内有分歧","role":"issue"},{"id":"twins.later","relation":"后文措辞","statement":"后文在说明白凝冰对待敌人的态度时，又用了兄妹被烧死的说法。","kind":"同一底本内的措辞冲突","source":"底本核读","condition":"同一底本的后文","refs":["2.34.9-11"],"limit":"这段是对照说明，不能算作一次新的目击。","grade":null,"verdict":"冲突","parents":[],"life":"此世纪事","review":"pending","revision":3,"review_route":"human","review_reason":"同一底本内有分歧","role":"issue"}],"lead":["twins.vanish"],"details":["twins.speech","twins.memory","twins.foresee"],"aliases":[{"claim":"twins.vanish","terms":["百花","百生","白骨山","异文","生死","失踪"]},{"claim":"twins.speech","terms":["少主"]},{"claim":"twins.memory","terms":["前世"]},{"claim":"twins.foresee","terms":["下落"]}]},{"id":"report","name":"落天河报讯","category":"03","related":["01","04"],"question":"落天河报讯的目标与实际交战地点分别是什么？","claims":[{"id":"report.speech","relation":"报讯内容","statement":"监天塔主报讯称，复苏的仙僵薄青正杀向战仙宗。","kind":"人物说法","source":"监天塔主","condition":"底本报讯所称的目标","refs":["4.348.83"],"limit":"报讯内容与随后的行动分开记录。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"human","review_reason":"异文中的目标","role":"fact"},{"id":"report.arrival","relation":"援军去向","statement":"监天塔主等三仙通过天庭的传送蛊阵抵达天莲派。","kind":"叙述","source":"叙述者","condition":"援军的实际行程","refs":["4.348.83","4.348.85-87"],"limit":"这一处记录的是三位援军的去向。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"human","review_reason":"异文中的实际去向","role":"fact"},{"id":"report.fight","relation":"交战地点","statement":"薄青等人与援军在天莲派交战。","kind":"个案","source":"叙述者","condition":"两方蛊仙相遇时","refs":["4.348.87-92"],"limit":"交战地点与报讯目标分别保留。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"人物认知、版本或推断边界需要成员判断","role":"fact"},{"id":"report.variant","relation":"地名分歧","statement":"行动计划、壁画和交战地点均指向天莲派，报讯中却是战仙宗。","kind":"异文对照","source":"底本核读","condition":"底本内的地名对照","refs":["4.348.74","4.348.79-83","4.348.85-92"],"limit":"缺乏中途改道的直接证据。校记另列。","grade":null,"verdict":"冲突","parents":[],"life":"相应章节所述时期","review":"pending","revision":3,"review_route":"human","review_reason":"版本取舍和行动主体","note":{"key":"edition","line":21,"text":"校记将报讯目标校为天莲派，底本保留战仙宗。"},"role":"issue"}],"lead":["report.speech"],"details":["report.arrival","report.fight"],"aliases":[{"claim":"report.speech","terms":["报讯","战仙宗","监天塔主","落天河"]},{"claim":"report.arrival","terms":["天莲派"]}],"questionNeeds":"report.fight"},{"id":"bid","name":"贾家树屋竞价","category":"10","related":["04","05"],"question":"贾家树屋采用何种竞价方式，报价和成交价是否公开？","claims":[{"id":"bid.slip","relation":"竞价方式","statement":"树屋以暗标出售酒虫。买家将报价写在纸上，折好后投入柜台侧孔，出价最高者购得。","kind":"人物说法","source":"古月药姬与叙述者","condition":"树屋出售酒虫时的竞价规则","refs":["1.110.25-30","1.110.35-37"],"limit":"原文未说明最高出价相同时如何处理。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"bid.policy","relation":"信息保密","statement":"按树屋柜台的说法，买家身份和成交价均不对外公布。","kind":"人物说法","source":"柜台女蛊师","condition":"这处柜台对外说明的规矩","refs":["1.111.18-30"],"limit":"不能推及所有交易场所。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"保密范围","role":"fact"},{"id":"bid.exception","relation":"披露例外","statement":"管事曾在有人要求按上笔成交价另购酒虫时透露该价。","kind":"个案","source":"叙述者","condition":"有记录的例外","refs":["1.111.37-48"],"limit":"这次透露的内容不包括买家姓名。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"例外与保密范围","role":"fact"},{"id":"bid.record","relation":"报价记录","statement":"报价单留有出价人签名，贾富能查阅多日的报价。","kind":"个案","source":"叙述者","condition":"树屋内部经手的报价单","refs":["1.113.41-49"],"limit":"未说明普通买家有同样权限。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"bid.offer","relation":"报价单的用途","statement":null,"kind":"人物说法","source":"贾富","refs":["1.113.49-50"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":2,"review_route":"human","role":"locator"},{"id":"bid.motive","relation":"出价意图的记载","statement":null,"kind":"内心与叙述","source":"原文所载","refs":["1.113.48-53"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":2,"review_route":"human","role":"locator"},{"id":"bid.gap","relation":"查阅权限","statement":"现有记载不足以证明普通顾客能查阅他人的署名报价。","kind":"证据不足","source":"编辑核对","condition":"对外披露的范围","refs":["1.111.22-30","1.111.41-47","1.113.46-49"],"limit":"内部经手与对外公开应分别核对。","grade":null,"verdict":"未证","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"推及所有人","role":"issue"}],"lead":["bid.slip"],"details":["bid.policy","bid.exception","bid.record"],"aliases":[{"claim":"bid.slip","terms":["出价","暗标","报价","价格"]},{"claim":"bid.policy","terms":["保密"]},{"claim":"bid.record","terms":["贾富","署名"]}],"early":"树屋竞价","nameNeeds":"bid.record","questionNeeds":"bid.record"},{"id":"notice","name":"头名榜单","category":"03","related":["04","05"],"question":"头名奖励的申领、消息传出和榜单公布，顺序如何？","claims":[{"id":"notice.night","relation":"头名奖励","statement":"古月学堂为本届率先炼化月光蛊的学员设有头名奖励。按学堂家老的吩咐，头名一经出现，无论昼夜都须立即禀报。","kind":"学堂安排","source":"叙述者与学堂下属","condition":"本届炼化月光蛊的考核","refs":["1.20.34-39","1.20.40-44"],"limit":"立即禀报的要求不代表奖励已发放。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"notice.heard","relation":"消息传出","statement":"据学堂侍卫向方正转述，头名已经家老确认，奖励已于前一夜领取。","kind":"转述","source":"侍卫，方正听到","condition":"学堂门口的转述","refs":["1.21.2-3","1.21.11-20"],"limit":"听到消息与亲见交接有别。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"notice.posted","relation":"公布方式","statement":"天亮后，学堂在公告墙张贴榜单，榜上共列两人。","kind":"叙述","source":"叙述者","condition":"这次榜单的公布","refs":["1.21.35-42"],"limit":"没有给出准确钟点。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"notice.identity","relation":"身份核对","statement":null,"kind":"个案","source":"叙述者","refs":["1.20.49-63"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":2,"review_route":"human","role":"locator"},{"id":"notice.belief","relation":"对事前认知的推断","statement":null,"kind":"推导","source":"编辑判断","refs":["1.21.6","1.21.11-22"],"grade":"B","verdict":"支持","parents":["notice.heard"],"review":"pending","revision":2,"review_route":"human","role":"locator"},{"id":"notice.unknown","relation":"消息范围","statement":"无法确认方正在此之前是否已从别处得到消息。","kind":"证据不足","source":"编辑核对","condition":"已知的口头转述与反应","refs":["1.21.6","1.21.11-22"],"limit":"未预料到结果也可能是因为没有采信。","grade":null,"verdict":"未证","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"证明此前无人告知","role":"issue"}],"lead":["notice.night"],"details":["notice.heard","notice.posted"],"aliases":[{"claim":"notice.night","terms":["学堂","第一名","头名"]},{"claim":"notice.heard","terms":["方正"]},{"claim":"notice.posted","terms":["榜单","放榜","公告墙"]}],"early":"头名奖励","nameNeeds":"notice.posted","questionNeeds":"notice.posted"},{"id":"luck","name":"气运与察运","category":"12","related":["08","09"],"question":"察运蛊能看到什么，运势能否决定结果？","claims":[{"id":"luck.see","relation":"察运","statement":"察运蛊是用于观察气运的侦察蛊虫。不同人的气运可呈现不同的形态、颜色和强弱。","kind":"观察","source":"原文观察记录","condition":"察运蛊的观察结果","refs":["3.199.77-82"],"limit":"原文没有给出将气运换算成成功率的方法。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"luck.resist","relation":"作用范围","statement":"运势反映变化的趋势。实力足够强时，仍有抵抗不利变化的余地。","kind":"叙述","source":"叙述者","condition":"运势低迷而自身实力足够时","refs":["6.12.33-36"],"limit":"这段未给出抵抗所需的统一实力门槛。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"不同因素与结果","role":"fact"},{"id":"luck.estimate","relation":"运势与预测的区别","statement":null,"kind":"人物判断","source":"原文所载","refs":["3.201.27-31"],"grade":"A","verdict":"支持","parents":[],"review":"pending","revision":2,"review_route":"human","role":"locator"}],"lead":["luck.see"],"details":["luck.resist"],"aliases":[{"claim":"luck.see","terms":["运道","运势","气运","察运","蛊虫"]}]},{"id":"marks","name":"道痕的互斥与相容","category":"09","related":["06","07"],"question":"不同流派的道痕怎样影响伤势恢复与杀招威力？","claims":[{"id":"marks.wound","relation":"互斥","statement":"伤口残留的道痕可与身体原有的道痕相互排斥，妨碍自愈。飞剑鼠爪伤中的金道道痕会排斥力道道痕。","kind":"个案","source":"叙述者","condition":"飞剑鼠爪伤残留的金道道痕","refs":["4.67.5-9"],"limit":"影响恢复不等于伤口无法愈合。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"marks.second","relation":"道痕伤势","statement":"荒兽造成的道痕伤势既会妨碍伤者自愈，也会削弱蛊虫的疗伤效果。","kind":"叙述","source":"叙述者","condition":"荒兽造成的道痕伤势","refs":["4.68.36-41"],"limit":"不同伤势的恢复速度另计。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"marks.environment","relation":"相容","statement":"在至尊仙窍中，陨石火雨可与沿途的道痕相融，威力随之增强。","kind":"个案","source":"叙述者","condition":"至尊仙窍内的特殊环境","refs":["6.174.75-81"],"limit":"此处的增幅不能套用到所有道痕或环境。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"相容条件与外推","role":"fact"}],"lead":["marks.wound"],"details":["marks.second","marks.environment"],"aliases":[{"claim":"marks.wound","terms":["互斥","治疗","伤势","道痕"]},{"claim":"marks.environment","terms":["相容","兼修","融洽"]}],"early":"道痕与伤势","nameNeeds":"marks.environment","questionNeeds":"marks.environment"},{"id":"atlas","name":"卷五的重号与异写","category":"01","related":[],"question":"卷五的章题、文件号和正文有哪些异写或重号？","claims":[{"id":"atlas.alias","relation":"题名异写","statement":"卷五文件 331 的章题写作「黑莬」，同章正文写作「黑菟」。","kind":"版本观察","source":"底本核读","condition":"卷五文件 331，原题 332","refs":["5.331.1-2"],"limit":"两种写法均可检索。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"atlas.double","relation":"题号重复","statement":"卷五文件 518 和 520 的原题号同为 523，题名不同。","kind":"版本观察","source":"底本核读","condition":"按文件号分别定位","refs":["5.518.1","5.520.1"],"limit":"单凭题号无法区分这两章。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"}],"lead":["atlas.alias"],"details":["atlas.double"],"aliases":[{"claim":"atlas.alias","terms":["黑菟","黑莬","题号","检索","目录","底本"]},{"claim":"atlas.double","terms":["重号","523"]}],"early":"卷五章题","nameNeeds":"atlas.double","questionNeeds":"atlas.double"},{"id":"road","name":"青茅山商路","category":"02","related":["03","10"],"question":"青茅山商路经过哪些山寨？","claims":[{"id":"road.plan","relation":"预定路线","statement":"这支商队预定一日后离开古月山寨，先去熊家寨，再往白家寨。","kind":"预定行程","source":"叙述者","condition":"商队的预定行程","refs":["1.45.35"],"limit":"一日是启程前的等待时间，未说明路程需要几天。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"road.depart","relation":"启程记录","statement":"商队在古月山寨停留三天后，冒雨沿青茅山山道启程。","kind":"个案","source":"叙述者","condition":"这次离寨的记录","refs":["1.47.9-14"],"limit":"不能由启程时间确定到达时间。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"}],"lead":["road.plan"],"details":["road.depart"],"aliases":[{"claim":"road.plan","terms":["商队","路线","古月山寨"]},{"claim":"road.depart","terms":["雨季"]}]},{"id":"chief","name":"古月博与学堂","category":"04","related":["05","03"],"question":"古月博在学堂培养族人时主张什么？","claims":[{"id":"chief.pressure","relation":"身份与主张","statement":"古月博是古月一族的族长。他主张暂时容忍学员间的勒索，以此磨炼其他学员的心性和拳脚功夫。","kind":"人物说法","source":"古月博","condition":"古月博与学堂家老讨论这届学员时","refs":["1.58.49-55"],"limit":"这是族长的育人主张。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"本人说法与动机","role":"fact"},{"id":"chief.view","relation":"家族观念","statement":"古月博重视血脉亲情，认为单靠族规约束族人，反而可能加深隔阂。","kind":"人物判断","source":"古月博","condition":"古月博表达的看法","refs":["1.58.57-63"],"limit":"这一判断不等同于实际结果。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"人物对他人的判断","role":"fact"},{"id":"chief.tutor","relation":"指导安排","statement":"古月博曾计划亲自暗中指导古月方正。","kind":"计划","source":"古月博","condition":"当时宣布的安排","refs":["1.58.53-57"],"limit":"这里记载的是计划。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"}],"lead":["chief.pressure"],"details":["chief.view","chief.tutor"],"aliases":[{"claim":"chief.pressure","terms":["古月博","族长","学堂家老"]},{"claim":"chief.tutor","terms":["方正"]}]},{"id":"school","name":"古月学堂的补贴","category":"05","related":["03","10"],"question":"古月学堂如何发放补贴，补贴与考核奖励有什么区别？","claims":[{"id":"school.period","relation":"用途与周期","statement":"古月学堂每隔七天向学员发放一次元石补贴，帮助分担养蛊开销。","kind":"叙述","source":"叙述者","condition":"这一届学堂的补贴制度","refs":["1.26.3-4"],"limit":"补贴和考核奖励分别发放。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"school.paid","relation":"发放记录","statement":"有一笔三块元石的家族补贴，另有十块元石的考核奖励。","kind":"个案","source":"叙述者","condition":"这一次发放的金额","refs":["1.26.5-8"],"limit":"奖励不计入固定补贴。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"school.future","relation":"职务补助","statement":"学堂宣布三个月后按成绩选出一名班头、两名副班头，补助分别为十块和五块元石。","kind":"计划","source":"学堂家老","condition":"选任班头和副班头以后的待遇","refs":["1.26.14-15"],"limit":"公布待遇不等于已经发放。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"}],"lead":["school.period"],"details":["school.paid","school.future"],"aliases":[{"claim":"school.period","terms":["古月一族","学堂","补贴","元石"]},{"claim":"school.paid","terms":["奖励","考核"]},{"claim":"school.future","terms":["班头","副班头"]}]},{"id":"wolf","name":"青茅山狼群","category":"06","related":["02","03","05"],"question":"青茅山狼群的觅食范围如何随季节变化？","claims":[{"id":"wolf.winter","relation":"觅食习性","statement":"冬季食物稀少，日益壮大的狼群开始大范围猎食。","kind":"叙述","source":"叙述者","condition":"青茅山狼潮临近的冬季","refs":["1.122.25-29"],"limit":"没有给出固定的活动半径。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"independent_agent","review_reason":"核对直接表述与上下文","role":"fact"},{"id":"wolf.hunt","relation":"山寨应对","statement":"古月山寨调集蛊师清剿残狼。附近来往的人增多，其中有不少侦察蛊师。","kind":"个案","source":"叙述者","condition":"这次残狼清剿","refs":["1.122.30-32"],"limit":"这一记录未给出固定出动人数。","grade":"A","verdict":"支持","parents":[],"life":"相应章节所述时期","review":"pending","revision":2,"review_route":"human","review_reason":"行动因果","role":"fact"}],"lead":["wolf.winter"],"details":["wolf.hunt"],"aliases":[{"claim":"wolf.winter","terms":["狼潮","生态","兽群","猎食"]},{"claim":"wolf.hunt","terms":["残狼"]}]}],"sources":{"1.110.25-30":{"volume":1,"file":110,"heading":110,"first":25,"last":30,"startByte":3096,"endByte":3998,"sha256":"2a6a93c36df0444616c8462ed34c6874ae889956f5d7ec2da5552b26aa007a58","fileSha256":"471fee08e40df950e73f5dc625dff5e4c477b43d10f70e4fba7652e0be5c6f44","blob":"067219def19ee4aa0f0f1f174a41a33332ca3eec"},"1.110.35-37":{"volume":1,"file":110,"heading":110,"first":35,"last":37,"startByte":4441,"endByte":4755,"sha256":"6493bc93ef29b4dee6bc52893934f1a1dd6be31bc6bce600979d75fb4560f5ee","fileSha256":"471fee08e40df950e73f5dc625dff5e4c477b43d10f70e4fba7652e0be5c6f44","blob":"067219def19ee4aa0f0f1f174a41a33332ca3eec"},"1.111.18-30":{"volume":1,"file":111,"heading":111,"first":18,"last":30,"startByte":1799,"endByte":3368,"sha256":"94d63d8282f98416f4b6e9ba0e0871ca15bb3e5bb6510e3a7d1bf0fccb57d9ce","fileSha256":"881d0bd27aa9de8abfe5540a212c381cbd0b2e8835afe1af26716d73a452517e","blob":"e405fc3924c72911a9b0c4c75331969c6d1b9e05"},"1.111.22-30":{"volume":1,"file":111,"heading":111,"first":22,"last":30,"startByte":2244,"endByte":3368,"sha256":"0a377be6c2c1e3829dba80b609ad9c63c71648bae11e8eaed7a8a57e587b86e4","fileSha256":"881d0bd27aa9de8abfe5540a212c381cbd0b2e8835afe1af26716d73a452517e","blob":"e405fc3924c72911a9b0c4c75331969c6d1b9e05"},"1.111.37-48":{"volume":1,"file":111,"heading":111,"first":37,"last":48,"startByte":3948,"endByte":5510,"sha256":"7706c027d3d4c4166e71bb62e412cd4b31afafedf94d4b40542a86dc2d5c33af","fileSha256":"881d0bd27aa9de8abfe5540a212c381cbd0b2e8835afe1af26716d73a452517e","blob":"e405fc3924c72911a9b0c4c75331969c6d1b9e05"},"1.111.41-47":{"volume":1,"file":111,"heading":111,"first":41,"last":47,"startByte":4408,"endByte":5449,"sha256":"236745220bd0b1ea8bc52bba80caaa97c91f4ce2c1b812e88dfc46da4b91f1d3","fileSha256":"881d0bd27aa9de8abfe5540a212c381cbd0b2e8835afe1af26716d73a452517e","blob":"e405fc3924c72911a9b0c4c75331969c6d1b9e05"},"1.113.41-49":{"volume":1,"file":113,"heading":113,"first":41,"last":49,"startByte":3994,"endByte":5202,"sha256":"f5a925ebcf25a9e1babdf214100a58227487a62db3b62e09252d751bc93ef726","fileSha256":"de82110130bdc943b87a5ccc26e27c7c60b019f12b7901503393a7e336ce299f","blob":"59bf8fbdc7a809f5ae20959d9bd329a652d21ec0"},"1.113.46-49":{"volume":1,"file":113,"heading":113,"first":46,"last":49,"startByte":4443,"endByte":5202,"sha256":"8662b82ed39b560d40d67de0349ac39225196f1c1a2ceec06e4ed158fda0560e","fileSha256":"de82110130bdc943b87a5ccc26e27c7c60b019f12b7901503393a7e336ce299f","blob":"59bf8fbdc7a809f5ae20959d9bd329a652d21ec0"},"1.113.48-53":{"volume":1,"file":113,"heading":113,"first":48,"last":53,"startByte":4724,"endByte":5905,"sha256":"81ed7f549cb75d4c7cea69d955e3b66330aa39dae652e9e1674391489b4d8a8b","fileSha256":"de82110130bdc943b87a5ccc26e27c7c60b019f12b7901503393a7e336ce299f","blob":"59bf8fbdc7a809f5ae20959d9bd329a652d21ec0"},"1.113.49-50":{"volume":1,"file":113,"heading":113,"first":49,"last":50,"startByte":4878,"endByte":5497,"sha256":"6aabe9e3e655849c49fc071b89f129f89ece7cb43f7d8166396085e3a90f32c3","fileSha256":"de82110130bdc943b87a5ccc26e27c7c60b019f12b7901503393a7e336ce299f","blob":"59bf8fbdc7a809f5ae20959d9bd329a652d21ec0"},"1.122.25-29":{"volume":1,"file":122,"heading":122,"first":25,"last":29,"startByte":3207,"endByte":3796,"sha256":"fc4d218b1a4235933e6a62be8ff4d9e532176097a483acd637852a6720e91137","fileSha256":"1856e7ef2b3e3ccdb40cee51cbca7addc4ca3906f53c0a94b0b37876493ed731","blob":"cf622b683134c9d9f9cbb2e7c23f62eca6e20309"},"1.122.30-32":{"volume":1,"file":122,"heading":122,"first":30,"last":32,"startByte":3797,"endByte":4318,"sha256":"ef9e80036561600200943e666e9dcf5c9eb91af119a8f43ca22c86f854091766","fileSha256":"1856e7ef2b3e3ccdb40cee51cbca7addc4ca3906f53c0a94b0b37876493ed731","blob":"cf622b683134c9d9f9cbb2e7c23f62eca6e20309"},"1.17.37-41":{"volume":1,"file":17,"heading":17,"first":37,"last":41,"startByte":3903,"endByte":4531,"sha256":"77990ad7acf10abed3f981a0b225cb324ad8aefe105af0cd24b5803ca449747e","fileSha256":"cff4455161c9a4a8c91d77d81e0ba158b3c2a85a1d9a08c05a6e9f6c73fd4c13","blob":"18da89bf61740a91931c13f2475fe30299fe10b8"},"1.17.4":{"volume":1,"file":17,"heading":17,"first":4,"last":4,"startByte":540,"endByte":735,"sha256":"dd703a0132a3588768bb1daa87f5adac9351e9cf6e0b041f89e1f488fcacce41","fileSha256":"cff4455161c9a4a8c91d77d81e0ba158b3c2a85a1d9a08c05a6e9f6c73fd4c13","blob":"18da89bf61740a91931c13f2475fe30299fe10b8"},"1.17.40-47":{"volume":1,"file":17,"heading":17,"first":40,"last":47,"startByte":4296,"endByte":5428,"sha256":"bd5cf8ac38e2229b66b4a04c488e2e2641f65f63427ffd3bb514af8aafe4b879","fileSha256":"cff4455161c9a4a8c91d77d81e0ba158b3c2a85a1d9a08c05a6e9f6c73fd4c13","blob":"18da89bf61740a91931c13f2475fe30299fe10b8"},"1.17.46-48":{"volume":1,"file":17,"heading":17,"first":46,"last":48,"startByte":4944,"endByte":5507,"sha256":"b1db4bd42059c19cafa17f34bbf61ad65aebacd5ba1a81edc0f66fd8ea646908","fileSha256":"cff4455161c9a4a8c91d77d81e0ba158b3c2a85a1d9a08c05a6e9f6c73fd4c13","blob":"18da89bf61740a91931c13f2475fe30299fe10b8"},"1.17.47":{"volume":1,"file":17,"heading":17,"first":47,"last":47,"startByte":5203,"endByte":5428,"sha256":"b7068c9d841e3201faf0efa9f59d6c67ca09a572b16f80d4cc6692a79bf2ea87","fileSha256":"cff4455161c9a4a8c91d77d81e0ba158b3c2a85a1d9a08c05a6e9f6c73fd4c13","blob":"18da89bf61740a91931c13f2475fe30299fe10b8"},"1.19.51-58":{"volume":1,"file":19,"heading":19,"first":51,"last":58,"startByte":5759,"endByte":7056,"sha256":"76554261755076f15c852890af642304080046f30b9021527f8fca959715e96b","fileSha256":"1d7fbe3d6feda9b8931ddbb2221ec5060aea42d5bdec9ae73f93d12b5631314d","blob":"39f4166a888c4b3854ad7176257981909dace406"},"1.19.51-61":{"volume":1,"file":19,"heading":19,"first":51,"last":61,"startByte":5759,"endByte":7278,"sha256":"4405c22fdbe4fd371728f538af2fe4b0a8f1dbc362417e67a1bff9e6b1c907ee","fileSha256":"1d7fbe3d6feda9b8931ddbb2221ec5060aea42d5bdec9ae73f93d12b5631314d","blob":"39f4166a888c4b3854ad7176257981909dace406"},"1.19.57-61":{"volume":1,"file":19,"heading":19,"first":57,"last":61,"startByte":6704,"endByte":7278,"sha256":"c25819e03f16f39c5778035f450f695e78a7b17375cf71ac48f8ef770eebe5d7","fileSha256":"1d7fbe3d6feda9b8931ddbb2221ec5060aea42d5bdec9ae73f93d12b5631314d","blob":"39f4166a888c4b3854ad7176257981909dace406"},"1.20.34-39":{"volume":1,"file":20,"heading":20,"first":34,"last":39,"startByte":3960,"endByte":4427,"sha256":"eefc4f81e90bb2dd101c20cc02404d8d79ade5023dd23cbd62fb7f697f39f4a0","fileSha256":"53b8b76e0133c0b871442e3cd759cf212067798928d345217e5b09be9d6368d9","blob":"e18d5f42cad29ae8e195ebd804ff515aaa30f620"},"1.20.40-44":{"volume":1,"file":20,"heading":20,"first":40,"last":44,"startByte":4428,"endByte":5185,"sha256":"918c809d136f5b227c9580e08718f20d176cdc14b99345b02a2725bc7b94b479","fileSha256":"53b8b76e0133c0b871442e3cd759cf212067798928d345217e5b09be9d6368d9","blob":"e18d5f42cad29ae8e195ebd804ff515aaa30f620"},"1.20.49-63":{"volume":1,"file":20,"heading":20,"first":49,"last":63,"startByte":5670,"endByte":7646,"sha256":"4ef072eef2c5f426dc5fcb6c245273d44ff9f8cd2780850656b28ea384f79bcf","fileSha256":"53b8b76e0133c0b871442e3cd759cf212067798928d345217e5b09be9d6368d9","blob":"e18d5f42cad29ae8e195ebd804ff515aaa30f620"},"1.21.11-20":{"volume":1,"file":21,"heading":21,"first":11,"last":20,"startByte":1123,"endByte":2452,"sha256":"a2e73b30a610156639b1ca1f2e61f6ca3cdc777411e075f63075da1b008e897a","fileSha256":"9ba1de0763caf87282d91594f941a57c3b3cbf79af51fab79c27320e4df51db3","blob":"749e31ed83e26ad761f14b47dc69889e7fa2fef2"},"1.21.11-22":{"volume":1,"file":21,"heading":21,"first":11,"last":22,"startByte":1123,"endByte":2586,"sha256":"65772d64b41c8873c7bbc31cae8fba4033d68e05b8552dae1a352409800f1d72","fileSha256":"9ba1de0763caf87282d91594f941a57c3b3cbf79af51fab79c27320e4df51db3","blob":"749e31ed83e26ad761f14b47dc69889e7fa2fef2"},"1.21.2-3":{"volume":1,"file":21,"heading":21,"first":2,"last":3,"startByte":55,"endByte":281,"sha256":"ee2e6436ffeed79ede73cb078298566d98d305d267dafa4f62ab27038f8a4d50","fileSha256":"9ba1de0763caf87282d91594f941a57c3b3cbf79af51fab79c27320e4df51db3","blob":"749e31ed83e26ad761f14b47dc69889e7fa2fef2"},"1.21.35-42":{"volume":1,"file":21,"heading":21,"first":35,"last":42,"startByte":3754,"endByte":4505,"sha256":"01cc43dc95fad89ab476d2258c5ee8f9d129feadcf0a9d96250eefa2942e1314","fileSha256":"9ba1de0763caf87282d91594f941a57c3b3cbf79af51fab79c27320e4df51db3","blob":"749e31ed83e26ad761f14b47dc69889e7fa2fef2"},"1.21.6":{"volume":1,"file":21,"heading":21,"first":6,"last":6,"startByte":473,"endByte":722,"sha256":"fdfc958f4bcaea9c1053141fbca76e7e4046a926ad015725ebe853352f40e75c","fileSha256":"9ba1de0763caf87282d91594f941a57c3b3cbf79af51fab79c27320e4df51db3","blob":"749e31ed83e26ad761f14b47dc69889e7fa2fef2"},"1.23.29-31":{"volume":1,"file":23,"heading":23,"first":29,"last":31,"startByte":2770,"endByte":3138,"sha256":"58866d916dc50ab5e248ec4798753faa4d1c99ecfc95eb51ef58c01fa4833210","fileSha256":"cab51d9e6b0df057e385d2d25d89f8b90a745eeb362e73ba63e302ccbc0b407b","blob":"4bc82e89c3f9d0e7afe0f6aaae0ad96a4edfd24e"},"1.23.36":{"volume":1,"file":23,"heading":23,"first":36,"last":36,"startByte":3512,"endByte":3800,"sha256":"1f25e76a79a059bd388fd0db9b3eba7c9497a27e4ed5e2b123efb0f9c74607ea","fileSha256":"cab51d9e6b0df057e385d2d25d89f8b90a745eeb362e73ba63e302ccbc0b407b","blob":"4bc82e89c3f9d0e7afe0f6aaae0ad96a4edfd24e"},"1.23.41":{"volume":1,"file":23,"heading":23,"first":41,"last":41,"startByte":4204,"endByte":4450,"sha256":"f0741fdb3935e258fc36ad0e06647cbf1f90bed3215d78b6c6221dba47f09ec3","fileSha256":"cab51d9e6b0df057e385d2d25d89f8b90a745eeb362e73ba63e302ccbc0b407b","blob":"4bc82e89c3f9d0e7afe0f6aaae0ad96a4edfd24e"},"1.23.47":{"volume":1,"file":23,"heading":23,"first":47,"last":47,"startByte":5095,"endByte":5368,"sha256":"5d310a3ae9c6ffca4db1227444e83cb2a07e63cfc460360e46829c8b22156f6e","fileSha256":"cab51d9e6b0df057e385d2d25d89f8b90a745eeb362e73ba63e302ccbc0b407b","blob":"4bc82e89c3f9d0e7afe0f6aaae0ad96a4edfd24e"},"1.23.67":{"volume":1,"file":23,"heading":23,"first":67,"last":67,"startByte":7956,"endByte":8121,"sha256":"1897be96e07e841f2159427e0c6e87e3c9d3ea00221bfce8d38d9e92b53e75ec","fileSha256":"cab51d9e6b0df057e385d2d25d89f8b90a745eeb362e73ba63e302ccbc0b407b","blob":"4bc82e89c3f9d0e7afe0f6aaae0ad96a4edfd24e"},"1.26.14-15":{"volume":1,"file":26,"heading":26,"first":14,"last":15,"startByte":1372,"endByte":2375,"sha256":"14abca8bb3b7e6442de1b79c0dc1d5bd715658a6409e0459ebb3c96120b5afab","fileSha256":"f9b2b7dca1f89441e0c4ca1753127daa1ce854bae503a30477e5556a6448f9d1","blob":"0db74f2270a1f4fd63bf04d08e47845e0a60fed9"},"1.26.3-4":{"volume":1,"file":26,"heading":26,"first":3,"last":4,"startByte":83,"endByte":393,"sha256":"340d24448b3780dbb94af37cc8e117286da129eefc1256169e2268778849932a","fileSha256":"f9b2b7dca1f89441e0c4ca1753127daa1ce854bae503a30477e5556a6448f9d1","blob":"0db74f2270a1f4fd63bf04d08e47845e0a60fed9"},"1.26.5-8":{"volume":1,"file":26,"heading":26,"first":5,"last":8,"startByte":394,"endByte":802,"sha256":"6a0d181c3c79b04a5af0d573eb4c676f00cc98e7b1c234d4db942b1670a1e071","fileSha256":"f9b2b7dca1f89441e0c4ca1753127daa1ce854bae503a30477e5556a6448f9d1","blob":"0db74f2270a1f4fd63bf04d08e47845e0a60fed9"},"1.39.56-58":{"volume":1,"file":39,"heading":39,"first":56,"last":58,"startByte":6646,"endByte":7071,"sha256":"84acc5145d980e8f78f325421108c1bbed209d651530f5ed840e4cea939b3c0a","fileSha256":"085d706c15673a719e07530aa4922df1658191533382d935bdc4ff3528e8ab6e","blob":"40373dd6c9aff15b8d692c639fbae3340c37fac4"},"1.45.35":{"volume":1,"file":45,"heading":45,"first":35,"last":35,"startByte":4117,"endByte":4228,"sha256":"335236f379c1784d4ce425a4cdd753153294950fc8079105c675445dcc3dc559","fileSha256":"ee037bceda0d0cd89d935f04bdc962a04ecd94829ae6882ff770677e71ffdfa8","blob":"1dd79397a76a3853735c59940b91dbbaffce71cd"},"1.47.9-14":{"volume":1,"file":47,"heading":47,"first":9,"last":14,"startByte":521,"endByte":1090,"sha256":"a98dea677cf75c4e118f418e3704bfd6f98bcec4b91c6c874711b6bc0ffcc5ac","fileSha256":"f628ceb2fb959747ca016878ffd0bd5dbf3c44ddacf80247d4b432730a5da437","blob":"2e0dc0190e89429d88b3f456f829527741e7a940"},"1.58.49-55":{"volume":1,"file":58,"heading":58,"first":49,"last":55,"startByte":6297,"endByte":8193,"sha256":"5fa8d6720fdc72e3184d4edf87aaa401230fadf3c3d2c7b898431246654ade9d","fileSha256":"e801442a50f69ac35ba8c77cc23b59c64514fbca7a687d3362dbb09caa19534d","blob":"e6b5215c4fea8e70d9c15066369b8975edab6355"},"1.58.53-57":{"volume":1,"file":58,"heading":58,"first":53,"last":57,"startByte":7150,"endByte":8618,"sha256":"095884b4d55b15b13cc1503a4af11d087515589578bee8b22419a3b4435f413d","fileSha256":"e801442a50f69ac35ba8c77cc23b59c64514fbca7a687d3362dbb09caa19534d","blob":"e6b5215c4fea8e70d9c15066369b8975edab6355"},"1.58.57-63":{"volume":1,"file":58,"heading":58,"first":57,"last":63,"startByte":8306,"endByte":10262,"sha256":"773926224ed7eff75504ba2303e4153d41b5d1473bae1cc957d8650afa7dece3","fileSha256":"e801442a50f69ac35ba8c77cc23b59c64514fbca7a687d3362dbb09caa19534d","blob":"e6b5215c4fea8e70d9c15066369b8975edab6355"},"1.60.43-44":{"volume":1,"file":60,"heading":60,"first":43,"last":44,"startByte":4428,"endByte":4711,"sha256":"1a938ef721b978e7361efff84e72506b510b23e76a88ae7ddbe4451e218f9f88","fileSha256":"7d0897ac2381acce12212c53ad03ef679cfd3ce78d57e470d0930863ba837298","blob":"fa0893d80a195ac9e437fc0b023e0b64b13c9b6c"},"1.60.49-53":{"volume":1,"file":60,"heading":60,"first":49,"last":53,"startByte":5214,"endByte":5893,"sha256":"74a6c90714545bc829d1e335d9e12107061c912d945fcc584b2913d3bd66e159","fileSha256":"7d0897ac2381acce12212c53ad03ef679cfd3ce78d57e470d0930863ba837298","blob":"fa0893d80a195ac9e437fc0b023e0b64b13c9b6c"},"1.60.68-69":{"volume":1,"file":60,"heading":60,"first":68,"last":69,"startByte":7453,"endByte":7697,"sha256":"fd37b327970e0713a64b5007ce75f99505ffe7f290bcdd0dba42ddcb49ac57b4","fileSha256":"7d0897ac2381acce12212c53ad03ef679cfd3ce78d57e470d0930863ba837298","blob":"fa0893d80a195ac9e437fc0b023e0b64b13c9b6c"},"1.62.67-69":{"volume":1,"file":62,"heading":62,"first":67,"last":69,"startByte":7560,"endByte":8045,"sha256":"6928e101b5219d87dc1a2f245ed1fd18fc559fdd822dc234b32d433c9e512ce2","fileSha256":"5ec2bfe55568c2cac5ee92adebabd5bbcd3333fa942c3424d515ee0e2a3673a6","blob":"cd2d7e2fa66515b925153c720be34d6cfae4e70f"},"1.62.68":{"volume":1,"file":62,"heading":62,"first":68,"last":68,"startByte":7660,"endByte":7828,"sha256":"d2ddb760c8471336b9c94600f787f720087aa324373efe733269c64a061aeae9","fileSha256":"5ec2bfe55568c2cac5ee92adebabd5bbcd3333fa942c3424d515ee0e2a3673a6","blob":"cd2d7e2fa66515b925153c720be34d6cfae4e70f"},"1.62.69":{"volume":1,"file":62,"heading":62,"first":69,"last":69,"startByte":7829,"endByte":8045,"sha256":"c739390a9f530f098ff644f11ad86b4491a5431f6a410fe3aaeaf13cd3122d64","fileSha256":"5ec2bfe55568c2cac5ee92adebabd5bbcd3333fa942c3424d515ee0e2a3673a6","blob":"cd2d7e2fa66515b925153c720be34d6cfae4e70f"},"1.63.84-92":{"volume":1,"file":63,"heading":63,"first":84,"last":92,"startByte":10463,"endByte":11296,"sha256":"abee726e00ddcace1dae31307b94a8c7792ad7fb0e63b995490871c7286f4df1","fileSha256":"3049ba7195ba282af45db306924e2a550a958edcf17c6513e6e12708f0de057d","blob":"70bee30a7b3984a1a363eb199959fa465b4b2b54"},"1.63.87-92":{"volume":1,"file":63,"heading":63,"first":87,"last":92,"startByte":10892,"endByte":11296,"sha256":"fc2bad2494c21a6fe2e20d121e100e2ba2a34bb51e7dced420cbe8163175964a","fileSha256":"3049ba7195ba282af45db306924e2a550a958edcf17c6513e6e12708f0de057d","blob":"70bee30a7b3984a1a363eb199959fa465b4b2b54"},"1.64.27":{"volume":1,"file":64,"heading":64,"first":27,"last":27,"startByte":2330,"endByte":2450,"sha256":"46ef686698bb3f415c02126c95c47155904dc25c74c47ce10e22af6fccda5f70","fileSha256":"7788b4418bb377940e663857724543b926ab57ba3694d85f4812dfa7b4832703","blob":"caa4186c262c409f0107c50d6c3f897e761a28c3"},"1.64.28-30":{"volume":1,"file":64,"heading":64,"first":28,"last":30,"startByte":2451,"endByte":2771,"sha256":"d5ba248d84d492c646393fcb048866e681ead4e86f57c4722483db9471e0515c","fileSha256":"7788b4418bb377940e663857724543b926ab57ba3694d85f4812dfa7b4832703","blob":"caa4186c262c409f0107c50d6c3f897e761a28c3"},"1.64.33-35":{"volume":1,"file":64,"heading":64,"first":33,"last":35,"startByte":2978,"endByte":3529,"sha256":"d1da7395c27813c503ca965557400d136a3aa5031e5169b6e149b9ec89d97626","fileSha256":"7788b4418bb377940e663857724543b926ab57ba3694d85f4812dfa7b4832703","blob":"caa4186c262c409f0107c50d6c3f897e761a28c3"},"1.64.5-8":{"volume":1,"file":64,"heading":64,"first":5,"last":8,"startByte":205,"endByte":688,"sha256":"e9468d1c6f65d2ee164dc8ea9496630f331673d0eae1bfca2df7ea0673dd5263","fileSha256":"7788b4418bb377940e663857724543b926ab57ba3694d85f4812dfa7b4832703","blob":"caa4186c262c409f0107c50d6c3f897e761a28c3"},"1.64.69-72":{"volume":1,"file":64,"heading":64,"first":69,"last":72,"startByte":7427,"endByte":7730,"sha256":"93b1c6e717174e4e0dc2aabfb597f269bcfe19da7c4e322a199404104721b849","fileSha256":"7788b4418bb377940e663857724543b926ab57ba3694d85f4812dfa7b4832703","blob":"caa4186c262c409f0107c50d6c3f897e761a28c3"},"1.71.23-27":{"volume":1,"file":71,"heading":71,"first":23,"last":27,"startByte":2128,"endByte":2966,"sha256":"1eb4d9ed390161fbf9cb2c1c6be66c0e09ece276f9c28a213a988867b3b5c2e0","fileSha256":"9605d0d2a6fc9b12a1d05a053cf294b1ab6037d537a0f9e0c4b4b09d29f5cdb1","blob":"405702a2b6f94ff380952a609d1e8df2eb78d840"},"1.71.24-26":{"volume":1,"file":71,"heading":71,"first":24,"last":26,"startByte":2294,"endByte":2740,"sha256":"61eb012c933f962aec0fde035dd41f012e99603575caa928452a039f9f0489e8","fileSha256":"9605d0d2a6fc9b12a1d05a053cf294b1ab6037d537a0f9e0c4b4b09d29f5cdb1","blob":"405702a2b6f94ff380952a609d1e8df2eb78d840"},"1.71.28":{"volume":1,"file":71,"heading":71,"first":28,"last":28,"startByte":2967,"endByte":3120,"sha256":"736762fc4676f5d2a66b668e54f0213c503dc680e74fc374ae2b1931ce04ada1","fileSha256":"9605d0d2a6fc9b12a1d05a053cf294b1ab6037d537a0f9e0c4b4b09d29f5cdb1","blob":"405702a2b6f94ff380952a609d1e8df2eb78d840"},"1.79.38":{"volume":1,"file":79,"heading":79,"first":38,"last":38,"startByte":3919,"endByte":4138,"sha256":"bc74a332ce39812183af8849c357c0f71801a188e60b7dcc782eb82d577f5be5","fileSha256":"9b78d32b0685f40a80f0ef5196ebb300c42c2ba5d2d642c41c7a9e46bf805abf","blob":"e0814dc2ce9bdd8867bbdf68774bcd0e0ec49f46"},"1.79.7":{"volume":1,"file":79,"heading":79,"first":7,"last":7,"startByte":552,"endByte":756,"sha256":"272ab4d71d4a882465d580834168627443df0016f62b86b68c1ad527b46ffb0c","fileSha256":"9b78d32b0685f40a80f0ef5196ebb300c42c2ba5d2d642c41c7a9e46bf805abf","blob":"e0814dc2ce9bdd8867bbdf68774bcd0e0ec49f46"},"2.27.130":{"volume":2,"file":27,"heading":27,"first":130,"last":130,"startByte":13206,"endByte":13275,"sha256":"489fd4ad0180f0c5af77234a1c73ebae432451db0d914ae8e51ac8a99cc37345","fileSha256":"300375ee4bf7d5a1a1cddc08e631d24cef119768dc36f58a69a0e9956249d0cb","blob":"abca9971352b39c307775ffb8549975c5207da75"},"2.27.135-140":{"volume":2,"file":27,"heading":27,"first":135,"last":140,"startByte":13670,"endByte":14245,"sha256":"aa0cd99a8273e8b0531c0de500026fed1ed9981d7c1c1560d081e1415f1dcabd","fileSha256":"300375ee4bf7d5a1a1cddc08e631d24cef119768dc36f58a69a0e9956249d0cb","blob":"abca9971352b39c307775ffb8549975c5207da75"},"2.27.90-93":{"volume":2,"file":27,"heading":27,"first":90,"last":93,"startByte":9290,"endByte":9590,"sha256":"0e58bcda10fc3db3d4a566c6bbb50fb46c5b432663d4fb3b495c07ee6a615217","fileSha256":"300375ee4bf7d5a1a1cddc08e631d24cef119768dc36f58a69a0e9956249d0cb","blob":"abca9971352b39c307775ffb8549975c5207da75"},"2.27.96-99":{"volume":2,"file":27,"heading":27,"first":96,"last":99,"startByte":9869,"endByte":10352,"sha256":"3f3f6b4c5149b407a3c5529011043394b10a14e37c4ed57bfb6989cd27970990","fileSha256":"300375ee4bf7d5a1a1cddc08e631d24cef119768dc36f58a69a0e9956249d0cb","blob":"abca9971352b39c307775ffb8549975c5207da75"},"2.27.97":{"volume":2,"file":27,"heading":27,"first":97,"last":97,"startByte":10014,"endByte":10122,"sha256":"0029285d33695cad6c0bbe389db98f47fcea9680617614c5d428447fccde3fb2","fileSha256":"300375ee4bf7d5a1a1cddc08e631d24cef119768dc36f58a69a0e9956249d0cb","blob":"abca9971352b39c307775ffb8549975c5207da75"},"2.29.21":{"volume":2,"file":29,"heading":29,"first":21,"last":21,"startByte":1658,"endByte":1838,"sha256":"d32d27414719ec1df133a8fde701ab51e88d50f6f617a00f4aac5422d6ce991f","fileSha256":"f9c33f959a45ece5f7f1f13908ae013203cd7f7fc2f85782307f363e3f7f83ae","blob":"37cba65c724d280c678bbf79dbb9874a89aab4b9"},"2.29.25-26":{"volume":2,"file":29,"heading":29,"first":25,"last":26,"startByte":2457,"endByte":2818,"sha256":"2af23d16a6bb7a6559c7a43eefd4690a99626fea68ccf49830798a0bea2e6a03","fileSha256":"f9c33f959a45ece5f7f1f13908ae013203cd7f7fc2f85782307f363e3f7f83ae","blob":"37cba65c724d280c678bbf79dbb9874a89aab4b9"},"2.32.79":{"volume":2,"file":32,"heading":32,"first":79,"last":79,"startByte":7848,"endByte":8169,"sha256":"7d9ce49285462187432ca034c53bdb955bec2630dd0316d6bbf66a91282fe6b5","fileSha256":"385fa5dba348e195b3c8147bc67cc4047c9789d4ec01608517b1ff8052890e0e","blob":"17eb76922fc69d17ba7d2cf5d1fcec1c8b8852e7"},"2.32.80-81":{"volume":2,"file":32,"heading":32,"first":80,"last":81,"startByte":8170,"endByte":8564,"sha256":"3d456782b684d6eb917ce08e7d34c88925e3b526e8e7e60deb6b5c233254222f","fileSha256":"385fa5dba348e195b3c8147bc67cc4047c9789d4ec01608517b1ff8052890e0e","blob":"17eb76922fc69d17ba7d2cf5d1fcec1c8b8852e7"},"2.34.9-11":{"volume":2,"file":34,"heading":34,"first":9,"last":11,"startByte":575,"endByte":982,"sha256":"a830ced4d468b8378fa3b3b66421eb5607de2a901cab045b5dcc9722fdc4a877","fileSha256":"b26f51f290559e49c4c7e874091f76a1c75b34bf84499ffa8d21f16c61877f7d","blob":"85f497cf52885a721a635a0ffe581c42deb31758"},"3.199.77-82":{"volume":3,"file":199,"heading":199,"first":77,"last":82,"startByte":7633,"endByte":8349,"sha256":"a923b374e2f6a879a82ea2e61d902a8a8fb1823c899afc8a9ee6148955e81592","fileSha256":"43f4651610145a37854d3290b0576565dfa6776e22a32d7888acabb5275e7e88","blob":"c1f2fbfde8f2987c7fa1da283720e8ca046b50da"},"3.201.27-31":{"volume":3,"file":201,"heading":201,"first":27,"last":31,"startByte":2636,"endByte":3147,"sha256":"7ea128e1f4b39daab7cf61eb9c2041fc65fa953729e2c32737da3346f2bd76be","fileSha256":"d7af0a09e25e092e21298a3bfe382f4610533b41748cca74cb9b45743a863c3d","blob":"0c241afef91ebe9431ecee3eed6df59b3dc45329"},"3.5.30-34":{"volume":3,"file":5,"heading":5,"first":30,"last":34,"startByte":3338,"endByte":3897,"sha256":"0d1d55ae5dd42eed187770c50d0921255d0c4a40763d0b6ba6a55ae931e3000a","fileSha256":"265a27739e01447b3b30a75c2fe62e59b3d2b44651d1528579e1858e41a5d0da","blob":"c39bfb2a744d6606e6a914f44cf486ad4099c1c7"},"3.5.32-34":{"volume":3,"file":5,"heading":5,"first":32,"last":34,"startByte":3577,"endByte":3897,"sha256":"76caedb08983d27374007467cc7bef9d801feed8179d40c643d000f63d041f7c","fileSha256":"265a27739e01447b3b30a75c2fe62e59b3d2b44651d1528579e1858e41a5d0da","blob":"c39bfb2a744d6606e6a914f44cf486ad4099c1c7"},"3.5.35":{"volume":3,"file":5,"heading":5,"first":35,"last":35,"startByte":3898,"endByte":4018,"sha256":"8df4303fa5934e30e127363f0792e8b35c6d617014eb54286e3637b4903fce13","fileSha256":"265a27739e01447b3b30a75c2fe62e59b3d2b44651d1528579e1858e41a5d0da","blob":"c39bfb2a744d6606e6a914f44cf486ad4099c1c7"},"3.5.35-38":{"volume":3,"file":5,"heading":5,"first":35,"last":38,"startByte":3898,"endByte":4249,"sha256":"e8800be7c47fe44425acdb97d0da2a6698e4c4d3a1c658ffcb94bc7f9eb42fbc","fileSha256":"265a27739e01447b3b30a75c2fe62e59b3d2b44651d1528579e1858e41a5d0da","blob":"c39bfb2a744d6606e6a914f44cf486ad4099c1c7"},"3.5.41-42":{"volume":3,"file":5,"heading":5,"first":41,"last":42,"startByte":4441,"endByte":4808,"sha256":"5f3fa5f82f8383219efae73b0ae61bf880b6290f4cc5b6135f9558ae3a1d7556","fileSha256":"265a27739e01447b3b30a75c2fe62e59b3d2b44651d1528579e1858e41a5d0da","blob":"c39bfb2a744d6606e6a914f44cf486ad4099c1c7"},"3.5.42":{"volume":3,"file":5,"heading":5,"first":42,"last":42,"startByte":4691,"endByte":4808,"sha256":"3df93d858cc6307cb50ea883b225b17d9d44645b55ee3778f2b7f503adbd8cde","fileSha256":"265a27739e01447b3b30a75c2fe62e59b3d2b44651d1528579e1858e41a5d0da","blob":"c39bfb2a744d6606e6a914f44cf486ad4099c1c7"},"3.5.42-45":{"volume":3,"file":5,"heading":5,"first":42,"last":45,"startByte":4691,"endByte":5258,"sha256":"32a1c8721656492c99a6066678ef6d7ae84e6c7e22a6d07225ecf6fa69b70364","fileSha256":"265a27739e01447b3b30a75c2fe62e59b3d2b44651d1528579e1858e41a5d0da","blob":"c39bfb2a744d6606e6a914f44cf486ad4099c1c7"},"3.5.50-52":{"volume":3,"file":5,"heading":5,"first":50,"last":52,"startByte":5746,"endByte":6129,"sha256":"2730aaa2aaa980dbec7ce858176cf29fef5980e93fe36b03e97488d624e982f4","fileSha256":"265a27739e01447b3b30a75c2fe62e59b3d2b44651d1528579e1858e41a5d0da","blob":"c39bfb2a744d6606e6a914f44cf486ad4099c1c7"},"4.348.31-32":{"volume":4,"file":348,"heading":349,"first":31,"last":32,"startByte":2805,"endByte":2956,"sha256":"baefd5383b4cafa8ea4cf1ea2b82b6026d72f864d75b3d63f3f8158e4f6d4439","fileSha256":"1e1c81bebc6333ef008662ecb2cdfd50f5d1a1e16e3ac95fdde3e7d01f0cf213","blob":"8dbf9d7fe05b1b1ec43885b37885a2e3e9045971"},"4.348.74":{"volume":4,"file":348,"heading":349,"first":74,"last":74,"startByte":7516,"endByte":7732,"sha256":"3122eaaa57dd9609dd776e4496b0a092afa57ff1f000bb49440dd3c1374e91e6","fileSha256":"1e1c81bebc6333ef008662ecb2cdfd50f5d1a1e16e3ac95fdde3e7d01f0cf213","blob":"8dbf9d7fe05b1b1ec43885b37885a2e3e9045971"},"4.348.79-83":{"volume":4,"file":348,"heading":349,"first":79,"last":83,"startByte":7968,"endByte":8518,"sha256":"b61fbf12c175effc3e5d2e2546ef20fdc001b2e439811ee018c294f369f82829","fileSha256":"1e1c81bebc6333ef008662ecb2cdfd50f5d1a1e16e3ac95fdde3e7d01f0cf213","blob":"8dbf9d7fe05b1b1ec43885b37885a2e3e9045971"},"4.348.83":{"volume":4,"file":348,"heading":349,"first":83,"last":83,"startByte":8323,"endByte":8518,"sha256":"8585d0094a56f9e8de4e955c65b85616d2f74e3072e35116844f3be456d5ed9a","fileSha256":"1e1c81bebc6333ef008662ecb2cdfd50f5d1a1e16e3ac95fdde3e7d01f0cf213","blob":"8dbf9d7fe05b1b1ec43885b37885a2e3e9045971"},"4.348.85-87":{"volume":4,"file":348,"heading":349,"first":85,"last":87,"startByte":8613,"endByte":8798,"sha256":"9c80f315b193b104cd6a96e3a689f78e5413551ca84a0d193a4d3f168b80f7d2","fileSha256":"1e1c81bebc6333ef008662ecb2cdfd50f5d1a1e16e3ac95fdde3e7d01f0cf213","blob":"8dbf9d7fe05b1b1ec43885b37885a2e3e9045971"},"4.348.85-92":{"volume":4,"file":348,"heading":349,"first":85,"last":92,"startByte":8613,"endByte":9148,"sha256":"37f7cb211f6099e1c0fab78de79c3fab35ab1275d0fb1066310bbacabc43ccbb","fileSha256":"1e1c81bebc6333ef008662ecb2cdfd50f5d1a1e16e3ac95fdde3e7d01f0cf213","blob":"8dbf9d7fe05b1b1ec43885b37885a2e3e9045971"},"4.348.87-92":{"volume":4,"file":348,"heading":349,"first":87,"last":92,"startByte":8672,"endByte":9148,"sha256":"295706ae28f3ea5881aabf34af6e62d9e1c2b5123288682044a1186607e53470","fileSha256":"1e1c81bebc6333ef008662ecb2cdfd50f5d1a1e16e3ac95fdde3e7d01f0cf213","blob":"8dbf9d7fe05b1b1ec43885b37885a2e3e9045971"},"4.52.45-61":{"volume":4,"file":52,"heading":52,"first":45,"last":61,"startByte":7274,"endByte":9252,"sha256":"2d48994d33cc0113d9e18546803c5a3c817e111884c36516ea644bd2e5965dbc","fileSha256":"9e44dd698ade9bbb803ad1a4cea40c9c6b77fbb3a2d8579d75785b6545525699","blob":"4171820781d470c483783eca6eb6f3f71b38248a"},"4.67.5-9":{"volume":4,"file":67,"heading":67,"first":5,"last":9,"startByte":373,"endByte":926,"sha256":"5fe9f373c8f6b8c01f82d8bcf16396cf4150a0888aa076de397945360cd105cb","fileSha256":"5d41ddde194e68dbade0f38475a1ee60992c6e5370bc484751954782e1f9dfbe","blob":"d5b17514be22600912e28c1dccda87cbeb233fc5"},"4.68.36-41":{"volume":4,"file":68,"heading":68,"first":36,"last":41,"startByte":3878,"endByte":4759,"sha256":"cd42cf0541e9acff7908ba775a286c968a5a1e4443a5f984c2b908d422a4a696","fileSha256":"6845bd0d849e2a9adbf1bc83912414fb08c849aa9ed5477c0ecdddfd6c08f794","blob":"ae732b2ddd3b4fefaa4d9030a7ab3eb04eb24434"},"5.331.1-2":{"volume":5,"file":331,"heading":332,"first":1,"last":2,"startByte":0,"endByte":139,"sha256":"9826fb1d1c85d80101c26ee59a97c146626b097eeb2a1725b15a5c633cd7883f","fileSha256":"0d34c51f3ec189b9fca9714cd82377437f1b5ff22a68d8cf581947d9047f9eec","blob":"b47f4d704b8597fd1cdac0226a2e9e33a191d5e6"},"5.518.1":{"volume":5,"file":518,"heading":523,"first":1,"last":1,"startByte":0,"endByte":36,"sha256":"bc11aaaa51aa8a6b73044226afffa818aed51af4fcf077f757f9a72b39e015e7","fileSha256":"85542d25e4b3b7760bc046033f26d597f6c2fc64c83754e12abf1ecf9700c46b","blob":"099d4d9a306af2bd91c7ef21f11a63a967c06df2"},"5.520.1":{"volume":5,"file":520,"heading":523,"first":1,"last":1,"startByte":0,"endByte":36,"sha256":"445be2eb01957d12510062d3598af22dde902dd25914b50c5039d89a9a882176","fileSha256":"f651e1df68c7b1846877a5cf858b367ce126d1a02d22de10832827eb0e28079e","blob":"437dfa9a45f4d88fefe33cd338277ef0c255a8f7"},"6.12.33-36":{"volume":6,"file":12,"heading":12,"first":33,"last":36,"startByte":3641,"endByte":4025,"sha256":"8243152cc4da8a52b5511aa9c94a4fe5e39851b96a4e163bd1e8486e2288171d","fileSha256":"ec8ccf74ec9bb37776034fe22d61f54dd3ce5554fd3fe05459b90e8e6e5e7ea2","blob":"8caf09d0798ef23ae9e6cc7b8a18f08c3f32e313"},"6.174.75-81":{"volume":6,"file":174,"heading":174,"first":75,"last":81,"startByte":6578,"endByte":7364,"sha256":"4e126443dbf91c33f799d28919da192aab0c37d74e722c043e2639c1d3d249ea","fileSha256":"cac2974b0d8e6403f2cd03e3ec2343227fa895aa7d73115c0275b0dc95baf5cb","blob":"03a09afb5787a39a563a449ad410d04d88f0cbfa"}},"book":"johnnyzhang-eng/gu-derivation@30d1bdc087c14e40a91e89be39f7a37f7f65daa9","bookFingerprint":"90776a790d951633740a7bd973449679e87362bf6c420f8634d86419199dfa81","previewVersion":3}</script>
+<script>'use strict';
+// This preview has no authority to publish facts. It projects pending records only.
+// The browser, machine example, static chapter tables and export tests use this projection.
+const Reader = (() => {
+  const limits = [199,206,244,372,945,368];
+  const volumes = ['魔性不改','魔子出山','魔头乱世','魔君纵横','魔王雄霸','魔尊永生'];
+  const key = (v,f) => v * 10000 + f;
+  const cutoff = at => {
+    if(at==='all')return Infinity;
+    if(!/^[1-6]-[1-9]\d{0,2}$/.test(at))return 0;
+    const [v,f]=at.split('-').map(Number);
+    return f<=limits[v-1] ? key(v,f) : 0;
+  };
+  const norm = s=>String(s).normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+  const find = (items,term) => {
+    const query=norm(term);
+    return query ? items.filter(e=>e.search.some(t=>norm(t).includes(query))) : items;
+  };
+  function project(data,e,end){
+    const all=new Map(e.claims.map(c=>[c.id,c]));
+    const active=new Map(),visiting=new Set();
+    function keep(id){
+      if(active.has(id))return active.get(id);
+      if(visiting.has(id))throw new Error('循环依赖 '+id);
+      const c=all.get(id);
+      if(!c || c.review!=='pending' || !c.refs.length)return false;
+      visiting.add(id);
+      const ok=c.refs.every(k=>{
+        const s=data.sources[k];
+        return s && key(s.volume,s.file)<=end;
+      }) && c.parents.every(k=>all.get(k)?.verdict==='支持' && keep(k))
+        && !(c.fallbackFor || []).some(k=>all.get(k)?.verdict==='支持' && keep(k));
+      visiting.delete(id);
+      active.set(id,ok);
+      return ok;
+    }
+    const visible=e.claims.filter(c=>keep(c.id));
+    const supporting=visible.filter(c=>c.verdict==='支持');
+    const pending=supporting.filter(c=>c.role==='fact'&&c.statement);
+    const locators=supporting.filter(c=>c.role==='locator');
+    if(!pending.length)return null;
+    const allowed=new Set(supporting.map(c=>c.id)),has=k=>allowed.has(k);
+    const select=ids=>ids.filter(id=>has(id)&&all.get(id).role==='fact').map(id=>all.get(id));
+    const name=e.nameNeeds&&!has(e.nameNeeds)?e.early:e.name;
+    const terms=e.aliases.filter(a=>has(a.claim)).flatMap(a=>a.terms);
+    const category=data.topics.find(t=>t.id===e.category).label;
+    const aliases=Array.from(new Set([category,...terms]));
+    const question=e.questionNeeds&&!has(e.questionNeeds)?'读到这里，书中交代了什么？':e.question;
+    // A chapter can add a setting, never promote a character case into an entry.
+    const intro=select(e.lead);
+    const lead=intro.length?intro:[pending[0]];
+    const withoutLead=rows=>rows.filter(c=>!lead.includes(c));
+    const simulation=e.simulation?.parents.every(has)?e.simulation:null;
+    return {
+      id:e.id,name,category,aliases,question,pending,locators,
+      issues:visible.filter(c=>c.verdict!=='支持'),simulation,
+      lead,details:withoutLead(select(e.details)),
+      search:[name,...aliases,...pending.flatMap(c=>[c.id,c.relation,c.statement])]
+    };
+  }
+  function list(data,at){
+    const end=cutoff(at);
+    return end?data.entries.map(e=>project(data,e,end)).filter(Boolean):[];
+  }
+  function locationText(s,full=false){
+    return '卷'+s.volume+' · 文件'+s.file+((full||s.heading!==s.file)?' · 题'+s.heading:'')+
+      ' · 行'+s.first+(s.first===s.last?'':'–'+s.last);
+  }
+  function machine(data,e,at,options={}){
+    if(!e)return null;
+    const result={entry:e.name,as_of:at==='all'?'全书':at,answer:null,verified_claims:[]};
+    if(options.draft){
+      const draft={pending:e.pending.map(({fallbackFor,...row})=>row)};
+      if(options.issues&&e.issues.length)draft.issues=e.issues;
+      // A locator has no statement. Include a reference for an active parent even
+      // with the source index closed, so fallback calculations are traceable.
+      const needed=new Set([...draft.pending,...(draft.issues||[])].flatMap(c=>c.parents));
+      const notes=e.locators.filter(c=>options.evidence||needed.has(c.id));
+      if(notes.length)draft.source_locators=notes.map(c=>({id:c.id,role:c.role,relation:c.relation,refs:c.refs,revision:c.revision}));
+      const shown=[...draft.pending,...(draft.issues||[]),...notes];
+      draft.sources=Object.fromEntries([...new Set(shown.flatMap(c=>c.refs))].map(k=>[k,data.sources[k]]));
+      result.editor_preview=draft;
+      if(options.simulation&&e.simulation)result.simulation_example=e.simulation;
+    }
+    return result;
+  }
+  return {limits,volumes,cutoff,list,find,machine,locationText};
+})();
+if(typeof module!=='undefined')module.exports=Reader;</script>
+<script>'use strict';
+// Original diagrams for the three appearance records. Only drawn when the record is in scope.
+function specimen(id) {
+  const defs='<defs>'+
+   '<linearGradient id="leaf" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#94ab83"/><stop offset=".55" stop-color="#638c74"/><stop offset="1" stop-color="#305e51"/></linearGradient>'+
+   '<radialGradient id="pearl" cx=".32" cy=".21" r=".84"><stop stop-color="#fffefa"/><stop offset=".46" stop-color="#f9f8ea"/><stop offset=".76" stop-color="#e6e6d4"/><stop offset=".9" stop-color="#c5cfbd"/><stop offset="1" stop-color="#f6f3dd"/></radialGradient>'+
+   '<radialGradient id="light"><stop stop-color="white"/><stop offset=".28" stop-color="#f6f3d3"/><stop offset=".6" stop-color="#b7c7c0" stop-opacity=".6"/><stop offset="1" stop-color="#779b8a" stop-opacity="0"/></radialGradient>'+
+   '<radialGradient id="shade"><stop stop-color="#112a22" stop-opacity=".55"/><stop offset="1" stop-color="#112a22" stop-opacity="0"/></radialGradient>'+
+   '<linearGradient id="rock" x2=".7" y2="1"><stop stop-color="#a5afa0"/><stop offset="1" stop-color="#475f55"/></linearGradient></defs>';
+  const field='<circle cx="132" cy="104" r="91" fill="#e5ebdc" stroke="#bbb28d" stroke-width=".8"/>'+
+    '<circle cx="132" cy="104" r="86" stroke="#fffef9" stroke-width="1.5" stroke-dasharray="1 4" fill="none"/>'+
+    '<g fill="#b39254"><path d="M37 56q1 6 6 7-5 1-6 7-1-6-6-7 5-1 6-7m184 76q1 6 6 7-5 1-6 7-1-6-6-7 5-1 6-7"/>'+
+    '<circle cx="55" cy="41" r="2"/><circle cx="231" cy="98" r="1.7"/><circle cx="192" cy="30" r="2"/></g>';
+  const leaf='<g transform="rotate(-8 125 123)">'+
+   '<path d="M16 174Q40 61 168 74Q208 79 249 52C215 153 155 184 16 174" fill="url(#leaf)" stroke="#416c57"/>'+
+   '<path d="M16 174Q81 108 173 99Q219 93 249 52Q212 153 136 165Q65 179 16 174" fill="#315c4c" opacity=".5"/>'+
+   '<g fill="none" stroke-linecap="round" stroke="#cad6ae"><path d="M4 184Q75 110 173 99Q219 93 249 52" stroke-width="2"/>'+
+   '<path d="M44 149Q47 118 77 93M66 135Q81 99 113 80M90 123Q111 89 145 74M66 135Q98 151 141 146M44 149Q85 168 116 164M104 116Q138 134 195 128M139 105Q179 119 215 110M180 98Q202 96 229 86M183 97Q190 85 206 75" opacity=".64"/></g></g>';
+  const beetle='<g transform="rotate(-29 130 103)"><ellipse cx="126" cy="125" rx="73" ry="57" fill="url(#shade)"/>'+
+    '<g stroke="#798a79" stroke-linecap="round" stroke-width="4" fill="none"><path d="M95 79l-10-6 1-9M86 111l-12 5-2 6M100 144l-9 9 3 4M164 79l10-6-1-9M173 111l12 5 2 6M159 144l9 9-3 4"/><path stroke="#eeeede" stroke-width="2.7" d="M95 79l-10-6 1-9M86 111l-12 5-2 6M100 144l-9 9 3 4M164 79l10-6-1-9M173 111l12 5 2 6M159 144l9 9-3 4"/></g>'+
+    '<path d="M119 48q-5-11-12-10m33 10q5-11 12-10" stroke="#707f69" stroke-width="1.4" fill="none"/>'+
+    '<ellipse cx="130" cy="58" rx="22" ry="17" fill="url(#pearl)" stroke="#738575"/>'+
+    '<g fill="#5c6e5b"><ellipse cx="112" cy="51" rx="2.1" ry="3.4"/><ellipse cx="148" cy="51" rx="2.1" ry="3.4"/></g>'+
+    '<ellipse cx="130" cy="105" rx="55" ry="53" fill="url(#pearl)" stroke="#738576" stroke-width="1.4"/>'+
+    '<path d="M81 84Q130 58 179 84M130 72Q135 119 130 157" stroke="#aaa88e" fill="none" stroke-width="1.6"/>'+
+    '<path d="M83 85Q130 60 177 85M131 73Q136 119 131 155" stroke="#fffef4" fill="none" stroke-width="1.6"/>'+
+    '<g fill="white"><ellipse cx="103" cy="92" rx="15" ry="7" transform="rotate(-42 103 92)"/><circle cx="93" cy="108" r="3.8"/><path d="M160 78q19 11 17 32-4-21-17-32"/></g></g>';
+  let silk='<ellipse cx="135" cy="133" rx="97" ry="30" fill="url(#shade)"/>';
+  for(const [x,y,r] of [[199,99,13],[185,110,19],[167,117,22],[145,120,24],[122,116,26],[104,106,28],[98,87,29],[93,69,31]]){
+    silk+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="url(#pearl)" stroke="#899480"/>';
+  }
+  silk+='<g fill="#28312b"><ellipse cx="73" cy="66" rx="3.4" ry="5.8"/><ellipse cx="101" cy="71" rx="4.3" ry="6.25"/></g><g fill="white"><circle cx="72" cy="64" r="1.5"/><circle cx="99" cy="69" r="1.7"/><ellipse cx="91" cy="48" rx="11" ry="4"/></g>'+
+   '<path d="M34 112q-13-17 4-28t4-26M48 102q-7-8 2-18t4-24" stroke="#9f9e7d" stroke-width="1.5" stroke-linecap="round" fill="none"/>';
+  const stone='<ellipse cx="132" cy="168" rx="104" ry="22" fill="url(#shade)"/>'+
+   '<path d="M40 157 63 110 115 96 103 131 126 128 110 165 64 172Z" fill="url(#rock)"/>'+
+   '<path d="M40 157 63 110 94 137 64 172M154 162 179 113 202 120 224 151 198 170Z" fill="#5f7568"/>'+
+   '<path d="M154 162 138 134 158 131 149 97 199 119 181 145 198 170Z" fill="url(#rock)"/>'+
+   '<path d="m103 131 23-3-16 37-16-28m60 25 4-31-20 3 9 14" fill="#304e43"/>'+
+   '<circle cx="132" cy="93" r="73" fill="url(#light)"/>'+
+   '<path d="M132 140C105 68 195 82 154 30C213 84 143 72 132 140" fill="#889893"/>'+
+   '<path d="M132 139C104 74 182 88 164 45C189 93 125 80 132 139" fill="white"/>'+
+   '<g fill="#fffef5"><circle cx="116" cy="71" r="3"/><circle cx="141" cy="44" r="2"/><circle cx="163" cy="110" r="2.5"/></g>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 206" aria-hidden="true">'+defs+field+(id==='soul'?stone:leaf+(id==='boar'?beetle:silk))+'</svg>';
+}</script>
+<script>'use strict';
+(() => {
+const data=JSON.parse(document.getElementById('source-data').textContent);
+const $=id=>document.getElementById(id);
+const node=(tag,label,cls)=>{
+  const n=document.createElement(tag);
+  if(label!=null)n.textContent=label;
+  if(cls)n.className=cls;
+  return n;
+};
+const btn=(text,fn,cls='')=>{const b=node('button',text,cls);b.type='button';b.onclick=fn;return b};
+const parseURL=()=>new URLSearchParams(location.hash.slice(1));
+const icons={external:'<path d="M5 11 12 4M6 4h6v6M8 6H3v7h7v-2"/>',read:'<path d="M8 4q-4-2-7-1v10q4-1 7 1 3-2 7-1V3q-3-1-7 1v10"/>'};
+const linkIcon=kind=>'<svg viewBox="0 0 16 16" aria-hidden="true">'+icons[kind]+'</svg>';
+const kinds={'蛊虫':'蛊虫','修炼体系':'修炼','流派与道痕':'道痕','种族与生灵':'生灵','天地法则':'法则','资源与经济':'资源','杀招与传承':'传承','原著全文':'底本','时间线':'纪事'};
+let selected='boar',draft=false,view='read',book='',items=[],current=null;
+let chapter='all',facet='',epoch=0,toast;
+const categoryID=label=>data.topics.find(t=>t.label===label)?.id;
+function say(value){
+  $('notice').textContent=value;$('notice').hidden=false;
+  clearTimeout(toast);toast=setTimeout(()=>$('notice').hidden=true,2400);
+}
+async function digest(bytes){
+  const buf=await crypto.subtle.digest('SHA-256',bytes);
+  return Array.from(new Uint8Array(buf),n=>n.toString(16).padStart(2,'0')).join('');
+}
+async function getBook(param){
+  if(data.book)return data.book;
+  if(!/^[a-zA-Z0-9-]+\/[a-zA-Z0-9_.-]+@[0-9a-f]{40}$/.test(param||''))return '';
+  try{return (await digest(new TextEncoder().encode(param)))===data.bookFingerprint?param:''}
+  catch{return ''}
+}
+function target(s,note){
+  const [r,sha]=book.split('@');
+  const root='https://github.com/'+r+'/blob/'+sha+'/library/';
+  if(note)return root+'docs/EDITION_V1.md#L'+note.line;
+  const volume=encodeURIComponent('第'+s.volume+'卷：'+Reader.volumes[s.volume-1]);
+  const file=encodeURIComponent('第'+s.file+'章.txt');
+  return root+'data/raw/gu-zhen-ren-main/'+volume+'/'+file+'#L'+s.first+(s.first===s.last?'':'-L'+s.last);
+}
+function anchor(s,text,note=null){
+  const a=node('a',text);
+  a.href=target(s,note);a.referrerPolicy='no-referrer';a.rel='noopener noreferrer';a.target='_blank';
+  a.title=(note?'校记 · 行'+note.line:Reader.locationText(s,true))+' · 在 GitHub 中打开';
+  a.insertAdjacentHTML('beforeend',linkIcon('external'));
+  return a;
+}
+function closeSource(){
+  if($('source').open)$('source').close();
+  $('sourceBody').replaceChildren();
+}
+function localFile(section,s){
+  const input=node('input'),label=node('label','选择本地的第'+s.file+'章.txt');
+  input.type='file';input.accept='.txt,text/plain';
+  const result=node('p','只在本机核对文件，匹配后显示所选行。');
+  result.setAttribute('role','status');
+  const passage=node('pre');passage.hidden=true;
+  label.append(input);section.append(label,result,passage);
+  input.onchange=async()=>{
+    passage.textContent='';passage.hidden=true;
+    const f=input.files[0];if(!f)return;
+    try{
+      if(f.size>5000000||!s.fileSha256||await digest(await f.arrayBuffer())!==s.fileSha256){
+        throw Error('文件与试读底本不一致。请核对卷、文件章号和版本。');
+      }
+      if(!section.isConnected||input.files[0]!==f)return;
+      const lines=(await f.text()).split(/\r\n?|\n/);
+      if(!section.isConnected||input.files[0]!==f)return;
+      passage.textContent=lines.slice(s.first-1,s.last).map((l,i)=>(s.first+i)+'　'+l).join('\n');
+      passage.hidden=false;result.className='';result.textContent='已核对文件 · 仅显示所选行';
+    }catch(error){
+      if(!section.isConnected||input.files[0]!==f)return;
+      result.className='msg';result.textContent=error.message.includes('试读底本')?error.message:'无法核对文件，请使用新版浏览器重试。';
+    }
+  };
+}
+function showSource(c){
+  closeSource();
+  $('sourceTitle').textContent=c.relation+' · 查看原文';
+  const body=$('sourceBody');
+  body.append(node('p',book?'点下方位置，在 GitHub 打开对应原文。':'公开试读页只提供原文位置。可用组内链接直达原文，或选择同版的本地章节。'));
+  for(const k of c.refs){
+    const s=data.sources[k],sec=node('section');
+    sec.append(node('h3',Reader.locationText(s,true)));
+    if(book){const a=anchor(s,'查看原文');a.className='cite';sec.append(a)}
+    else localFile(sec,s);
+    body.append(sec);
+  }
+  if(c.note)body.append(noteBlock(c.note));
+  $('source').showModal();
+}
+function noteBlock(note){
+  const p=node('p',note.text+' ','limit');
+  if(book){const a=anchor(null,'查看校记 · 第 '+note.line+' 行',note);a.className='cite';p.append(a)}
+  else p.append('（校记第 '+note.line+' 行）');
+  return p;
+}
+function cite(c,parent,all=false){
+  const first=data.sources[c.refs[0]];
+  if(book){
+    for(const key of (all?c.refs:c.refs.slice(0,1))){
+      const s=data.sources[key],a=anchor(s,all?Reader.locationText(s):'查看原文');
+      a.className='cite';a.dataset.source=key;
+      a.setAttribute('aria-label',c.relation+' · 查看原文 · '+Reader.locationText(s,true));parent.append(a);
+    }
+    if(!all&&c.refs.length>1)parent.append(btn('另 '+(c.refs.length-1)+' 处',()=>showSource(c),'cite'));
+  }else{
+    const label=all?'查看位置与本地原文':'查看原文';
+    const b=btn(label,()=>showSource(c),'cite');
+    b.dataset.source=c.refs[0];b.setAttribute('aria-label',c.relation+' · '+label);b.title=Reader.locationText(first,true);
+    b.insertAdjacentHTML('beforeend',linkIcon('read'));parent.append(b);
+  }
+}
+function paragraph(c){
+  const p=node('p',c.statement);p.dataset.claim=c.id;cite(c,p);return p;
+}
+function fact(c){
+  const row=node('div',null,'fact');row.append(node('h3',c.relation),paragraph(c));return row;
+}
+function section(id,label,aside=''){
+  const el=node('details'),title=node('summary',label),inner=node('div',null,'inside');
+  if(id)el.id=id;
+  if(aside)title.append(node('small',aside));
+  el.append(title,inner);return [el,inner];
+}
+function evidence(c){
+  const [el,body]=section('',c.relation);
+  el.querySelector('summary').append(node('code',c.id+' · r'+c.revision));
+  body.className='bodybox';
+  const type=(c.grade?c.grade+' · ':'')+c.kind+' · '+c.source+' · '+c.verdict;
+  if(c.role==='locator')body.append(node('p','仅供核对原文，不作为通用设定。'));
+  else body.append(node('p',type),node('p',c.condition+'。'+c.limit));
+  if(c.parents.length)body.append(node('p','依据　'+c.parents.join('、')));
+  if(!book)body.append(node('p',c.refs.map(k=>Reader.locationText(data.sources[k],true)).join('　／　')));
+  const line=node('div');cite(c,line,true);body.append(line);
+  if(c.review_reason)body.append(node('p','待核 · '+(c.review_route==='human'?'需成员判断':'常规复核')+' · '+c.review_reason));
+  return el;
+}
+function showMachine(){
+  const options={draft,evidence:Boolean($('evidence')?.open),issues:Boolean($('issues')?.open),simulation:Boolean($('simulation')?.open)};
+  const result=Reader.machine(data,current,chapter,options);
+  $('machine').textContent=result?JSON.stringify(result,null,2):'';
+}
+function prompt(q,scope){
+  const where=chapter==='all'?'六卷全书':'卷'+chapter.split('-')[0]+'文件'+chapter.split('-')[1]+'及以前';
+  return ['请核查《蛊真人》中的一个问题。',q,'限定范围为'+where+'。'+scope,
+    '读同版原文和前后文，注明卷、文件章、原题号、行号。先给一句定义，再按属性直接陈述事实。蛊虫写作用、转数、外形、喂养、限制和升炼。不用人物经历举例，个案仅保留可查证的位置。',
+    '区分叙述、人物说法、计划、结果、前世与此世。推导须列前提。争议、排除项、未证和模拟另列，未知处留空。',
+    '先自查，再请未参与写稿的独立 Agent 核常规项，疑难交给成员。未经相应复核，不写入默认答案。'].join('\n');
+}
+async function copy(value,box){
+  try{await navigator.clipboard.writeText(value);say('已复制')}
+  catch{
+    if(box.select){box.focus();box.select()}
+    else{const r=document.createRange();r.selectNodeContents(box);const s=window.getSelection();s.removeAllRanges();s.addRange(r)}
+    say('内容已选中，请手动复制');
+  }
+}
+function promptBox(target,value){
+  const t=node('textarea');t.readOnly=true;t.rows=7;t.value=value;t.setAttribute('aria-label','核查提示词');
+  target.append(btn('复制提示词',()=>copy(t.value,t),'small'),t);
+}
+
+function extras(e){
+  const box=$('extensions');
+  if(e.issues.length){
+    const [d,inside]=section('issues','争议、未证与纠误',e.issues.length+' 条');
+    for(const c of e.issues){
+      const b=node('div',null,'issue');
+      b.append(node('h3',c.verdict+' · '+c.relation),paragraph(c));
+      if(c.correction)b.append(node('p','纠正　'+c.correction));
+      b.append(node('p',c.limit,'limit'));
+      if(c.note)b.append(noteBlock(c.note));
+      b.append(evidence(c));inside.append(b);
+    }
+    d.ontoggle=showMachine;box.append(d);
+  }
+  if(e.simulation){
+    const [d,inside]=section('simulation','模拟价','另设前提 · C');
+    const s=e.simulation,b=node('div',null,'issue');
+    b.append(node('h3',s.question),node('p',s.assumption),node('p',s.estimate),node('p',s.unknown,'limit'));
+    inside.append(b);d.ontoggle=showMachine;box.append(d);
+  }
+  const [d,inside]=section('evidence','原文索引',(e.pending.length+e.locators.length)+' 项');
+  inside.append(...e.pending.map(evidence));
+  if(e.locators.length){
+    inside.append(node('p','补充出处 · 仅供定位','noteHead'),...e.locators.map(evidence));
+  }
+  d.ontoggle=showMachine;box.append(d);
+  const all=[...e.pending,...e.locators,...e.issues];
+  const dates=[...new Set(all.flatMap(c=>c.refs.map(k=>{
+    const s=data.sources[k];return s.volume*10000+s.file;
+  })))].sort((a,b)=>a-b);
+  if(dates.length>1){
+    const oneVolume=Math.floor(dates[0]/10000)===Math.floor(dates.at(-1)/10000);
+    $('next').append(node('span',oneVolume?'按章读 · 卷'+Math.floor(dates[0]/10000):'按章读'));
+    for(const date of dates){
+      const v=Math.floor(date/10000),f=date%10000,at=v+'-'+f;
+      const b=btn(oneVolume?String(f):'卷'+v+' · '+f,()=>{
+        selected=e.id;$('search').value='';setChapter(at);refresh();goTop();
+      });
+      if(at===chapter)b.setAttribute('aria-current','true');
+      b.title='切到卷'+v+'文件'+f;$('next').append(b);
+    }
+    if(chapter!=='all')$('next').append(btn('全书',()=>{selected=e.id;$('search').value='';setChapter('all');refresh();goTop()}));
+  }
+}
+function draw(e){
+  closeSource();current=e||null;
+  for(const id of ['summary','entryTitle','portrait','facts','extensions','next','category','status','machine'])$(id).replaceChildren();
+  $('hero').classList.remove('illustrated');$('portrait').hidden=true;
+  const promptArea=$('promptbox').querySelector('div');promptArea.replaceChildren();
+  $('ai').open=false;$('promptbox').open=false;
+  $('empty').hidden=!!e;$('article').hidden=!e;
+  $('defaultInfo').hidden=draft;$('draft').hidden=!draft;
+  if(!e){
+    const valid=Boolean(Reader.cutoff(chapter)),literal=$('search').value.trim();
+    const reset=items.length&&(literal||facet);
+    $('empty').querySelector('strong').textContent=!valid?'文件章号超出范围':!items.length?'这时还没有试读条目':literal?'没找到“'+literal+'”':'这个栏目暂无对应条目';
+    $('empty').querySelector('p').textContent=!valid?'请填本卷内的整数章号。':!items.length?'第一批样张从卷一第 17 节开始。':'可以清除栏目和搜索词，或调整阅读范围。';
+    $('recover').textContent=reset?'清除筛选':'查看全部试读目录';
+    $('recover').onclick=()=>{$('search').value='';facet='';if(!reset)setChapter('all');refresh()};
+    document.title='蛊真人 · 设定百科';return;
+  }
+  document.title=e.name+' · 蛊真人设定百科';
+  $('entryTitle').append(e.name);$('category').textContent=e.category;
+  $('status').textContent=draft?'待核试读':'仅已复核';
+  if(draft){
+    const rank=e.pending.find(c=>c.rank||c.classification);
+    if(rank)$('entryTitle').append(node('span',rank.rank||rank.classification,'rank'));
+    else if(e.category==='蛊虫')$('entryTitle').append(node('span','转数待查','rank unknown'));
+    $('summary').append(...e.lead.map(paragraph));
+    if(e.pending.some(c=>c.id===e.id+'.look')){
+      $('portrait').innerHTML=specimen(e.id);
+      $('portrait').append(node('figcaption',e.id==='soul'?'出石时示意':'形貌示意'));
+      $('portrait').hidden=false;$('hero').classList.add('illustrated');
+    }
+    $('facts').append(...e.details.map(fact));extras(e);
+  }
+  promptBox(promptArea,prompt(draft?e.question:'请核查“'+e.name+'”目前能确认的设定。','只在所选阅读进度内作答。'));
+  showMachine();
+}
+function goTop(){
+  const top=$('controls').getBoundingClientRect().top;
+  if(top<0)window.scrollTo(0,Math.max(0,window.scrollY+top-12));
+}
+function expandIndex(open){
+  $('results').classList.toggle('expanded',open);
+  $('foldIndex').textContent=open?'收起目录':'展开目录';
+  $('foldIndex').setAttribute('aria-expanded',String(open));
+}
+function saveURL(){
+  const parts=new URLSearchParams();
+  if(draft)parts.set('draft','1');
+  if(chapter!=='all')parts.set('at',chapter);
+  if($('search').value)parts.set('q',$('search').value);
+  if(facet)parts.set('cat',facet);
+  if(selected&&selected!=='boar')parts.set('entry',selected);
+  if(book&&!data.book)parts.set('book',book);
+  const hash='#'+parts.toString().replace(/%2F/g,'/').replace(/%40/g,'@');
+  try{history.replaceState(null,'',hash)}catch{}
+  $('brand').href='#draft=1'+(book&&!data.book?'&book='+book:'');
+}
+function select(id,visible,focus=false){
+  const e=visible.find(x=>x.id===id)||visible[0];
+  selected=e?.id||'';
+  for(const b of $('results').children)b.setAttribute('aria-current',String(b.dataset.id===selected));
+  draw(e);saveURL();
+  if(focus){
+    expandIndex(false);goTop();
+    if(matchMedia('(max-width:880px)').matches)$('entryTitle').focus({preventScroll:true});
+  }
+  const active=$('results').querySelector('[aria-current=true]');
+  if(active&&!$('results').classList.contains('expanded')){
+    const r=$('results'),a=active.getBoundingClientRect(),b=r.getBoundingClientRect();
+    if(a.left<b.left||a.right>b.right)r.scrollLeft+=a.left-b.left-10;
+    if(a.top<b.top||a.bottom>b.bottom)r.scrollTop+=a.top-b.top-10;
+  }
+}
+function refresh(){
+  const choose=$('range').value==='choose';
+  $('custom').hidden=!choose;
+  const max=Reader.limits[Number($('vol').value)-1];
+  $('chapter').max=max;$('max').textContent='共 '+max+' 个文件章';
+  chapter=choose?$('vol').value+'-'+$('chapter').value:$('range').value;
+  $('chapter').setAttribute('aria-invalid',String(!Reader.cutoff(chapter)));
+  $('toggle').setAttribute('aria-pressed',String(draft));
+  $('rangeHint').hidden=chapter==='all';
+  $('rangeHint').textContent='按文件章号计算，含所选章。更晚的材料已收起。';
+  document.querySelector('[data-view=topics]').hidden=chapter!=='all';
+  $('topic-answer').replaceChildren();$('topicgrid').replaceChildren();
+  items=Reader.list(data,chapter);
+  const counts=new Map();
+  for(const e of items)counts.set(e.category,(counts.get(e.category)||0)+1);
+  $('facet').replaceChildren(new Option('全部栏目',''));
+  for(const [label,count] of counts)$('facet').append(new Option(label+'  ·  '+count,categoryID(label)));
+  if(facet&&!Array.from($('facet').options).some(o=>o.value===facet)){
+    const t=data.topics.find(t=>t.id===facet);
+    if(t)$('facet').append(new Option(t.label+'  ·  0',facet));else facet='';
+  }
+  $('facet').value=facet;
+  const subset=facet?items.filter(e=>categoryID(e.category)===facet):items;
+  const visible=Reader.find(subset,$('search').value);
+  $('resultCount').textContent=visible.length+' / '+items.length;
+  $('foldIndex').hidden=visible.length<2;
+  $('results').replaceChildren();
+  for(const e of visible){
+    const b=btn('',()=>select(e.id,visible,true));
+    b.dataset.id=e.id;b.append(node('span',kinds[e.category]||e.category,'kind'),node('span',e.name));
+    $('results').append(b);
+  }
+  expandIndex(false);select(selected,visible);
+}
+function setChapter(value){
+  const [v,f]=value.split('-');
+  const preset=Array.from($('range').options).some(o=>o.value===value&&value!=='choose');
+  $('range').value=preset?value:'choose';
+  if(value!=='all'){
+    $('vol').value=/^[1-6]$/.test(v)?v:'1';
+    $('chapter').value=Reader.cutoff(value)?f:'';
+  }
+}
+function setTopic(t){
+  const answer=$('topic-answer');answer.replaceChildren();
+  for(const b of $('topicgrid').children)b.setAttribute('aria-pressed',String(b.dataset.key===t.id));
+  answer.append(node('h2',t.question),node('p',t.scope+t.guard));
+  promptBox(answer,prompt(t.question,t.scope+t.guard));
+}
+function showPage(next){
+  view=next==='topics'&&chapter!=='all'?'read':next;
+  for(const el of document.querySelectorAll('main'))el.hidden=el.id!==view;
+  for(const b of document.querySelectorAll('[data-view]')){
+    if(b.dataset.view===view)b.setAttribute('aria-current','page');
+    else b.removeAttribute('aria-current');
+  }
+  if(view==='topics'&&!$('topicgrid').childElementCount){
+    for(const t of data.topics){
+      const b=btn(t.id+'　'+t.label,()=>setTopic(t));b.dataset.key=t.id;$('topicgrid').append(b);
+    }
+    setTopic(data.topics[0]);
+  }
+}
+async function restore(){
+  const state=parseURL(),own=++epoch;
+  const chosen=await getBook(state.get('book'));
+  if(own!==epoch)return;
+  book=chosen;selected=state.get('entry')||'boar';draft=state.get('draft')==='1';
+  facet=state.get('cat')||'';
+  $('search').value=(state.get('q')||'').slice(0,80);
+  $('footState').textContent=book?'组内入口 · 原文需 GitHub 权限':'公开试读 · 仅含整理稿';
+  setChapter(state.get('at')??'all');showPage('read');refresh();
+}
+$('search').oninput=()=>{selected='';refresh()};
+$('facet').onchange=()=>{facet=$('facet').value;selected='';refresh()};
+$('toggle').onclick=()=>{draft=!draft;refresh()};
+$('readDraft').onclick=()=>{draft=true;refresh()};
+$('vol').onchange=refresh;$('chapter').oninput=refresh;
+$('range').onchange=()=>{if($('range').value!=='choose')setChapter($('range').value);refresh()};
+$('foldIndex').onclick=()=>expandIndex(!$('results').classList.contains('expanded'));
+$('copyAI').onclick=()=>copy($('machine').textContent,$('machine'));
+$('close').onclick=closeSource;
+$('source').addEventListener('close',()=>{if(!$('source').open)$('sourceBody').replaceChildren()});
+for(const b of document.querySelectorAll('[data-view]'))b.onclick=()=>showPage(b.dataset.view);
+$('brand').onclick=ev=>{if(!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey){ev.preventDefault();draft=true;facet='';selected='boar';$('search').value='';setChapter('all');showPage('read');refresh()}};
+window.addEventListener('hashchange',restore);
+window.addEventListener('keydown',ev=>{
+  if(ev.key==='/'&&view==='read'&&!$('source').open&&!ev.ctrlKey&&!ev.metaKey&&!ev.altKey&&!['INPUT','TEXTAREA','SELECT'].includes(ev.target.tagName)){
+    ev.preventDefault();$('search').focus();$('search').select();
+  }
+});
+restore();
+})();</script>
+</body>
+</html>
