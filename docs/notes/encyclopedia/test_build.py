@@ -113,7 +113,7 @@ class EvidenceTests(unittest.TestCase):
         self.assertIn("price.five", rows)
 
     def test_invalid_ranges(self):
-        for spec in ["1.23", "1.23.0", "1.23.32-29", "1.23.36-999", "1.23.2", "9.2.3"]:
+        for spec in ["1.23", "1.23.0", "1.23.32-29", "1.23.36-999", "1.23.2", "9.2.3", "1.20.63-64"]:
             with self.subTest(spec=spec), self.assertRaises(ValueError):
                 build.build(self.notes, withdrawn_lines=[spec])
 
@@ -211,6 +211,98 @@ class EvidenceTests(unittest.TestCase):
                 if "soul.purchase" not in kept:
                     self.assertFalse(any("十八只" in row["statement"] + row["limit"]
                                          for cid, row in rows.items() if cid.startswith("soul.")))
+
+    def seven(self, at, *lines, omit=()):
+        if not hasattr(self, "catalog"):
+            self.catalog = build.materials(self.notes, all_notes=True)
+        packet = build.select(self.catalog, at, omit, lines)
+        self.assertIsNone(packet["answer"])
+        self.assertEqual(packet["verified_claims"], [])
+        self.assertEqual(len(packet["entries"]), 7)
+        self.assertEqual(len(packet["note_hashes"]), 5)
+        rows = {}
+        for e in packet["entries"]:
+            for row in e["claims"]:
+                self.assertEqual(row["review"], "pending")
+                if row["verdict"] != "支持":
+                    self.assertIsNone(row["grade"])
+                    self.assertEqual(row["review_route"], "human")
+                    self.assertNotIn(row["id"], e["lead"])
+                for key in row["parents"]:
+                    self.assertEqual(rows[key]["verdict"], "支持")
+                    self.assertTrue(set(rows[key]["refs"]) <= set(row["refs"]))
+                rows[row["id"]] = row
+        self.assertEqual(set(packet["sources"]), {key for r in rows.values() for key in r["refs"]})
+        for source in packet["sources"].values():
+            self.assertLessEqual((source["volume"], source["file"]), at)
+        return rows
+
+    def test_healing_stages(self):
+        early = self.seven((4, 68))
+        self.assertNotIn("marks.clean", early)
+        self.assertIn("治疗", early["marks.beast"]["aliases"])
+        self.assertIn("治疗", early["marks.closure"]["aliases"])
+        rows = self.seven((4, 69), "4.69.7")
+        self.assertNotIn("marks.clean", rows)
+        self.assertTrue({"marks.return", "marks.partial", "marks.recovery"} <= rows.keys())
+        rows = self.seven((4, 69), "4.69.20")
+        self.assertIn("marks.clean", rows)
+        self.assertNotIn("marks.recovery", rows)
+        rows = self.seven((4, 72), "4.72.44")
+        self.assertNotIn("marks.organs", rows)
+        self.assertIn("marks.bed", rows)
+        self.assertIn("marks.progress", rows)
+        self.assertNotIn("marks.progress", self.seven((4, 72), "4.72.38"))
+
+    def test_healing_examples(self):
+        self.assertNotIn("marks.scope", self.seven((5, 119)))
+        rows = self.seven((5, 120), "5.120.57")
+        self.assertTrue({"marks.ice", "marks.scope"}.isdisjoint(rows))
+        self.assertTrue({"marks.mortal", "marks.heart", "marks.remain"} <= rows.keys())
+        rows = self.seven((6, 174), "6.174.77")
+        self.assertNotIn("marks.environment", rows)
+        self.assertIn("marks.counter", rows)
+        self.assertIn("marks.blood", self.seven((6, 366)))
+
+    def test_bidding(self):
+        rows = self.seven((1, 111), "1.111.47")
+        self.assertNotIn("bid.difference", rows)
+        self.assertTrue({"bid.estimate", "bid.exception", "bid.secret"} <= rows.keys())
+        self.assertNotIn("bid.record", rows)
+        rows = self.seven((1, 113), "1.113.52")
+        self.assertNotIn("bid.motive", rows)
+        self.assertTrue({"bid.offer", "bid.missed", "bid.record", "bid.gap"} <= rows.keys())
+        rows = self.seven((1, 113), "1.113.51")
+        self.assertEqual(rows["bid.bought"]["refs"], ["1.113.50"])
+        rows = self.seven((1, 113), "1.113.47-48", "1.113.51")
+        self.assertNotIn("bid.record", rows)
+        self.assertTrue({"bid.read", "bid.offer", "bid.talent", "bid.bought"} <= rows.keys())
+        self.assertNotIn("bid.bought", self.seven((1, 113), "1.113.51", "1.113.50"))
+        self.assertNotIn("bid.gap", self.seven((1, 113), omit=["bid.record"]))
+
+    def test_wine_purchase_and_use(self):
+        self.assertNotIn("bid.fusion", self.seven((1, 120)))
+        rows = self.seven((1, 121), "1.121.68")
+        self.assertTrue({"bid.fusion", "bid.brew", "bid.reward"} <= rows.keys())
+        self.assertNotIn("bid.expense", rows)
+        rows = self.seven((1, 121), "1.121.69")
+        self.assertNotIn("bid.reward", rows)
+        self.assertEqual(rows["bid.balance"]["refs"], ["1.121.68", "1.121.70"])
+        self.assertNotIn("bid.balance", self.seven((1, 121), "1.121.68-69"))
+        self.assertNotIn("bid.balance", self.seven((1, 121), "1.121.70"))
+        rows = self.seven((1, 120))
+        self.assertIn("bid.order", rows)
+        self.assertNotIn("bid.reward", rows)
+        rows = self.seven((1, 121), "1.120.59")
+        self.assertNotIn("bid.order", rows)
+        self.assertTrue({"bid.reward", "bid.balance"} <= rows.keys())
+        rows = self.seven((1, 124), "1.123.66")
+        self.assertNotIn("bid.unavailable", rows)
+        self.assertTrue({"bid.refusal", "bid.appeal", "bid.fusion", "bid.buyer"} <= rows.keys())
+        rows = self.seven((1, 147), "1.147.85")
+        self.assertTrue({"bid.supplied", "bid.need", "bid.identity", "bid.purpose"}.isdisjoint(rows))
+        self.assertIn("bid.rebuff", rows)
+        self.assertIn("bid.supplied", self.seven((1, 147), "1.147.88"))
 
     def test_draft_edit(self):
         template = build.git_file(build.READER, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
