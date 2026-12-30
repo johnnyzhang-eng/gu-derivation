@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[3]
 NOTES = Path(__file__).resolve().parents[1] / "three-questions.md"
 EDITION = "30d1bdc087c14e40a91e89be39f7a37f7f65daa9"
 READER = "5a277c527be25e0fe9696d9c1ceed5601673d43a"
+READER_V2 = "7052cd609565f2a8e8de169206323b85ba4b71b3"
 BASE = f"https://github.com/johnnyzhang-eng/gu-derivation/blob/{EDITION}/library/"
 TOPICS = {"notice": "榜", "boar": "豕", "price": "花"}
 EXTRA = {"luck": ("运", "12-luck.md"), "soul": ("魂", "07-soul.md")}
@@ -249,17 +250,20 @@ def main():
     parser.add_argument("--withdraw", action="append", default=[], help="临时撤回判断，可重复")
     parser.add_argument("--withdraw-lines", action="append", default=[], metavar="卷.文件.首行[-末行]",
                         help="试撤考据引用的原文，如 1.21.15 或 1.23.29-31，可重复")
-    parser.add_argument("--html", action="store_true", help="输出全书试读页副本，在页内切章")
+    output = parser.add_mutually_exclusive_group()
+    output.add_argument("--html-v2", action="store_true", help="用栏目版模板生成独立试读副本")
+    output.add_argument("--html", action="store_true", help="输出全书试读页副本，在页内切章")
     args = parser.parse_args()
-    if args.through and args.html:
+    if args.through and (args.html or args.html_v2):
         parser.error("HTML 请用页面内的截止章选择器")
     try:
         through = tuple(map(int, args.through.split("-"))) if args.through is not None else None
         packet = build(NOTES.read_text(encoding="utf-8"), through, args.withdraw, args.withdraw_lines,
                        args.extended, args.all_notes)
-        if args.html:
+        if args.html or args.html_v2:
             from preview import render
-            template = git_file(READER, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
+            reader = READER_V2 if args.html_v2 else READER
+            template = git_file(reader, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
             print(render(template, packet))
         else:
             print(json.dumps(packet, ensure_ascii=False, indent=2))
