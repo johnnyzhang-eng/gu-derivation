@@ -10,6 +10,7 @@ TEMPLATE_SHA256 = "127d66b94d2f9dfa394e7e96033e525c510c95cbddd59a1d9100e6fc19422
 TARGETS = {"boar", "notice", "price"}
 EXTENDED = TARGETS | {"soul", "luck"}
 DATA_OPEN = '<script type="application/json" id="source-data">'
+ALL_NOTES = EXTENDED | {"bid", "marks"}
 TEXT_FIELDS = ("id", "relation", "statement", "kind", "source", "condition",
                "limit", "life", "review_reason")
 
@@ -58,6 +59,12 @@ def _narrow_search(entry, supported):
         entry["question"] = "读到这里，可以确认哪些事？"
     if entry["id"] == "price" and not supported.intersection({"price.trade", "price.mental", "price.quote"}):
         entry["question"] = "月兰花瓣怎样喂养和保存？"
+    if entry["id"] == "marks" and "marks.environment" not in supported:
+        entry["name"] = "道痕与伤势"
+        entry["question"] = "伤口愈合时，能确认哪些变化？"
+    if entry["id"] == "bid" and "bid.record" not in supported:
+        entry["name"] = "树屋竞价"
+        entry["question"] = "交易各方能看到哪些信息？"
     keywords = entry["keywords"]
     entry["keywords"] = [k for k in keywords if k in text or k in entry["name"]
                          or (k == "肉体改造" and "boar.body" in supported)]
@@ -112,8 +119,8 @@ def render(template: str, packet: dict) -> str:
     if not isinstance(entries, list) or not all(isinstance(e, dict) for e in entries):
         raise ValueError("缺少词条列表")
     targets = _ids([e.get("id") for e in entries], "词条")
-    if targets not in (TARGETS, EXTENDED):
-        raise ValueError("仅接收完整三题或三题加察运及魂魄")
+    if targets not in (TARGETS, EXTENDED, ALL_NOTES):
+        raise ValueError("只支持三题、五题或七题完整考据")
     replacements = {e["id"]: e for e in entries}
     withdrawn = _ids(packet.get("withdrawn"), "临时撤项")
     reserved = {c["id"] for e in data["entries"] if e["id"] not in targets for c in e["claims"]}
@@ -135,6 +142,8 @@ def render(template: str, packet: dict) -> str:
     after = after.replace(anchor, ".flatMap(c=>[c.statement,...(c.aliases||[])])].some(term=>")
     status = "临时撤项仅在本副本生效" if withdrawn or packet.get("withdrawn_lines") else "原题保留，未撤项"
     label = "三题考据与察运、魂魄" if targets == EXTENDED else "三题考据"
+    if targets == ALL_NOTES:
+        label = "七题考据"
     note = f'<p class="shelf note">{label}试读 · 本地资料预览 · {status}</p>'
     before = before.replace("</header>", "</header>\n" + note)
     # HTML 解析器先于 JSON 解析器运行，须防止材料中的 </script> 提前结束数据块。

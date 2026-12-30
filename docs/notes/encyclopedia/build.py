@@ -16,6 +16,7 @@ READER = "5a277c527be25e0fe9696d9c1ceed5601673d43a"
 BASE = f"https://github.com/johnnyzhang-eng/gu-derivation/blob/{EDITION}/library/"
 TOPICS = {"notice": "榜", "boar": "豕", "price": "花"}
 EXTRA = {"luck": ("运", "12-luck.md"), "soul": ("魂", "07-soul.md")}
+SUPPLEMENT = {"marks": ("痕", "09-marks.md"), "bid": ("价", "10-bid.md")}
 DETAILS = {"notice.identity", "notice.night", "notice.belief", "notice.receipt",
            "boar.short", "boar.food", "boar.ration", "boar.hunt", "boar.route", "boar.diet",
            "boar.practice", "boar.strength", "price.leave", "price.cart", "price.quote",
@@ -23,6 +24,12 @@ DETAILS = {"notice.identity", "notice.night", "notice.belief", "notice.receipt",
            "luck.reward", "luck.injury", "luck.recipient", "luck.duel", "luck.aid", "luck.twice", "luck.resist",
            "soul.local", "soul.choice", "soul.partial", "soul.estimate", "soul.field", "soul.direct",
            "soul.power", "soul.growth", "soul.thousand", "soul.change"}
+# 新增两篇仅将读者问题的直接回答放进概览，其余保留在逐条证据里。
+SUMMARY = {
+    "marks": {"marks.wound", "marks.second", "marks.clean", "marks.recovery",
+              "marks.ice", "marks.environment", "marks.blood"},
+    "bid": {"bid.slip", "bid.policy", "bid.secret", "bid.exception", "bid.record", "bid.buyer"},
+}
 # 别名随判断进入检索，撤回或限章时跟着判断一起移除。
 ALIASES = {
     "notice.posted": ["放榜", "榜单"], "notice.heard": ["第一名"],
@@ -34,6 +41,14 @@ ALIASES = {
     "price.threshold": ["临界点", "成本"],
     "price.wilt": ["保存"], "price.storage": ["保存"],
     "luck.see": ["运道", "察运蛊"], "luck.remaining": ["余量"], "luck.restriction": ["适用范围"],
+    "marks.wound": ["互斥", "疗伤"], "marks.closure": ["治疗"], "marks.beast": ["治疗"],
+    "marks.clean": ["清痕", "疗伤"],
+    "marks.environment": ["相容", "陨石火雨"], "marks.ice": ["冰雪道痕", "残痕"],
+    "marks.dual": ["兼修"], "marks.blood": ["同修"], "marks.recovery": ["痊愈"],
+    "bid.slip": ["竞价", "报价"], "bid.record": ["署名报价", "价纸"],
+    "bid.signed": ["署名"], "bid.difference": ["价差"], "bid.estimate": ["价差"],
+    "bid.secret": ["价格保密"], "bid.exception": ["报数"], "bid.bought": ["黑豕蛊"],
+    "bid.expense": ["合炼成本"], "bid.display": ["标价", "市价"],
     "soul.heal": ["壮魂"], "soul.risk": ["凝练"], "soul.command": ["驭狼"],
     "soul.refine": ["炼魂"], "soul.pending": ["千人级狼人魂"], "soul.change": ["气囊蛊"],
 }
@@ -135,32 +150,45 @@ def excluded_refs(ranges, chapters, sources):
         v, f, a, b = match.groups()
         v, f, a, b = map(int, (v, f, a, b or a))
         chapter = chapters.get((v, f))
-        if not chapter or not a <= b <= int(chapter["end_line"]):
+        if not chapter or a > b:
             raise ValueError(f"撤回范围不在底本内 {spec}")
         hits = {key for key, row in sources.items()
                 if (row["volume"], row["file"]) == (v, f)
                 and row["first"] <= b and a <= row["last"]}
         if not hits:
             raise ValueError(f"本次考据没有引用这段原文 {spec}")
+        # 目录的末行可能包含末尾换行后的空位。与 locate 同按原文件实际行计数。
+        if b > len(git_file(EDITION, "library/" + chapter["path"]).splitlines()):
+            raise ValueError(f"撤回范围不在底本内 {spec}")
         excluded.update(hits)
     return excluded
 
 
-def build(notes, through=None, withdrawn=(), withdrawn_lines=(), extended=False):
+def materials(notes, extended=False, all_notes=False):
+    """保留全部备选依据。一次读取可复算多个截止章和撤回组合。"""
     chapters = index()
-    if through is not None and through not in chapters:
-        raise ValueError("截止章不在底本目录内")
     rows, sources = parse(notes, chapters)
     hashes = {NOTES.name: sha256(notes.encode()).hexdigest()}
-    topics = list(TOPICS)
-    if extended:
-        for topic, (prefix, filename) in EXTRA.items():
-            text = (NOTES.parent / filename).read_text(encoding="utf-8")
-            extra_rows, extra_sources = parse(text, chapters, {topic: prefix}, filename)
-            rows.update(extra_rows)
-            sources.update(extra_sources)
-            hashes[filename] = sha256(text.encode()).hexdigest()
-            topics.append(topic)
+    additions = dict(EXTRA) if extended or all_notes else {}
+    if all_notes:
+        additions.update(SUPPLEMENT)
+    for topic, (prefix, filename) in additions.items():
+        text = (NOTES.parent / filename).read_text(encoding="utf-8")
+        extra_rows, extra_sources = parse(text, chapters, {topic: prefix}, filename)
+        rows.update(extra_rows)
+        sources.update(extra_sources)
+        hashes[filename] = sha256(text.encode()).hexdigest()
+    return chapters, rows, sources, hashes, [*TOPICS, *additions]
+
+
+def build(notes, through=None, withdrawn=(), withdrawn_lines=(), extended=False, all_notes=False):
+    return select(materials(notes, extended, all_notes), through, withdrawn, withdrawn_lines)
+
+
+def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
+    chapters, rows, sources, hashes, topics = catalog
+    if through is not None and through not in chapters:
+        raise ValueError("截止章不在底本目录内")
     excluded = excluded_refs(withdrawn_lines, chapters, sources)
     unknown = set(withdrawn) - rows.keys()
     if unknown:
@@ -184,7 +212,12 @@ def build(notes, through=None, withdrawn=(), withdrawn_lines=(), extended=False)
         # 全书导出也采用最早足以证明此项的一组依据，供试读页向前切章。
         _, refs, parents = min(choices, key=lambda x: x[0])
         human = kind in {"推断", "未证", "冲突"} or cid in {
-            "boar.remove", "notice.identity", "price.cart", "luck.remaining", "luck.restriction"}
+            "boar.remove", "notice.identity", "price.cart", "luck.remaining", "luck.restriction",
+            "bid.policy", "bid.secret", "bid.exception", "bid.offer", "bid.motive",
+            "bid.suspect", "bid.attention", "bid.estimate", "bid.missed", "bid.appeal",
+            "bid.winner", "bid.buyer", "bid.unaware", "bid.rebuff", "bid.future",
+            "marks.environment", "marks.organs", "marks.counter", "marks.stars",
+            "marks.usual", "marks.mortal", "marks.cost", "marks.beast", "marks.exposure"}
         verdict = kind if kind in {"未证", "冲突"} else "支持"
         entry = entries[cid.split(".")[0]]
         claim = dict(id=cid, relation=title, statement=statement, kind=kind, source=SPEAKER[kind],
@@ -200,7 +233,7 @@ def build(notes, through=None, withdrawn=(), withdrawn_lines=(), extended=False)
         visible.update({k: sources[k] for k in refs})
         if verdict == "支持":
             active[cid] = refs
-            if cid not in DETAILS:
+            if cid not in DETAILS and (entry["id"] not in SUMMARY or cid in SUMMARY[entry["id"]]):
                 entry["lead"].append(cid)
     return dict(edition=EDITION, through=through, withdrawn=sorted(set(withdrawn)),
                 withdrawn_lines=sorted(set(withdrawn_lines)),
@@ -211,6 +244,7 @@ def build(notes, through=None, withdrawn=(), withdrawn_lines=(), extended=False)
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--extended", action="store_true", help="三题之外，一并载入察运和魂魄考据")
+    parser.add_argument("--all-notes", action="store_true", help="加载七题，含道痕与树屋竞价")
     parser.add_argument("--through", help="截止卷和文件号，例如 1-71")
     parser.add_argument("--withdraw", action="append", default=[], help="临时撤回判断，可重复")
     parser.add_argument("--withdraw-lines", action="append", default=[], metavar="卷.文件.首行[-末行]",
@@ -221,7 +255,8 @@ def main():
         parser.error("HTML 请用页面内的截止章选择器")
     try:
         through = tuple(map(int, args.through.split("-"))) if args.through is not None else None
-        packet = build(NOTES.read_text(encoding="utf-8"), through, args.withdraw, args.withdraw_lines, args.extended)
+        packet = build(NOTES.read_text(encoding="utf-8"), through, args.withdraw, args.withdraw_lines,
+                       args.extended, args.all_notes)
         if args.html:
             from preview import render
             template = git_file(READER, "docs/notes/encyclopedia-preview/gu-reader.html").decode()

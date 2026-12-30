@@ -76,3 +76,24 @@ HTML 需要本地 Git 中有 [试读页固定提交](https://github.com/johnnyzh
 3. 检查前一章、本章、撤去关键依据后的概览与结构化内容。改动语义或引文后重新核对。字节位置和哈希只能验证出处，无法判断句意。旧稿的复核结论不自动沿用。
 
 目前只处理上述五题。未证项单列，未获准采用的材料不进入默认回答。全文、图谱及其他笔记没有自动转成已复核知识。
+
+## 把道痕和竞价也放在同一份试读里
+
+`--all-notes` 读取[道痕与疗伤](../09-marks.md)、[树屋竞价](../10-bid.md)及前五题。默认三题和 `--extended` 五题的范围不变。原试读页的另外九个词条仍用原材料。限章、撤回和导出处理考据表中的判断，笔记的导言与表后讨论供复核时阅读。
+
+```sh
+python3 docs/notes/encyclopedia/build.py --all-notes --html > reader-seven.html
+python3 docs/notes/encyclopedia/build.py --all-notes --through 4-69 --withdraw-lines 4.69.7
+python3 docs/notes/encyclopedia/build.py --all-notes --through 1-111 --withdraw-lines 1.111.47
+python3 docs/notes/encyclopedia/build.py --all-notes --through 1-113 --withdraw-lines 1.113.51
+python3 docs/notes/encyclopedia/build.py --all-notes --through 1-123 --withdraw-lines 1.123.66
+```
+
+| 撤去哪一处 | 还能查到什么 | 少了什么 |
+| --- | --- | --- |
+| 卷四 69 行 7 | 催促时已处理大半，出发前经检查已无伤势 | 先消去道痕、再用蛊治疗的顺序 |
+| 卷一 111 行 47 | 方源估计自己多出约二十块元石 | 少女听完管事报数后说出的价差 |
+| 卷一 113 行 51 | 三笔成交可改据贾富的说法 | 方源多数出价故意落空的直接叙述 |
+| 卷一 123 行 66 | 第 121 节实际合炼与第 123 节当面拒售 | 青书登门时方源已拿不出原蛊的明说 |
+
+卷五 76 的自身道痕和 120 的伤口残痕要分别看。卷一 111 的调货提议与 147 的既往购买也各自保留，能否对应同一只酒虫仍待查。打开争议栏可以逐条复读。若指定的概览项全部退出，原试读模板会在概览显示其余仍有依据的候选。试读页只用这份材料预览，默认已核答复仍为空。
