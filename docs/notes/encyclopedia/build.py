@@ -1,0 +1,216 @@
+"""从三题的 Markdown 表生成限章候选。只读固定底本，不请求模型或网络。"""
+
+import argparse
+import csv
+from hashlib import sha256
+import io
+import json
+from pathlib import Path
+import re
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[3]
+NOTES = Path(__file__).resolve().parents[1] / "three-questions.md"
+EDITION = "30d1bdc087c14e40a91e89be39f7a37f7f65daa9"
+READER = "5a277c527be25e0fe9696d9c1ceed5601673d43a"
+BASE = f"https://github.com/johnnyzhang-eng/gu-derivation/blob/{EDITION}/library/"
+TOPICS = {"notice": "榜", "boar": "豕", "price": "花"}
+DETAILS = {"notice.identity", "notice.night", "notice.belief", "notice.receipt",
+           "boar.short", "boar.food", "boar.ration", "boar.hunt", "boar.route", "boar.diet",
+           "boar.practice", "boar.strength", "price.leave", "price.cart", "price.quote",
+           "price.pack", "price.ask", "price.shop", "price.wilt", "price.storage", "price.threshold"}
+# 别名随判断进入检索，撤回或限章时跟着判断一起移除。
+ALIASES = {
+    "notice.posted": ["放榜", "榜单"], "notice.heard": ["第一名"],
+    "boar.body": ["肉体改造"], "boar.cap": ["猪力"], "boar.confirmed": ["猪力"],
+    "boar.stack": ["黒豕蛊", "猪力"], "boar.pair": ["黒豕蛊", "猪力"],
+    "boar.strength": ["猪力"], "boar.ration": ["喂养"], "boar.diet": ["喂养"],
+    "price.mix": ["喂养", "配食"], "price.meal": ["喂养"],
+    "price.trade": ["价钱"], "price.mental": ["价钱"], "price.quote": ["价钱"],
+    "price.threshold": ["临界点", "成本"],
+}
+SPEAKER = {"现场": "现场经过", "对话": "当事人对话", "转述": "侍卫", "心声": "当事人",
+           "叙述": "叙述者", "自述": "方源", "未证": "证据边界", "推断": "整理者", "换算": "整理者"}
+
+
+def git_file(commit, path):
+    return subprocess.check_output(["git", "show", f"{commit}:{path}"], cwd=ROOT)
+
+
+def index():
+    data = git_file(EDITION, "library/docs/chapter_index.csv").decode("utf-8-sig")
+    return {(int(row["volume"][1]), int(row["file_chapter_number"])): row
+            for row in csv.DictReader(io.StringIO(data))}
+
+
+def locate(link, chapters, cache, sources):
+    match = re.fullmatch(r"\[卷(\d+) 文件(\d+) 行(\d+)(?:–(\d+))?\]\((.+)\)", link)
+    if not match:
+        raise ValueError(f"无法识别原文链接 {link}")
+    v, f, a, b, url = match.groups()
+    v, f, a, b = map(int, (v, f, a, b or a))
+    row = chapters[v, f]
+    path = row["path"]
+    target = BASE + path + f"#L{a}" + (f"-L{b}" if b != a else "")
+    if url != target or int(row["heading_chapter_number"]) != f:
+        raise ValueError(f"链接、题号或底本不符 {url}")
+    if path not in cache:
+        raw = (ROOT / "library" / path).read_bytes()
+        if sha256(raw).hexdigest() != row["sha256"] or raw != git_file(EDITION, "library/" + path):
+            raise ValueError(f"底本有变化 {path}")
+        blob = subprocess.check_output(["git", "rev-parse", EDITION + ":library/" + path],
+                                       cwd=ROOT, text=True).strip()
+        cache[path] = raw, blob
+    raw, blob = cache[path]
+    lines = raw.splitlines(keepends=True)
+    if not 1 <= a <= b <= len(lines):
+        raise ValueError(f"行号越界 {url}")
+    start = len(b"".join(lines[:a-1]))
+    excerpt = b"".join(lines[a-1:b]).rstrip(b"\r\n")
+    key = f"{v}.{f}.{a}" + (f"-{b}" if a != b else "")
+    sources[key] = dict(volume=v, file=f, heading=f, first=a, last=b, startByte=start,
+                        endByte=start+len(excerpt), sha256=sha256(excerpt).hexdigest(),
+                        fileSha256=row["sha256"], blob=blob)
+    return key
+
+
+def parse(notes, chapters):
+    """每行是一个判断。父项必须已出现。依次尝试可选依据，不能只取半条路径。"""
+    sources, cache, rows = {}, {}, {}
+    for number, line in enumerate(notes.splitlines(), 1):
+        line = line.strip()
+        if not line.startswith("|"):
+            if "<br>`" in line:
+                raise ValueError(f"第 {number} 行缺少表格起始符")
+            continue
+        if line in {"| 判断 | 依据 | 可读到的内容 | 限制 |", "| --- | --- | --- | --- |"}:
+            continue
+        try:
+            if not line.endswith("|"):
+                raise ValueError("表格没有结束")
+            label, evidence, statement, limit = [x.strip() for x in line[1:-1].split("|")]
+            title, token = label.split("<br>")
+            cid = token.strip("`")
+            topic, name = cid.split(".")
+            kind, items = evidence.split(" · ", 1)
+            if (topic not in TOPICS or not title.startswith(TOPICS[topic] + " ")
+                    or not re.fullmatch("[a-z]+", name) or token != f"`{cid}`" or cid in rows
+                    or kind not in SPEAKER or not statement or not limit):
+                raise ValueError("判断编号、类型或内容有误")
+            paths = []
+            for group in items.split(" 或 "):
+                refs, parents = [], []
+                for item in re.split("、| \\+ ", group):
+                    if item.startswith("`") and item.endswith("`"):
+                        parent = item[1:-1]
+                        if parent not in rows or not parent.startswith(topic + ".") or parent in parents:
+                            raise ValueError(f"缺少前置判断或重复引用 {parent}")
+                        parents.append(parent)
+                    else:
+                        refs.append(locate(item, chapters, cache, sources))
+                paths.append((refs, parents))
+            rows[cid] = (number, title, kind, paths, statement, limit)
+        except (ValueError, KeyError) as exc:
+            raise ValueError(f"three-questions.md 第 {number} 行有误，{exc}") from exc
+    if set(k.split(".")[0] for k in rows) != set(TOPICS):
+        raise ValueError("缺少整组考据")
+    return rows, sources
+
+
+def excluded_refs(ranges, chapters, sources):
+    """对固定底本的闭区间求交。不能将剩余半段当作原来的完整依据。"""
+    excluded = set()
+    for spec in ranges:
+        match = re.fullmatch(r"([1-6])\.([1-9]\d*)\.([1-9]\d*)(?:-([1-9]\d*))?", spec)
+        if not match:
+            raise ValueError(f"撤回范围应为 卷.文件.首行[-末行]，收到 {spec}")
+        v, f, a, b = match.groups()
+        v, f, a, b = map(int, (v, f, a, b or a))
+        chapter = chapters.get((v, f))
+        if not chapter or not a <= b <= int(chapter["end_line"]):
+            raise ValueError(f"撤回范围不在底本内 {spec}")
+        hits = {key for key, row in sources.items()
+                if (row["volume"], row["file"]) == (v, f)
+                and row["first"] <= b and a <= row["last"]}
+        if not hits:
+            raise ValueError(f"三题没有引用这段原文 {spec}")
+        excluded.update(hits)
+    return excluded
+
+
+def build(notes, through=None, withdrawn=(), withdrawn_lines=()):
+    chapters = index()
+    if through is not None and through not in chapters:
+        raise ValueError("截止章不在底本目录内")
+    rows, sources = parse(notes, chapters)
+    excluded = excluded_refs(withdrawn_lines, chapters, sources)
+    unknown = set(withdrawn) - rows.keys()
+    if unknown:
+        raise ValueError(f"撤回的判断不存在 {sorted(unknown)}")
+    entries = {name: dict(id=name, claims=[], lead=[]) for name in TOPICS}
+    active = {}
+    visible = {}
+    for cid, (line, title, kind, paths, statement, limit) in rows.items():
+        if cid in withdrawn:
+            continue
+        choices = []
+        for direct, parents in paths:
+            if not excluded.isdisjoint(direct) or not all(p in active for p in parents):
+                continue
+            refs = list(dict.fromkeys(direct + [k for p in parents for k in active[p]]))
+            earliest = max((sources[r]["volume"], sources[r]["file"]) for r in refs)
+            if through is None or earliest <= through:
+                choices.append((earliest, refs, parents))
+        if not choices:
+            continue
+        # 全书导出也采用最早足以证明此项的一组依据，供试读页向前切章。
+        _, refs, parents = min(choices, key=lambda x: x[0])
+        human = kind in {"推断", "未证"} or cid in {"boar.remove", "notice.identity", "price.cart"}
+        verdict = "未证" if kind == "未证" else "支持"
+        entry = entries[cid.split(".")[0]]
+        claim = dict(id=cid, relation=title, statement=statement, kind=kind, source=SPEAKER[kind],
+                     condition="、".join(parents) if parents else "限所列原文和当时情境",
+                     refs=refs, limit=limit, grade=None if kind == "未证" else "B" if kind in {"推断","换算"} else "A",
+                     verdict=verdict, parents=parents, life="方源重生回青茅山后这一世", review="pending",
+                     revision=1, review_route="human" if human else "independent_agent",
+                     review_reason="请未参与者核对判断边界" if human else "核对同版原文和适用条件",
+                     note=f"docs/notes/three-questions.md#L{line}")
+        if verdict == "支持" and cid in ALIASES:
+            claim["aliases"] = ALIASES[cid]
+        entry["claims"].append(claim)
+        visible.update({k: sources[k] for k in refs})
+        if verdict == "支持":
+            active[cid] = refs
+            if cid not in DETAILS:
+                entry["lead"].append(cid)
+    return dict(edition=EDITION, through=through, withdrawn=sorted(set(withdrawn)),
+                withdrawn_lines=sorted(set(withdrawn_lines)),
+                notes_sha256=sha256(notes.encode()).hexdigest(), entries=list(entries.values()),
+                sources=visible, verified_claims=[], answer=None)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--through", help="截止卷和文件号，例如 1-71")
+    parser.add_argument("--withdraw", action="append", default=[], help="临时撤回判断，可重复")
+    parser.add_argument("--withdraw-lines", action="append", default=[], metavar="卷.文件.首行[-末行]",
+                        help="试撤三题引用的原文，如 1.21.15 或 1.23.29-31，可重复")
+    parser.add_argument("--html", action="store_true", help="输出全书试读页副本，在页内切章")
+    args = parser.parse_args()
+    if args.through and args.html:
+        parser.error("HTML 请用页面内的截止章选择器")
+    try:
+        through = tuple(map(int, args.through.split("-"))) if args.through is not None else None
+        packet = build(NOTES.read_text(encoding="utf-8"), through, args.withdraw, args.withdraw_lines)
+        if args.html:
+            from preview import render
+            template = git_file(READER, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
+            print(render(template, packet))
+        else:
+            print(json.dumps(packet, ensure_ascii=False, indent=2))
+    except (ValueError, OSError, subprocess.CalledProcessError) as exc:
+        parser.error(str(exc))
+
+
+if __name__ == "__main__":
+    main()
