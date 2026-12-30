@@ -61,6 +61,48 @@ class EvidenceTests(unittest.TestCase):
         self.assertCountEqual(rows["notice.before"]["parents"], ["notice.doubt", "notice.posted"])
         self.assertNotIn("notice.before", self.claims((1, 21), "notice.posted"))
 
+    def test_boar_identification(self):
+        self.assertNotIn("boar.series", self.claims((1, 61)))
+        listed = self.claims((1, 62))
+        self.assertTrue({"boar.rare", "boar.series"} <= listed.keys())
+        self.assertTrue({"boar.look", "boar.rank", "boar.flight"}.isdisjoint(listed))
+        found = self.claims((1, 63))
+        self.assertEqual(found["boar.look"]["refs"], ["1.63.87-92"])
+        self.assertNotIn("boar.rank", found)
+        self.assertEqual(self.claims((1, 64))["boar.rank"]["rank"], "一转")
+        self.assertNotIn("boar.look", self.claims((1, 63), lines=["1.63.92"]))
+        remaining = self.claims((1, 70), lines=["1.63.91"])
+        self.assertNotIn("boar.look", remaining)
+        self.assertTrue({"boar.flight", "boar.rank", "boar.fed"} <= remaining.keys())
+        self.assertNotIn("boar.fed", self.claims((1, 70), lines=["1.70.62"]))
+
+    def test_boar_rank_sources(self):
+        for at, lost, ref in [
+            ((1, 64), [], "1.64.27"),
+            ((1, 70), ["1.64.27"], None),
+            ((1, 71), ["1.64.27"], "1.71.49"),
+            ((2, 62), ["1.64.27", "1.71.49"], None),
+            ((2, 63), ["1.64.27", "1.71.49"], "2.63.4"),
+            ((6, 368), ["1.64.27", "1.71.49", "2.63.4"], None),
+        ]:
+            with self.subTest(at=at):
+                rows = self.claims(at, lines=lost)
+                self.assertEqual(rows["boar.rare"]["refs"], ["1.62.73"])
+                if ref is None:
+                    self.assertNotIn("boar.rank", rows)
+                else:
+                    expected = [ref, "1.62.57-58"] if ref == "2.63.4" else [ref]
+                    self.assertEqual(rows["boar.rank"]["refs"], expected)
+        lost = ["1.64.27", "1.71.49", "1.62.57"]
+        self.assertEqual(self.claims((2, 63), lines=lost)["boar.rank"]["refs"],
+                         ["2.63.4", "2.31.55"])
+        self.assertNotIn("boar.rank", self.claims((2, 63), lines=lost + ["2.31.55"]))
+        self.assertNotIn("boar.rank", self.claims((2, 63), "boar.series", lines=lost))
+        self.assertNotIn("boar.rare", self.claims((2, 63), "boar.series", lines=lost + ["1.62.73"]))
+        removed = self.claims((2, 63), "boar.rank")
+        self.assertNotIn("boar.rank", removed)
+        self.assertIn("boar.look", removed)
+
     def test_boar(self):
         rows = self.claims((1, 71))
         self.assertIn("boar.test", rows)
@@ -339,7 +381,8 @@ class EvidenceTests(unittest.TestCase):
         for args in ({}, {"extended": True}, {"all_notes": True},
                      {"all_notes": True, "withdrawn": ["price.trade", "notice.posted", "soul.power"]},
                      {"all_notes": True, "withdrawn_lines": ["1.121.69", "1.23.30"]},
-                     {"all_notes": True, "withdrawn": ["price.keep", "boar.ration"]}):
+                     {"all_notes": True, "withdrawn": ["price.keep", "boar.ration"]},
+                     {"all_notes": True, "withdrawn": ["boar.look", "boar.rank"]}):
             packet = build.build(self.notes, **args)
             incoming = {e["id"]: e for e in packet["entries"]}
             page = preview.render(template, packet)
@@ -365,7 +408,10 @@ class EvidenceTests(unittest.TestCase):
                 self.assertTrue(all(a["claim"] in ids for a in entry["aliases"]))
                 words = {t for a in entry["aliases"] for t in a["terms"]}
                 if old["id"] == "boar":
-                    self.assertNotIn(["1-63", "外形"], entry["chapterLinks"])
+                    self.assertEqual(["1-63", "外形"] in entry["chapterLinks"], "boar.look" in ids)
+                    self.assertEqual("外形" in words, "boar.look" in ids)
+                    ranks = [c["rank"] for c in entry["claims"] if "rank" in c]
+                    self.assertEqual(ranks, ["一转"] if "boar.rank" in ids else [])
                     self.assertEqual(["1-64", "喂养"] in entry["chapterLinks"], "boar.ration" in ids)
                     self.assertEqual("口粮" in words, "boar.ration" in ids)
                 if old["id"] == "price":

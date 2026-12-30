@@ -19,6 +19,7 @@ TOPICS = {"notice": "榜", "boar": "豕", "price": "花"}
 EXTRA = {"luck": ("运", "12-luck.md"), "soul": ("魂", "07-soul.md")}
 SUPPLEMENT = {"marks": ("痕", "09-marks.md"), "bid": ("价", "10-bid.md")}
 DETAILS = {"notice.identity", "notice.night", "notice.belief", "notice.receipt",
+           "boar.series", "boar.rare", "boar.flight", "boar.fed",
            "boar.short", "boar.food", "boar.ration", "boar.hunt", "boar.route", "boar.diet",
            "boar.practice", "boar.strength", "price.leave", "price.cart", "price.quote",
            "price.pack", "price.ask", "price.shop", "price.wilt", "price.storage", "price.threshold",
@@ -34,6 +35,8 @@ SUMMARY = {
 # 别名随判断进入检索，撤回或限章时跟着判断一起移除。
 ALIASES = {
     "notice.posted": ["放榜", "榜单"], "notice.heard": ["第一名"],
+    "boar.look": ["外形", "长相", "形貌", "模样", "长啥样"],
+    "boar.rank": ["几转", "转数"], "boar.rare": ["稀有"],
     "boar.body": ["肉体改造"], "boar.cap": ["猪力"], "boar.confirmed": ["猪力"],
     "boar.stack": ["黒豕蛊", "猪力"], "boar.pair": ["黒豕蛊", "猪力"],
     "boar.strength": ["猪力"], "boar.ration": ["喂养"], "boar.diet": ["喂养"],
@@ -228,6 +231,11 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
                      revision=1, review_route="human" if human else "independent_agent",
                      review_reason="请未参与者核对判断边界" if human else "核对同版原文和适用条件",
                      note=note)
+        if verdict == "支持" and cid == "boar.rank":
+            rank = re.fullmatch(r"白豕蛊是([一二三四五六七八九十]转)蛊虫。", statement)
+            if not rank:
+                raise ValueError(f"{note} 的转数须从判断原句中读取")
+            claim["rank"] = rank.group(1)
         if verdict == "支持" and cid in ALIASES:
             claim["aliases"] = ALIASES[cid]
         entry["claims"].append(claim)
