@@ -79,14 +79,15 @@ V2_NAV = {
              "boar.confirmed": "练足", "boar.fusion": "合炼"},
     "price": {"price.meal": "花瓣", "price.mix": "配餐"},
     "soul": {"soul.local": "就地使用", "soul.purchase": "购入", "soul.stock": "持有",
-             "soul.used": "使用", "soul.change": "携带"},
+             "soul.used": "使用", "soul.container": "内外蛊", "soul.wrap": "无损离山",
+             "soul.capacity": "容量", "soul.rest": "例外", "soul.disposable": "一次性"},
 }
 V2_LEAD = {
     "notice": ("notice.heard", "notice.doubt", "notice.posted"),
     "boar": ("boar.body", "boar.lasting"),
     "price": ("price.trade", "price.meal", "price.five"),
     "luck": ("luck.see", "luck.estimate", "luck.later"),
-    "soul": ("soul.heal", "soul.risk"),
+    "soul": ("soul.nourish", "soul.heal", "soul.risk"),
     "marks": ("marks.wound", "marks.clean", "marks.recovery"),
     "bid": ("bid.slip", "bid.policy", "bid.record"),
 }

@@ -222,6 +222,56 @@ class EvidenceTests(unittest.TestCase):
         self.assertNotIn("soul.change", rows)
         self.assertIn("soul.change", self.extended((4, 52)))
 
+    def test_soul_recovery_and_quantity(self):
+        rows = self.extended((3, 5))
+        self.assertEqual(rows["soul.total"]["parents"], ["soul.first", "soul.heal"])
+        self.assertEqual(rows["soul.total"]["refs"], ["3.5.42", "3.5.44"])
+        for line, gone, kept in [
+            (33, ["look", "ease"], ["nourish", "total"]),
+            (38, ["nourish"], ["look", "heal", "total"]),
+            (42, ["first", "look", "total"], ["heal", "risk"]),
+            (43, ["stones"], ["total", "look"]),
+            (44, ["heal", "total"], ["first", "stones", "ease"]),
+            (51, ["risk"], ["margin"]),
+            (54, ["margin"], ["risk"]),
+        ]:
+            with self.subTest(line=line):
+                rows = self.extended((3, 5), f"3.5.{line}")
+                self.assertFalse({"soul." + key for key in gone} & rows.keys())
+                self.assertTrue({"soul." + key for key in kept} <= rows.keys())
+
+    def test_container_and_contents(self):
+        for name, chapter in [("container", 52), ("offer", 53), ("wrap", 56), ("pact", 56),
+                              ("capacity", 58), ("sale", 58), ("spent", 58), ("break", 159),
+                              ("rest", 159), ("disposable", 176)]:
+            with self.subTest(name=name):
+                self.assertNotIn("soul." + name, self.extended((4, chapter - 1)))
+                self.assertIn("soul." + name, self.extended((4, chapter)))
+        for line, missing in [(47, "shell"), (53, "cargo"), (61, "name")]:
+            rows = self.extended((4, 52), f"4.52.{line}")
+            self.assertNotIn("soul.container", rows)
+            self.assertEqual({k for k in ("shell", "cargo", "name") if "soul." + k not in rows},
+                             {missing})
+            self.assertIn("soul.change", rows)
+        rows = self.extended((4, 176), "4.58.59", "4.52.58", "4.52.1")
+        self.assertNotIn("soul.capacity", rows)
+        self.assertTrue({"soul.container", "soul.disposable", "soul.spent"} <= rows.keys())
+        self.assertEqual(rows["soul.change"]["refs"], ["4.58.15"])
+        self.assertEqual(rows["soul.vessel"]["refs"], ["4.56.61"])
+        self.assertFalse(any("rank" in c for k, c in rows.items() if k.startswith("soul.")))
+
+    def test_distinct_heading_and_file(self):
+        packet = build.build(self.notes, (4, 347), extended=True)
+        self.assertEqual(packet["sources"]["4.347.76"]["heading"], 348)
+        self.assertNotIn("4.348.32", packet["sources"])
+        self.assertIn("soul.mortal", self.extended((4, 348)))
+        self.assertNotIn("soul.pack", self.extended((4, 348), "4.347.76"))
+        chapters = build.index()
+        path = chapters[4, 347]["path"]
+        for label in ["文件347", "文件347 题347", "文件348 题349"]:
+            with self.subTest(label=label), self.assertRaises(ValueError):
+                build.locate(f"[卷4 {label} 行76]({build.BASE}{path}#L76)", chapters, {}, {})
+
     def test_wolf_inventory_by_chapter(self):
         order = ["soul.purchase", "soul.stock", "soul.used", "soul.search"]
         for chapter, count in [(87, 0), (88, 1), (95, 1), (96, 2), (102, 2), (103, 4)]:

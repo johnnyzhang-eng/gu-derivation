@@ -25,7 +25,10 @@ DETAILS = {"notice.identity", "notice.night", "notice.belief", "notice.receipt",
            "price.pack", "price.ask", "price.shop", "price.wilt", "price.storage", "price.threshold",
            "luck.reward", "luck.injury", "luck.recipient", "luck.duel", "luck.aid", "luck.twice", "luck.resist",
            "soul.local", "soul.choice", "soul.partial", "soul.estimate", "soul.field", "soul.direct",
-           "soul.power", "soul.growth", "soul.thousand", "soul.change"}
+           "soul.power", "soul.growth", "soul.thousand", "soul.first", "soul.stones", "soul.ease",
+           "soul.margin", "soul.supply", "soul.vessel", "soul.handover", "soul.shell", "soul.cargo",
+           "soul.prior", "soul.name", "soul.offer", "soul.pact", "soul.recipe", "soul.sale",
+           "soul.spent", "soul.break", "soul.pack", "soul.newformula"}
 # 新增两篇仅将读者问题的直接回答放进概览，其余保留在逐条证据里。
 SUMMARY = {
     "marks": {"marks.wound", "marks.second", "marks.clean", "marks.recovery",
@@ -53,10 +56,13 @@ ALIASES = {
     "bid.signed": ["署名"], "bid.difference": ["价差"], "bid.estimate": ["价差"],
     "bid.secret": ["价格保密"], "bid.exception": ["报数"], "bid.bought": ["黑豕蛊"],
     "bid.expense": ["合炼成本"], "bid.display": ["标价", "市价"],
+    "soul.nourish": ["胆识蛊与魂魄", "壮魂", "荡魂山"],
+    "soul.look": ["出石", "长啥样", "模样", "外形"], "soul.shell": ["外形"],
+    "soul.capacity": ["容量", "一囊一蛊"], "soul.container": ["蛊中蛊"],
     "soul.heal": ["壮魂"], "soul.risk": ["凝练"], "soul.command": ["驭狼"],
-    "soul.refine": ["炼魂"], "soul.pending": ["千人级狼人魂"], "soul.change": ["气囊蛊"],
+    "soul.refine": ["炼魂"], "soul.pending": ["千人级狼人魂"], "soul.change": ["离山"],
 }
-SPEAKER = {"现场": "现场经过", "对话": "当事人对话", "转述": "侍卫", "心声": "当事人", "冲突": "证据边界",
+SPEAKER = {"原文": "所引章题或正文", "现场": "现场经过", "对话": "当事人对话", "转述": "侍卫", "心声": "当事人", "冲突": "证据边界",
            "叙述": "叙述者", "自述": "方源", "未证": "证据边界", "推断": "整理者", "换算": "整理者"}
 
 
@@ -71,15 +77,17 @@ def index():
 
 
 def locate(link, chapters, cache, sources):
-    match = re.fullmatch(r"\[卷(\d+) 文件(\d+) 行(\d+)(?:–(\d+))?\]\((.+)\)", link)
+    match = re.fullmatch(r"\[卷(\d+) 文件(\d+)(?: 题(\d+))? 行(\d+)(?:–(\d+))?\]\((.+)\)", link)
     if not match:
         raise ValueError(f"无法识别原文链接 {link}")
-    v, f, a, b, url = match.groups()
+    v, f, heading, a, b, url = match.groups()
     v, f, a, b = map(int, (v, f, a, b or a))
     row = chapters[v, f]
     path = row["path"]
     target = BASE + path + f"#L{a}" + (f"-L{b}" if b != a else "")
-    if url != target or int(row["heading_chapter_number"]) != f:
+    # 省略题号只表示同号。题号不能替代文件号来选章。
+    h = int(heading) if heading else f
+    if url != target or h < 1 or h != int(row["heading_chapter_number"]):
         raise ValueError(f"链接、题号或底本不符 {url}")
     if path not in cache:
         raw = (ROOT / "library" / path).read_bytes()
@@ -95,7 +103,7 @@ def locate(link, chapters, cache, sources):
     start = len(b"".join(lines[:a-1]))
     excerpt = b"".join(lines[a-1:b]).rstrip(b"\r\n")
     key = f"{v}.{f}.{a}" + (f"-{b}" if a != b else "")
-    sources[key] = dict(volume=v, file=f, heading=f, first=a, last=b, startByte=start,
+    sources[key] = dict(volume=v, file=f, heading=h, first=a, last=b, startByte=start,
                         endByte=start+len(excerpt), sha256=sha256(excerpt).hexdigest(),
                         fileSha256=row["sha256"], blob=blob)
     return key
@@ -217,6 +225,7 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
         _, refs, parents = min(choices, key=lambda x: x[0])
         human = kind in {"推断", "未证", "冲突"} or cid in {
             "boar.remove", "notice.identity", "price.cart", "luck.remaining", "luck.restriction",
+            "soul.prior", "soul.supply", "soul.newformula",
             "bid.policy", "bid.secret", "bid.exception", "bid.offer", "bid.motive",
             "bid.suspect", "bid.attention", "bid.estimate", "bid.missed", "bid.appeal",
             "bid.winner", "bid.buyer", "bid.unaware", "bid.rebuff", "bid.future",
