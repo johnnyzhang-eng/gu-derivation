@@ -20,7 +20,8 @@ TOPICS = {"notice": "榜", "boar": "豕", "price": "花"}
 EXTRA = {"luck": ("运", "12-luck.md"), "soul": ("魂", "07-soul.md")}
 SUPPLEMENT = {"marks": ("痕", "09-marks.md"), "bid": ("价", "10-bid.md"),
               "treasure": ("传", "11-inheritance.md"),
-              "cultivation": ("修", "07-essence.md")}
+              "cultivation": ("修", "07-essence.md"),
+              "rebirth": ("忆", "12-memory.md")}
 DETAILS = {"notice.report", "notice.identity", "notice.night", "notice.belief", "notice.receipt",
            "boar.series", "boar.rare", "boar.flight", "boar.fed", "boar.market", "boar.peer", "boar.next",
            "boar.short", "boar.food", "boar.ration", "boar.hunt", "boar.route", "boar.diet",
@@ -36,6 +37,9 @@ DETAILS = {"notice.report", "notice.identity", "notice.night", "notice.belief", 
            "soul.spent", "soul.break", "soul.pack", "soul.newformula"}
 # 以下各篇仅将读者问题的直接回答放进概览，其余保留在逐条证据里。
 SUMMARY = {
+    "rebirth": {"rebirth.site", "rebirth.miss", "rebirth.memory", "rebirth.compare", "rebirth.haul",
+                "rebirth.found", "rebirth.lack", "rebirth.picked", "rebirth.all", "rebirth.start",
+                "rebirth.control", "rebirth.arc", "rebirth.gone"},
     "cultivation": {"cultivation.quality", "cultivation.early", "cultivation.actual", "cultivation.full",
                     "cultivation.change", "cultivation.declare", "cultivation.confirm", "cultivation.higher"},
     "treasure": {"treasure.kind", "treasure.block", "treasure.got", "treasure.infer",
@@ -46,6 +50,18 @@ SUMMARY = {
 }
 # 别名随判断进入检索，撤回或限章时跟着判断一起移除。
 ALIASES = {
+    "rebirth.site": ["义天山"], "rebirth.want": ["惊鸿乱斗台", "仙蛊屋"],
+    "rebirth.miss": ["地下未见", "义天山", "惊鸿乱斗台"], "rebirth.trigger": ["白凝冰", "砚石老人"],
+    "rebirth.unknown": ["方源不知情"], "rebirth.failed": ["提前取台未成"],
+    "rebirth.travel": ["北原地沟", "定仙游"], "rebirth.formation": ["紫沙荒地", "宇道蛊阵"],
+    "rebirth.pick": ["拾取仙材"], "rebirth.haul": ["十八块", "18块"],
+    "rebirth.memory": ["记得地点"], "rebirth.offer": ["宝黄天"],
+    "rebirth.found": ["春梦果树"], "rebirth.early": ["提前半年"],
+    "rebirth.lack": ["不能采果"], "rebirth.guard": ["护树"], "rebirth.need": ["采果条件", "梦道凡蛊"],
+    "rebirth.picked": ["大量采摘"], "rebirth.more": ["渡劫后采果"], "rebirth.fruit": ["实际采到"],
+    "rebirth.all": ["摘尽"], "rebirth.period": ["一个多月"], "rebirth.news": ["出世消息"], "rebirth.out": ["已出世"],
+    "rebirth.start": ["开始接管"], "rebirth.finish": ["彻底接管"], "rebirth.enter": ["正式执掌"],
+    "rebirth.control": ["曾经接管"], "rebirth.pilot": ["太白云生代操"], "rebirth.gone": ["台已瓦解"],
     "cultivation.steps": ["小境界"], "cultivation.quality": ["真元品质", "修为判断"],
     "cultivation.early": ["半成", "中阶真元"], "cultivation.guess": ["高碗", "断骨"],
     "cultivation.actual": ["初阶修为", "中阶真元"], "cultivation.full": ["全海精炼", "中阶真元"],
@@ -100,6 +116,7 @@ SPEAKER = {"原文": "所引章题或正文", "现场": "现场经过", "对话"
 
 # 只转换下列已逐句核对的量词。考据改写后，先核对新句，避免交付旧数字。
 QUANTITIES = {
+    "rebirth.haul": ("十八块仙材又全部到了方源手里", dict(quantity=18, unit="块", transaction="取得")),
     "price.trade": ("一块元石买了十片月兰花瓣", dict(quantity=10, unit="片", paid=1, currency="元石", transaction="成交")),
     "price.meal": ("每顿两片，每天两顿", dict(mealsPerDay=2, quantityPerMeal=2, unit="片")),
     "price.five": ("一块元石十片、单喂每顿两片计算，够五顿", dict(meals=5)),
@@ -269,6 +286,11 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
         # 全书导出也采用最早足以证明此项的一组依据，供试读页向前切章。
         _, refs, parents = min(choices, key=lambda x: x[0])
         human = kind in {"推断", "未证", "冲突", "排除"} or cid in {
+            "rebirth.return", "rebirth.pause", "rebirth.site", "rebirth.want", "rebirth.guess",
+            "rebirth.trigger", "rebirth.unknown", "rebirth.wait", "rebirth.centre", "rebirth.wing",
+            "rebirth.sand", "rebirth.route", "rebirth.before", "rebirth.early", "rebirth.period",
+            "rebirth.visit", "rebirth.power", "rebirth.control", "rebirth.pilot", "rebirth.dream",
+            "rebirth.gone", "rebirth.later", "rebirth.compare",
             "cultivation.goal", "cultivation.guess", "cultivation.plan", "cultivation.defence",
             "cultivation.secret", "cultivation.budget", "cultivation.whole", "cultivation.limit",
             "notice.heard", "treasure.collapse", "treasure.tools", "treasure.purpose", "treasure.infer",
@@ -287,7 +309,9 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
         claim = dict(id=cid, relation=title, statement=statement, kind=kind, source=SPEAKER[kind],
                      condition="、".join(parents) if parents else "限所列原文和当时情境",
                      refs=refs, limit=limit, grade=None if verdict != "支持" else "B" if kind in {"推断", "换算"} else "A",
-                     verdict=verdict, parents=parents, life="方源重生回青茅山后这一世", review="pending",
+                     verdict=verdict, parents=parents, review="pending",
+                     life=("义天山一役后回到炼蛊时这一轮，前事按文中回顾区分"
+                           if entry["id"] == "rebirth" else "方源重生回青茅山后这一世"),
                      revision=1, review_route="human" if human else "independent_agent",
                      review_reason="请未参与者核对判断边界" if human else "核对同版原文和适用条件",
                      note=note)
@@ -324,7 +348,7 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--extended", action="store_true", help="三题之外，一并载入察运和魂魄考据")
-    parser.add_argument("--all-notes", action="store_true", help="加载九题，含道痕、树屋竞价、力量传承与真元修为")
+    parser.add_argument("--all-notes", action="store_true", help="加载十题，含道痕、树屋竞价、力量传承、真元修为与重生记忆")
     parser.add_argument("--through", help="截止卷和文件号，例如 1-71")
     parser.add_argument("--withdraw", action="append", default=[], help="临时撤回判断，可重复")
     parser.add_argument("--withdraw-lines", action="append", default=[], metavar="卷.文件.首行[-末行]",
