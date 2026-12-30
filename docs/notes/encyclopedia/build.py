@@ -14,43 +14,59 @@ NOTES = Path(__file__).resolve().parents[1] / "three-questions.md"
 EDITION = "30d1bdc087c14e40a91e89be39f7a37f7f65daa9"
 READER = "5a277c527be25e0fe9696d9c1ceed5601673d43a"
 READER_V2 = "7052cd609565f2a8e8de169206323b85ba4b71b3"
+READER_V3 = "d1e973c950e215025e1f6cfe6233a52ae6e66c7e"
 BASE = f"https://github.com/johnnyzhang-eng/gu-derivation/blob/{EDITION}/library/"
 TOPICS = {"notice": "榜", "boar": "豕", "price": "花"}
 EXTRA = {"luck": ("运", "12-luck.md"), "soul": ("魂", "07-soul.md")}
-SUPPLEMENT = {"marks": ("痕", "09-marks.md"), "bid": ("价", "10-bid.md")}
-DETAILS = {"notice.identity", "notice.night", "notice.belief", "notice.receipt",
+SUPPLEMENT = {"marks": ("痕", "09-marks.md"), "bid": ("价", "10-bid.md"),
+              "treasure": ("传", "11-inheritance.md")}
+DETAILS = {"notice.report", "notice.identity", "notice.night", "notice.belief", "notice.receipt",
            "boar.series", "boar.rare", "boar.flight", "boar.fed", "boar.market", "boar.peer", "boar.next",
            "boar.short", "boar.food", "boar.ration", "boar.hunt", "boar.route", "boar.diet",
            "boar.practice", "boar.strength", "price.leave", "price.cart", "price.quote",
            "price.pack", "price.ask", "price.shop", "price.wilt", "price.storage", "price.threshold",
            "price.advance", "price.wine", "price.period", "price.rate", "price.ledger", "price.recount",
            "price.cash", "price.restock",
-           "luck.reward", "luck.injury", "luck.recipient", "luck.duel", "luck.aid", "luck.twice", "luck.resist",
+           "luck.scout", "luck.reward", "luck.injury", "luck.recipient", "luck.duel", "luck.aid", "luck.twice", "luck.resist",
            "soul.local", "soul.choice", "soul.partial", "soul.estimate", "soul.field", "soul.direct",
            "soul.power", "soul.growth", "soul.thousand", "soul.first", "soul.stones", "soul.ease",
            "soul.margin", "soul.supply", "soul.vessel", "soul.handover", "soul.shell", "soul.cargo",
            "soul.prior", "soul.name", "soul.offer", "soul.pact", "soul.recipe", "soul.sale",
            "soul.spent", "soul.break", "soul.pack", "soul.newformula"}
-# 新增两篇仅将读者问题的直接回答放进概览，其余保留在逐条证据里。
+# 以下各篇仅将读者问题的直接回答放进概览，其余保留在逐条证据里。
 SUMMARY = {
+    "treasure": {"treasure.kind", "treasure.block", "treasure.got", "treasure.infer",
+                 "treasure.fail", "treasure.prior", "treasure.fifty", "treasure.pass", "treasure.jade"},
     "marks": {"marks.wound", "marks.second", "marks.clean", "marks.recovery",
               "marks.ice", "marks.environment", "marks.blood"},
     "bid": {"bid.slip", "bid.policy", "bid.secret", "bid.exception", "bid.record", "bid.buyer"},
 }
 # 别名随判断进入检索，撤回或限章时跟着判断一起移除。
 ALIASES = {
-    "notice.posted": ["放榜", "榜单"], "notice.heard": ["第一名"],
+    "treasure.kind": ["花酒传承", "花酒遗藏", "遗藏", "藏宝"],
+    "treasure.leave": ["入口", "甬道"], "treasure.got": ["取蛊", "地藏花"],
+    "treasure.powder": ["石粉"], "treasure.collapse": ["塌方"], "treasure.tools": ["铁镐", "铁锹"],
+    "treasure.purpose": ["设关"], "treasure.soil": ["湿土"], "treasure.light": ["小光蛊"],
+    "treasure.held": ["空窍"], "treasure.use": ["催动"], "treasure.risk": ["回滚"],
+    "treasure.flowers": ["取蛊", "地藏花"],
+    "treasure.refined": ["当场炼化"], "treasure.door": ["推门"], "treasure.strength": ["开门"],
+    "treasure.infer": ["首关", "推石"], "treasure.fail": ["推石", "推不动"],
+    "treasure.weight": ["石重", "估重"], "treasure.prior": ["上周", "推石", "45步", "四十五步"],
+    "treasure.roll": ["推石"], "treasure.slope": ["上坡", "坡道"],
+    "treasure.rest": ["49步", "四十九步"], "treasure.fifty": ["50步", "第五十步", "推石", "平台"],
+    "treasure.platform": ["平台"], "treasure.pass": ["绕石", "推石"],
+    "notice.posted": ["放榜", "贴榜", "榜单"], "notice.heard": ["第一名"],
     "boar.look": ["外形", "长相", "形貌", "模样", "长啥样"],
     "boar.rank": ["几转", "转数"], "boar.rare": ["稀有"],
     "boar.body": ["肉体改造"], "boar.cap": ["猪力"], "boar.confirmed": ["猪力"],
     "boar.market": ["黒豕蛊"], "boar.peer": ["黒豕蛊"],
     "boar.stack": ["黒豕蛊", "猪力"], "boar.pair": ["黒豕蛊", "猪力"],
-    "boar.strength": ["猪力"], "boar.ration": ["喂养"], "boar.diet": ["喂养"],
+    "boar.strength": ["猪力"], "boar.ration": ["喂养", "猪肉"], "boar.diet": ["喂养"],
     "price.mix": ["喂养", "配食"], "price.meal": ["喂养"],
     "price.trade": ["价钱"], "price.mental": ["价钱"], "price.quote": ["价钱"],
     "price.threshold": ["临界点", "成本"], "price.fivedays": ["五日用量", "五天用量"],
     "price.gap": ["三块差额", "余额"], "price.prorated": ["日耗", "折算差额"],
-    "price.wilt": ["保存"], "price.storage": ["保存"],
+    "price.keep": ["储存"], "price.wilt": ["保存"], "price.storage": ["保存"],
     "luck.see": ["运道", "察运蛊"], "luck.remaining": ["余量"], "luck.restriction": ["适用范围"],
     "marks.wound": ["互斥", "疗伤"], "marks.closure": ["治疗"], "marks.beast": ["治疗"],
     "marks.clean": ["清痕", "疗伤"],
@@ -58,13 +74,13 @@ ALIASES = {
     "marks.dual": ["兼修"], "marks.blood": ["同修"], "marks.recovery": ["痊愈"],
     "bid.slip": ["竞价", "报价"], "bid.record": ["署名报价", "价纸"],
     "bid.signed": ["署名"], "bid.difference": ["价差"], "bid.estimate": ["价差"],
-    "bid.secret": ["价格保密"], "bid.exception": ["报数"], "bid.bought": ["黑豕蛊"],
+    "bid.secret": ["价格保密"], "bid.exception": ["报数", "披露"], "bid.bought": ["黑豕蛊"],
     "bid.expense": ["合炼成本"], "bid.display": ["标价", "市价"],
     "soul.nourish": ["胆识蛊与魂魄", "壮魂", "荡魂山"],
     "soul.look": ["出石", "长啥样", "模样", "外形"], "soul.shell": ["外形"],
     "soul.capacity": ["容量", "一囊一蛊"], "soul.container": ["蛊中蛊"],
     "soul.heal": ["壮魂"], "soul.risk": ["凝练"], "soul.command": ["驭狼"],
-    "soul.refine": ["炼魂"], "soul.pending": ["千人级狼人魂"], "soul.change": ["离山"],
+    "soul.refine": ["炼魂"], "soul.pending": ["千人级狼人魂"], "soul.change": ["离山", "储存"], "soul.local": ["就地采集"],
 }
 SPEAKER = {"原文": "所引章题或正文", "现场": "现场经过", "对话": "当事人对话", "转述": "侍卫", "心声": "当事人", "冲突": "证据边界",
            "叙述": "叙述者", "自述": "方源", "未证": "证据边界", "推断": "整理者", "换算": "整理者"}
@@ -241,6 +257,8 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
         # 全书导出也采用最早足以证明此项的一组依据，供试读页向前切章。
         _, refs, parents = min(choices, key=lambda x: x[0])
         human = kind in {"推断", "未证", "冲突"} or cid in {
+            "notice.heard", "treasure.collapse", "treasure.tools", "treasure.purpose", "treasure.infer",
+            "treasure.weight", "treasure.prior", "treasure.risk", "treasure.strength", "treasure.flowers",
             "boar.remove", "notice.identity", "price.cart", "luck.remaining", "luck.restriction",
             "soul.prior", "soul.supply", "soul.newformula",
             "boar.test", "boar.recall", "price.mental", "luck.estimate", "luck.resist",
@@ -286,24 +304,27 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--extended", action="store_true", help="三题之外，一并载入察运和魂魄考据")
-    parser.add_argument("--all-notes", action="store_true", help="加载七题，含道痕与树屋竞价")
+    parser.add_argument("--all-notes", action="store_true", help="加载八题，含道痕、树屋竞价与力量传承")
     parser.add_argument("--through", help="截止卷和文件号，例如 1-71")
     parser.add_argument("--withdraw", action="append", default=[], help="临时撤回判断，可重复")
     parser.add_argument("--withdraw-lines", action="append", default=[], metavar="卷.文件.首行[-末行]",
                         help="试撤考据引用的原文，如 1.21.15 或 1.23.29-31，可重复")
     output = parser.add_mutually_exclusive_group()
+    output.add_argument("--html-v3", action="store_true", help="用属性版模板生成独立试读副本")
     output.add_argument("--html-v2", action="store_true", help="用栏目版模板生成独立试读副本")
     output.add_argument("--html", action="store_true", help="输出全书试读页副本，在页内切章")
     args = parser.parse_args()
-    if args.through and (args.html or args.html_v2):
+    reader = None
+    if args.html or args.html_v2 or args.html_v3:
+        reader = READER_V3 if args.html_v3 else READER_V2 if args.html_v2 else READER
+    if args.through and reader:
         parser.error("HTML 请用页面内的截止章选择器")
     try:
         through = tuple(map(int, args.through.split("-"))) if args.through is not None else None
         packet = build(NOTES.read_text(encoding="utf-8"), through, args.withdraw, args.withdraw_lines,
                        args.extended, args.all_notes)
-        if args.html or args.html_v2:
+        if reader:
             from preview import render
-            reader = READER_V2 if args.html_v2 else READER
             template = git_file(reader, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
             print(render(template, packet))
         else:

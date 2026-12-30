@@ -75,14 +75,14 @@ HTML 需要本地 Git 中有 [试读页固定提交](https://github.com/johnnyzh
 2. 同一行用“、”或 ` + ` 连接缺一不可的依据。用“ 或 ”分隔完整的备选组合。前提先列，限于同一词条。程序选最早具备全部证据的组合，同章按列出顺序选择。人物自述与叙述确认应分行。
 3. 检查前一章、本章、撤去关键依据后的概览与结构化内容。改动语义或引文后重新核对。字节位置和哈希只能验证出处，无法判断句意。旧稿的复核结论不自动沿用。
 
-加上后文的两篇考据，目前共支持七题。未证项单列，未获准采用的材料不进入默认回答。全文、图谱及其他笔记没有自动转成已复核知识。
+加上后文的三篇考据，目前共支持八题。未证项单列，未获准采用的材料不进入默认回答。全文、图谱及其他笔记没有自动转成已复核知识。
 
-## 把道痕和竞价也放在同一份试读里
+## 把道痕、竞价和力量传承放在同一份试读里
 
-`--all-notes` 读取[道痕与疗伤](../09-marks.md)、[树屋竞价](../10-bid.md)及前五题。默认三题和 `--extended` 五题的范围不变。原试读页的另外九个词条仍用原材料。限章、撤回和导出处理考据表中的判断，笔记的导言与表后讨论供复核时阅读。
+`--all-notes` 读取[道痕与疗伤](../09-marks.md)、[树屋竞价](../10-bid.md)、[花酒行者的力量传承](../11-inheritance.md)及前五题。默认三题和 `--extended` 五题的范围不变。原试读页的另外八个词条仍用原材料。限章、撤回和导出处理考据表中的判断，笔记的导言与表后讨论供复核时阅读。
 
 ```sh
-python3 docs/notes/encyclopedia/build.py --all-notes --html > reader-seven.html
+python3 docs/notes/encyclopedia/build.py --all-notes --html > reader-eight.html
 python3 docs/notes/encyclopedia/build.py --all-notes --through 4-69 --withdraw-lines 4.69.7
 python3 docs/notes/encyclopedia/build.py --all-notes --through 1-111 --withdraw-lines 1.111.47
 python3 docs/notes/encyclopedia/build.py --all-notes --through 1-113 --withdraw-lines 1.113.51
@@ -100,7 +100,7 @@ python3 docs/notes/encyclopedia/build.py --all-notes --through 1-123 --withdraw-
 
 ## 在栏目版里查同一批考据
 
-[栏目版模板 7052cd6](https://github.com/johnnyzhang-eng/gu-derivation/commit/7052cd609565f2a8e8de169206323b85ba4b71b3) 与上面的试读页格式名相同，但检索词和出处字段的用法不同。用本地已有的固定提交生成另一份 HTML。加上 `--extended` 载入五题，加上 `--all-notes` 载入七题。原来的 `--html` 仍使用先前的模板。
+[栏目版模板 7052cd6](https://github.com/johnnyzhang-eng/gu-derivation/commit/7052cd609565f2a8e8de169206323b85ba4b71b3) 与上面的试读页格式名相同，但检索词和出处字段的用法不同。用本地已有的固定提交生成另一份 HTML。加上 `--extended` 载入五题，加上 `--all-notes` 载入八题。原来的 `--html` 仍使用先前的模板。
 
 ```sh
 python3 docs/notes/encyclopedia/build.py --all-notes --html-v2 > /tmp/gu-columns.html
@@ -109,7 +109,7 @@ python3 docs/notes/encyclopedia/build.py --all-notes --html-v2 --withdraw price.
 
 打开副本，启用待核试读。卷一 23 搜“月兰花瓣”，第二份里应能根据心算和食量折算五顿，模拟购买栏随成交退出。切到卷一 63 搜“花酒”，两份都可查到取蛊。按章限制机器输入仍用 `--through` 导出 JSON。
 
-每份副本只替换本次载入的词条。选七题即用七题考据判断，其他九个词条和检索引擎保持原样。副本里的按章跳转只列本批有出处的项目。口粮随食量判断出现，保质期随保存判断出现。所选词条的形貌示意和转数标签随考据判断出现，模板独有的材料不会自动补入考据表。魂魄与修炼归入修炼体系，避免将整个修炼问题列为一只待查转数的蛊虫。
+每份副本只替换本次载入的词条。选八题时，其他八个词条和检索引擎保持原样。副本里的按章跳转只列本批有出处的项目。口粮随食量判断出现，保质期随保存判断出现。所选词条的形貌示意和转数标签随考据判断出现，模板独有的材料不会自动补入考据表。魂魄与修炼归入修炼体系，避免将整个修炼问题列为一只待查转数的蛊虫。
 
 栏目版里 `note` 用于底本校记。来自考据表的记录用 `notePath` 保留笔记位置，用 `noteId` 回查和撤项。以下两项与模板已有编号含义不同，限本副本换用独立编号。原考据和原模板均不改号。
 
@@ -163,3 +163,26 @@ python3 docs/notes/encyclopedia/build.py --through 1-39 --withdraw-lines 1.23.36
 结构化候选用 `amounts` 区分成交量和实付、单喂食量、折算顿数及五日用量。原模板的 `price.five.amounts.quantityForFiveDays` 移至 `price.fivedays.amounts.quantityForFiveDays`，只随日食量依据出现。人审标记沿用原模板的五处判断边界，包括方源当时的估计与回忆。所有记录仍为候选。
 
 两版试读副本都用五日用量作为模拟价的前提。只撤 `price.fivedays`，模拟价退出，已有成交、五顿换算和无存储手段时的保存期限仍能分别核对。
+
+## 从推石经过查到传承布置
+
+[第 71 节](../11-inheritance.md)写方源这一次推不动巨石。石头至少有五六头野猪那么重，是他的估量。第 79 节才读到他回想上周推了四十五步，这回到第五十步时巨石已上台阶。再推几步，绕过去才到密室。不能从中算出推石所需的最低气力、尝试总次数或走完全程的准确步数。
+
+```sh
+python3 docs/notes/encyclopedia/build.py --all-notes --through 1-71
+python3 docs/notes/encyclopedia/build.py --all-notes --through 1-79 --withdraw-lines 1.79.12
+python3 docs/notes/encyclopedia/build.py --all-notes --through 1-79 --withdraw-lines 1.79.22
+python3 docs/notes/encyclopedia/build.py --all-notes --through 1-79 --withdraw-lines 1.79.32
+python3 docs/notes/encyclopedia/build.py --all-notes --html-v3 > reader-attributes.html
+python3 -m unittest discover -s docs/notes/encyclopedia
+```
+
+| 撤去哪一行 | 随之退出 | 仍可单独查到 |
+| --- | --- | --- |
+| 卷一文件 79 第 12 行 | 上周推了四十五步和依赖这段回忆的起推条件讨论 | 这次滚动和上台阶的步数 |
+| 卷一文件 79 第 22 行 | 第五十步这个确数 | 第 23 行写巨石上台阶，第 24 行写绕石抵达密室 |
+| 卷一文件 79 第 32 行 | 当场炼化玉皮蛊及包含炼化的先后顺序 | 第二朵花里藏的蛊虫、后来推开石门的动作 |
+
+[属性版模板 d1e973c](https://github.com/johnnyzhang-eng/gu-derivation/commit/d1e973c950e215025e1f6cfe6233a52ae6e66c7e)把词条属性和人物经历分开。生成副本需本地有该提交，三份模板都按文件摘要识别。默认三题和五题不替换力量传承，载入八题时沿用试读版四个编号并补入其他出处。不同版本的措辞和用途有变，用 `noteId`、`notePath` 及对应版本定位，不能按编号沿用审核结论。
+
+在属性版选「试读待核词条」，查花酒行者。正文可见甬道、圆石、台阶及两朵花里藏的蛊虫。先读卷一文件 71，展开「原文索引」查估重，在文件 79 查上周的尝试。人物经过只提供定位，展开索引后可在「AI 能读到什么」看到 `source_locators`，需要完整经过和证据边界时用上面的限章 JSON。若限定范围内仅余人物出处，属性版不单列词条。未证、冲突仍须单独展开，默认答复为空。属性版沿用胆识蛊词头，栏目版用魂魄与修炼，两者均可回查原考据。
