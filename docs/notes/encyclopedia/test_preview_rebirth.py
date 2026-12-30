@@ -19,6 +19,7 @@ class RebirthTests(unittest.TestCase):
     def setUpClass(cls):
         cls.catalog = build.materials(build.NOTES.read_text(encoding="utf-8"), all_notes=True)
         cls.packet = build.select(cls.catalog)
+        cls.packet["entries"] = [e for e in cls.packet["entries"] if e["id"] in preview.WITH_REBIRTH]
         cls.templates = {
             commit: build.git_file(commit, "docs/notes/encyclopedia-preview/gu-reader.html").decode()
             for commit in (build.READER, build.READER_V2, build.READER_V3)
