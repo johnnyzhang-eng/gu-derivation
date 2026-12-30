@@ -1,6 +1,6 @@
 # 图谱引文没对上，先读哪一段？
 
-[188 段待查表](gaps.csv) · [原引和复核方法](graph-check.md) · [六类核查](../rules.md) · [总管任务 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34)
+[188 段待查表](gaps.csv) · [原引和复核方法](graph-check.md) · [六类核查](../rules.md) · [全库核查 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34)
 
 **先查多人共用的一行。** 图谱四条“夺取”都引用对照本第 60699 行。底本只差一个字，整行都没匹配。回到上下文，前三只仙蛊的名称能直接对上，只有第四只需要辨名。下面先查同段涉及三条及以上关系的四组，再追同场战斗的三处引文，共七段、十六条关系。其余段落保留在表中。
 

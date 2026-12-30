@@ -1,6 +1,6 @@
 # 找得到引文，就能确认关系吗？
 
-[原引行号表](graph-lines.csv) · [214 条全未定位关系复查](gaps.md) · [按名字找疑点](triage.md) · [三道追问](../three-questions.md) · [总管任务 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34)
+[原引行号表](graph-lines.csv) · [214 条全未定位关系复查](gaps.md) · [按名字找疑点](triage.md) · [三道追问](../three-questions.md) · [全库核查 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34)
 
 **先看一个会改错人物履历的例子。** 图谱关系 5053 把万军蚁穴的创造者记成吴帅。它引用的[卷6 文件356 行55](../../../library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第356章.txt#L55)写的是天庭蛊仙们认出他是杀招的主人。往前读，[卷6 文件356 行4](../../../library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第356章.txt#L4)点明这是方源的龙人分身，[卷6 文件356 行49–53](../../../library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第356章.txt#L49-L53)记载他用出了这记杀招。此处可记使用者，创造者仍待查。若按姓名直接归给另一时期的吴帅，连人物和时间线都会受影响。
 

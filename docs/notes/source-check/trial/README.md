@@ -2,7 +2,7 @@
 
 **建议继续分批整理。** 先从原文独立摘录，读完整章并追到事件结果，再开旧库。常规项可交独立 Agent 复核。身份反转、过时情报、版本取舍和会影响多处的因果判断，带原文交给人。只看十行会让两名读者和出题人一起答错。
 
-[协作分工](../../../phase-one/README.md) · [逐项结果](scores.csv) · [规则实例](ant.md) · [底本对照表](../editions.csv) · [总管 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34)
+[协作分工](../../../phase-one/README.md) · [逐项结果](scores.csv) · [规则实例](ant.md) · [底本对照表](../editions.csv) · [全库核查 #34](https://github.com/johnnyzhang-eng/gu-derivation/issues/34)
 
 ## 两个读者一致，为什么还要查后文？
 
