@@ -14,6 +14,7 @@ EXTENDED = TARGETS | {"soul", "luck"}
 DATA_OPEN = '<script type="application/json" id="source-data">'
 ALL_NOTES = EXTENDED | {"bid", "marks"}
 WITH_TREASURE = ALL_NOTES | {"treasure"}
+WITH_CULTIVATION = WITH_TREASURE | {"cultivation"}
 TEXT_FIELDS = ("id", "relation", "statement", "kind", "source", "condition",
                "limit", "life", "review_reason")
 
@@ -97,6 +98,7 @@ V2_LEAD = {
     "marks": ("marks.wound", "marks.clean", "marks.recovery"),
     "bid": ("bid.slip", "bid.policy", "bid.record"),
     "treasure": ("treasure.kind", "treasure.leave"),
+    "cultivation": ("cultivation.quality",),
 }
 
 
@@ -113,6 +115,7 @@ ATTRIBUTES = {
     "marks": ("wound", "second", "beast", "environment"),
     "bid": ("slip", "highest", "signed", "window", "policy", "secret", "exception", "settlement", "record"),
     "treasure": ("kind", "leave", "block", "got", "slope", "platform", "chamber", "jade"),
+    "cultivation": ("quality", "steps", "wall"),
 }
 
 # 有些行同时记载了人物动作和属性。只摘出该次观察、说法或记录能支持的部分。
@@ -238,7 +241,7 @@ def _columns(entry, sources, attributes):
                 v, f = max((sources[k]["volume"], sources[k]["file"]) for k in row["refs"])
                 links.append([f"{v}-{f}", V2_NAV[name][row["id"]]])
         entry["chapterLinks"] = links
-    if name == "treasure":
+    if name in {"treasure", "cultivation"}:
         links = {}
         for row in claims:
             if row["id"] in ids:
@@ -314,8 +317,8 @@ def render(template: str, packet: dict) -> str:
     if not isinstance(entries, list) or not all(isinstance(e, dict) for e in entries):
         raise ValueError("缺少词条列表")
     targets = _ids([e.get("id") for e in entries], "词条")
-    if targets not in (TARGETS, EXTENDED, ALL_NOTES, WITH_TREASURE):
-        raise ValueError("只支持三题、五题、七题或八题完整考据")
+    if targets not in (TARGETS, EXTENDED, ALL_NOTES, WITH_TREASURE, WITH_CULTIVATION):
+        raise ValueError("只支持三题、五题、七题、八题或九题完整考据")
     replacements = {e["id"]: e for e in entries}
     withdrawn = _ids(packet.get("withdrawn"), "临时撤项")
     reserved = {c["id"] for e in data["entries"] if e["id"] not in targets for c in e["claims"]}
@@ -323,6 +326,13 @@ def render(template: str, packet: dict) -> str:
         raise ValueError("不可撤回本次考据以外的判断")
     reserved.update(withdrawn)
     _merge_sources(data["sources"], packet.get("sources"))
+    if targets == WITH_CULTIVATION:
+        # 三版样张都没有此词条。检索词随各条判断生效，酒虫仍沿用原稿。
+        entry = dict(id="cultivation", name="真元与修为", category="07", related=["08"],
+                     question="真元和蛊师的修为有什么关系？")
+        entry["keywords" if digest == TEMPLATE_SHA256 else "aliases"] = []
+        data["entries"].append(entry)
+        before = re.sub(r"16 个(?=样张|试读词条|词条)", f'{len(data["entries"])} 个', before)
     for entry in data["entries"]:
         if entry["id"] in replacements:
             _replace_entry(entry, replacements[entry["id"]], packet["sources"], reserved, digest)
@@ -346,12 +356,19 @@ def render(template: str, packet: dict) -> str:
         if after.count(anchor) != 1:
             raise ValueError("无法定位试读页的候选检索")
         after = after.replace(anchor, ".flatMap(c=>[c.statement,...(c.aliases||[])])].some(term=>")
+        if targets == WITH_CULTIVATION:
+            anchor = "c.refs.forEach(k=>body.append(reference(k)));"
+            if after.count(anchor) != 1:
+                raise ValueError("无法定位试读页的纠误说明")
+            after = after.replace(anchor, anchor + "if(c.correction)body.append(make('p','纠正　'+c.correction));")
     status = "临时撤项仅在本副本生效" if withdrawn or packet.get("withdrawn_lines") else "原题保留，未撤项"
     label = "三题考据与察运、魂魄" if targets == EXTENDED else "三题考据"
     if targets == ALL_NOTES:
         label = "七题考据"
     if targets == WITH_TREASURE:
         label = "八题考据"
+    if targets == WITH_CULTIVATION:
+        label = "九题考据"
     note = f'<p class="shelf note">{label}试读 · 本地资料预览 · {status}</p>'
     if digest != TEMPLATE_SHA256:
         state = "本次已撤项" if withdrawn or packet.get("withdrawn_lines") else "其余词条沿用试读样张"

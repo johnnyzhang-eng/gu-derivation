@@ -384,8 +384,8 @@ class EvidenceTests(unittest.TestCase):
         packet = build.select(self.catalog, at, omit, lines)
         self.assertIsNone(packet["answer"])
         self.assertEqual(packet["verified_claims"], [])
-        self.assertEqual(len(packet["entries"]), 8)
-        self.assertEqual(len(packet["note_hashes"]), 6)
+        self.assertEqual(len(packet["entries"]), 9)
+        self.assertEqual(len(packet["note_hashes"]), 7)
         rows = {}
         for e in packet["entries"]:
             for row in e["claims"]:
@@ -402,6 +402,69 @@ class EvidenceTests(unittest.TestCase):
         for source in packet["sources"].values():
             self.assertLessEqual((source["volume"], source["file"]), at)
         return rows
+
+    def cultivation_at(self, n, *lines):
+        return {k.split(".")[1]: c for k, c in self.all_rows((1, n), *lines).items()
+                if k.startswith("cultivation.")}
+
+    def test_essence_is_not_advancement(self):
+        at = self.cultivation_at
+
+        self.assertEqual(at(28), {})
+        removed = []
+        for chapter, last, parent in [(29, "1.29.29", "early"), (35, "1.35.17", "actual"),
+                                      (43, "1.43.10", "full"), (70, "1.70.71", "higher")]:
+            with self.subTest(chapter=chapter):
+                self.assertNotIn("quality", at(chapter - 1, *removed))
+                item = at(chapter, *removed)["quality"]
+                self.assertEqual(item["parents"], ["cultivation." + parent])
+                self.assertEqual(item["review_route"], "human")
+                removed.append(last)
+                self.assertNotIn("quality", at(chapter, *removed))
+        self.assertNotIn("higher", at(68))
+        self.assertIn("高阶真元", at(68)["use"]["aliases"])
+        self.assertIn("高阶真元", at(70, *removed)["dark"]["aliases"])
+        self.assertEqual(at(70, "1.68.29")["use"]["refs"], ["1.70.34"])
+        self.assertNotIn("use", at(69, "1.68.29"))
+        self.assertNotIn("use", at(70, "1.68.29", "1.70.34"))
+        self.assertNotIn("higher", at(70, *removed))
+        self.assertNotIn("cost", at(34, "1.29.19"))
+        self.assertIn("again", at(34, "1.29.19"))
+        self.assertIn("cost", at(34, "1.34.14"))
+
+    def test_cultivation_issues_need_both_sides(self):
+        at = self.cultivation_at
+
+        issue = at(35)["misread"]
+        self.assertEqual(issue["verdict"], "排除")
+        self.assertIn("一转初阶", issue["correction"])
+        self.assertNotIn("一转初阶", issue["statement"])
+        self.assertNotIn("misread", at(35, "1.35.16"))
+        self.assertIn("actual", at(35, "1.35.16"))
+        self.assertIn("guess", at(35, "1.35.17"))
+        self.assertNotIn("misread", at(35, "1.35.17"))
+        self.assertEqual(at(43)["capacity"]["verdict"], "冲突")
+        self.assertNotIn("capacity", at(43, "1.43.10"))
+        self.assertNotIn("capacity", at(43, "1.29.13", "1.34.8"))
+        self.assertIn("full", at(43, "1.29.13", "1.34.8"))
+        self.assertNotIn("timing", at(51))
+        self.assertEqual(at(52)["timing"]["verdict"], "冲突")
+        self.assertEqual(at(52)["fixed"]["verdict"], "未证")
+        for line, gone, kept in [
+            ("1.50.66", {"start", "fixed"}, {"wash", "change", "declare", "rest"}),
+            ("1.50.84", {"change"}, {"wall", "declare", "seen", "confirm"}),
+            ("1.50.86", {"rest", "fixed"}, {"start", "change", "order"}),
+            ("1.50.87", {"declare", "order", "timing"}, {"change", "defence", "confirm"}),
+            ("1.50.91", {"door", "order", "timing"}, {"declare", "defence"}),
+            ("1.52.5", {"defence", "timing"}, {"order", "check"}),
+            ("1.52.25", {"colour", "check"}, {"seen", "confirm"}),
+            ("1.52.27", {"seen", "check"}, {"colour", "confirm"}),
+            ("1.52.29", {"confirm", "check"}, {"colour", "seen", "declare"}),
+        ]:
+            with self.subTest(withdrawn=line):
+                rows = at(52, line)
+                self.assertFalse(gone.intersection(rows))
+                self.assertTrue(kept.issubset(rows))
 
     def test_healing_stages(self):
         early = self.all_rows((4, 68))
@@ -581,7 +644,7 @@ class EvidenceTests(unittest.TestCase):
                 return html.split("const Reader = ", 1)[1].split("</script>", 1)[0]
             self.assertEqual(engine(template), engine(page))
             result = data(page)
-            self.assertEqual(len(result["entries"]), len(original["entries"]))
+            self.assertEqual(len(result["entries"]), len(original["entries"]) + ("cultivation" in incoming))
             for old, entry in zip(original["entries"], result["entries"]):
                 if old["id"] not in incoming:
                     self.assertEqual(old, entry)

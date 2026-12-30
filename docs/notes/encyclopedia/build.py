@@ -19,7 +19,8 @@ BASE = f"https://github.com/johnnyzhang-eng/gu-derivation/blob/{EDITION}/library
 TOPICS = {"notice": "榜", "boar": "豕", "price": "花"}
 EXTRA = {"luck": ("运", "12-luck.md"), "soul": ("魂", "07-soul.md")}
 SUPPLEMENT = {"marks": ("痕", "09-marks.md"), "bid": ("价", "10-bid.md"),
-              "treasure": ("传", "11-inheritance.md")}
+              "treasure": ("传", "11-inheritance.md"),
+              "cultivation": ("修", "07-essence.md")}
 DETAILS = {"notice.report", "notice.identity", "notice.night", "notice.belief", "notice.receipt",
            "boar.series", "boar.rare", "boar.flight", "boar.fed", "boar.market", "boar.peer", "boar.next",
            "boar.short", "boar.food", "boar.ration", "boar.hunt", "boar.route", "boar.diet",
@@ -35,6 +36,8 @@ DETAILS = {"notice.report", "notice.identity", "notice.night", "notice.belief", 
            "soul.spent", "soul.break", "soul.pack", "soul.newformula"}
 # 以下各篇仅将读者问题的直接回答放进概览，其余保留在逐条证据里。
 SUMMARY = {
+    "cultivation": {"cultivation.quality", "cultivation.early", "cultivation.actual", "cultivation.full",
+                    "cultivation.change", "cultivation.declare", "cultivation.confirm", "cultivation.higher"},
     "treasure": {"treasure.kind", "treasure.block", "treasure.got", "treasure.infer",
                  "treasure.fail", "treasure.prior", "treasure.fifty", "treasure.pass", "treasure.jade"},
     "marks": {"marks.wound", "marks.second", "marks.clean", "marks.recovery",
@@ -43,6 +46,15 @@ SUMMARY = {
 }
 # 别名随判断进入检索，撤回或限章时跟着判断一起移除。
 ALIASES = {
+    "cultivation.steps": ["小境界"], "cultivation.quality": ["真元品质", "修为判断"],
+    "cultivation.early": ["半成", "中阶真元"], "cultivation.guess": ["高碗", "断骨"],
+    "cultivation.actual": ["初阶修为", "中阶真元"], "cultivation.full": ["全海精炼", "中阶真元"],
+    "cultivation.sea": ["中阶真元"], "cultivation.start": ["中阶真元"], "cultivation.colour": ["中阶真元"],
+    "cultivation.wall": ["水膜厚度"], "cultivation.change": ["窍壁变化"],
+    "cultivation.declare": ["晋阶自述"], "cultivation.confirm": ["家老确认", "家老确认修为"], "cultivation.check": ["家老验窍"],
+    "cultivation.blade": ["月刃威力"], "cultivation.use": ["高阶真元"],
+    "cultivation.higher": ["高阶真元"], "cultivation.dark": ["高阶真元"],
+    "cultivation.door": ["破门"], "cultivation.defence": ["答辩"],
     "treasure.kind": ["花酒传承", "花酒遗藏", "遗藏", "藏宝"],
     "treasure.leave": ["入口", "甬道"], "treasure.got": ["取蛊", "地藏花"],
     "treasure.powder": ["石粉"], "treasure.collapse": ["塌方"], "treasure.tools": ["铁镐", "铁锹"],
@@ -83,7 +95,7 @@ ALIASES = {
     "soul.refine": ["炼魂"], "soul.pending": ["千人级狼人魂"], "soul.change": ["离山", "储存"], "soul.local": ["就地采集"],
 }
 SPEAKER = {"原文": "所引章题或正文", "现场": "现场经过", "对话": "当事人对话", "转述": "侍卫", "心声": "当事人", "冲突": "证据边界",
-           "叙述": "叙述者", "自述": "方源", "未证": "证据边界", "推断": "整理者", "换算": "整理者"}
+           "叙述": "叙述者", "自述": "方源", "排除": "编辑核对", "未证": "证据边界", "推断": "整理者", "换算": "整理者"}
 
 
 # 只转换下列已逐句核对的量词。考据改写后，先核对新句，避免交付旧数字。
@@ -256,7 +268,9 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
             continue
         # 全书导出也采用最早足以证明此项的一组依据，供试读页向前切章。
         _, refs, parents = min(choices, key=lambda x: x[0])
-        human = kind in {"推断", "未证", "冲突"} or cid in {
+        human = kind in {"推断", "未证", "冲突", "排除"} or cid in {
+            "cultivation.goal", "cultivation.guess", "cultivation.plan", "cultivation.defence",
+            "cultivation.secret", "cultivation.budget", "cultivation.whole", "cultivation.limit",
             "notice.heard", "treasure.collapse", "treasure.tools", "treasure.purpose", "treasure.infer",
             "treasure.weight", "treasure.prior", "treasure.risk", "treasure.strength", "treasure.flowers",
             "boar.remove", "notice.identity", "price.cart", "luck.remaining", "luck.restriction",
@@ -268,7 +282,7 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
             "bid.winner", "bid.buyer", "bid.unaware", "bid.rebuff", "bid.future",
             "marks.environment", "marks.organs", "marks.counter", "marks.stars",
             "marks.usual", "marks.mortal", "marks.cost", "marks.beast", "marks.exposure"}
-        verdict = kind if kind in {"未证", "冲突"} else "支持"
+        verdict = kind if kind in {"未证", "冲突", "排除"} else "支持"
         entry = entries[cid.split(".")[0]]
         claim = dict(id=cid, relation=title, statement=statement, kind=kind, source=SPEAKER[kind],
                      condition="、".join(parents) if parents else "限所列原文和当时情境",
@@ -277,6 +291,12 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
                      revision=1, review_route="human" if human else "independent_agent",
                      review_reason="请未参与者核对判断边界" if human else "核对同版原文和适用条件",
                      note=note)
+        if verdict == "排除":
+            # 把被否定的说法和纠正分开，二者共用同一组可撤回的依据。
+            wrong, sep, correction = statement.partition("<br>纠正　")
+            if not sep or not wrong.strip() or not correction.strip() or "<br>" in correction:
+                raise ValueError(f"{note} 排除项须分别写出原说法和纠正")
+            claim.update(statement=wrong, correction=correction)
         if verdict == "支持" and cid == "boar.rank":
             rank = re.fullmatch(r"白豕蛊是([一二三四五六七八九十]转)蛊虫。", statement)
             if not rank:
@@ -304,7 +324,7 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--extended", action="store_true", help="三题之外，一并载入察运和魂魄考据")
-    parser.add_argument("--all-notes", action="store_true", help="加载八题，含道痕、树屋竞价与力量传承")
+    parser.add_argument("--all-notes", action="store_true", help="加载九题，含道痕、树屋竞价、力量传承与真元修为")
     parser.add_argument("--through", help="截止卷和文件号，例如 1-71")
     parser.add_argument("--withdraw", action="append", default=[], help="临时撤回判断，可重复")
     parser.add_argument("--withdraw-lines", action="append", default=[], metavar="卷.文件.首行[-末行]",
