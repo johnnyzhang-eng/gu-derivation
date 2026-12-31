@@ -43,7 +43,22 @@ class CutoffTests(unittest.TestCase):
 CHECK = r"""
 const assert = require("node:assert/strict");
 const {data, chapters, snapshots} = JSON.parse(require("node:fs").readFileSync(0, "utf8"));
-const entries = new Map(data.entries.map(e => [e.id, e]));
+// 保留独立输入，避免读取器在原对象上添字段时把预期结果一起改了。
+const initial = JSON.parse(JSON.stringify(data));
+const entries = new Map(initial.entries.map(e => [e.id, e]));
+const claims = new Map();
+const fields = new Set(("aliases amounts classification condition correction grade id kind life limit note " +
+  "noteId notePath parents rank refs relation review review_reason review_route revision role source statement verdict").split(" "));
+for (const e of entries.values()) {
+  for (const c of e.claims) {
+    for (const key of Object.keys(c)) assert.ok(fields.has(key), e.id + ' ' + key);
+    assert.ok(!claims.has(c.id), c.id);
+    claims.set(c.id, c);
+  }
+  // 模拟示例只借父判断追溯出处。
+  if (e.simulation) assert.deepEqual(Object.keys(e.simulation).sort(),
+    ['assumption', 'estimate', 'grade', 'parents', 'question', 'review', 'unknown'], e.id);
+}
 function check(data, at, visible) {
   const [vol, file] = at.split("-").map(Number);
 
@@ -53,13 +68,13 @@ function check(data, at, visible) {
     assert.deepEqual(base, {entry:e.name, as_of:at, answer:null, verified_claims:[]}, ctx);
 
     const draft = Reader.machine(data, e, at, {draft: true});
-    const dPrev = draft.editor_preview;
-    assert.deepEqual(Object.keys(draft).sort(), [...Object.keys(base), 'editor_preview'].sort(), ctx);
+    const {editor_preview: dPrev, ...header} = draft;
+    assert.deepEqual(header, base, ctx);
     assert.ok(dPrev, `${ctx}: 缺少试读内容`);
     assert.ok(!("issues" in dPrev), `${ctx}: 未开启疑点却包含疑点`);
     const pendIds = new Set((e.pending || []).map(j => j.id));
     const locIds = new Set((e.locators || []).map(j => j.id));
-    const allowedLoc = new Set((e.pending || []).flatMap(j => j.parents || []).filter(p => locIds.has(p)));;
+    const allowedLoc = new Set((e.pending || []).flatMap(j => j.parents || []).filter(p => locIds.has(p)));
     const dLocIds = new Set((dPrev.source_locators || []).map(j => j.id));
     assert.deepEqual(dLocIds, allowedLoc, `${ctx}: 未开索引时只应列出属性依赖的直接出处`);
 
@@ -88,30 +103,25 @@ function check(data, at, visible) {
       if (obj === prev && e.issues.length) fields.push('issues');
       if (obj === prev ? locIds.size : allowedLoc.size) fields.push('source_locators');
       assert.deepEqual(Object.keys(obj).sort(), fields.sort(), ctx + ' 试读字段');
+      assert.deepEqual(obj.pending, e.pending.map(c => claims.get(c.id)), ctx + ' 待核判断');
+      if (obj.issues) assert.deepEqual(obj.issues, e.issues.map(c => claims.get(c.id)), ctx + ' 疑点');
+      const ids = obj === prev ? locIds : allowedLoc;
+      const locators = e.locators.filter(c => ids.has(c.id)).map(c => {
+        const {id, role, relation, refs, revision} = claims.get(c.id);
+        return {id, role, relation, refs, revision};
+      });
+      assert.deepEqual(obj.source_locators || [], locators, ctx + ' 出处字段');
       const shown = [...obj.pending, ...(obj.issues || []), ...(obj.source_locators || [])];
       assert.deepEqual(new Set(Object.keys(obj.sources)), new Set(shown.flatMap(c => c.refs)), ctx);
       for (const [id, meta] of Object.entries(obj.sources)) {
-        assert.deepEqual(meta, data.sources[id], ctx + ' ' + id);
+        assert.deepEqual(meta, initial.sources[id], ctx + ' ' + id);
         assert.ok(meta.volume < vol || (meta.volume === vol && meta.file <= file), ctx + ' 越章 ' + id);
       }
     }
     const searchable = [e.name, ...e.aliases, ...e.pending.flatMap(c => [c.id, c.relation, c.statement])];
     assert.deepEqual(new Set(e.search), new Set(searchable), ctx + ' 检索范围');
-    const checkGroup = (name, srcArr, previewArr) => {
-      const srcIds = new Set((srcArr || []).map(j => j.id));
-      const prevIds = (previewArr || []).map(j => j.id);
-      assert.equal(new Set(prevIds).size, prevIds.length, `${ctx}: ${name}编号重复`);
-      assert.deepEqual(new Set(prevIds), srcIds, `${ctx}: ${name}编号不匹配`);
-      assert.equal(srcArr.length, srcIds.size, ctx + ' 页面编号重复');
-      const refs = new Map(srcArr.map(c => [c.id, c.refs]));
-      for (const j of (previewArr || [])) {
-        assert.deepEqual(j.refs, refs.get(j.id), ctx + ' ' + j.id);
-      }
-    };
-    checkGroup("pending", e.pending, prev.pending);
-    checkGroup("issues", e.issues, prev.issues);
-    checkGroup("locators", e.locators, prev.source_locators);
-
+    const rows = [...e.pending, ...e.issues, ...e.locators];
+    assert.equal(new Set(rows.map(c => c.id)).size, rows.length, ctx + ' 页面编号重复');
     for (const k of Object.keys(prev.sources)) {
       const meta = prev.sources[k];
       assert.ok(Number.isInteger(meta.volume) && meta.volume >= 1 && meta.volume <= Reader.limits.length, `${ctx}: 卷号越界`);
