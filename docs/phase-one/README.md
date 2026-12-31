@@ -2,6 +2,8 @@
 
 [任务总览 #9](https://github.com/johnnyzhang-eng/gu-derivation/issues/9)汇总进度。下表列出十二类问题的研究范围。选定一个具体问题后，在对应 Issue 查看负责人和已有工作。
 
+想先看各类资料怎样连起来，可以从[青茅山到五域合流](../notes/10-world.md)读起。狼潮怎样促成三寨结盟？胆识蛊能带下山后，仙鹤门为何改了态度？
+
 | 研究方向 | 范围 | 核查示例 |
 | --- | --- | --- |
 | [原著版本与检索](#原著版本与检索) · [#31](https://github.com/johnnyzhang-eng/gu-derivation/issues/31) | 01 原著全文 | 同一章有多个题号时，怎样定位到同一份原文？ |
