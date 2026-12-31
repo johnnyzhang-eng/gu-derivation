@@ -74,6 +74,8 @@
 
 [卷6 文件296 题296 行83–100](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第296章.txt#L83-L100) [卷6 文件309 题309 行85–94](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第309章.txt#L85-L94) [卷6 文件310 题310 行4–11](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第310章.txt#L4-L11) [卷6 文件310 题310 行19–32](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第310章.txt#L19-L32) [卷6 文件310 题310 行82–92](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第310章.txt#L82-L92)
 
+**接着看[万家许给萧家的玄黄地池，怎么到了鱼姿手里？](10-resource-transfer.md)** 一边在重谈出兵的报酬，另一边已经有人为了凑够治病的贡献，接下安置地池的差事。
+
 ## 换个人，再走一遍这条路
 
 - **跟着一个普通人走。** 从北原车队里的凡人，到狐仙福地的石人和毛民。遇到风雪、迁徙或征调时，谁决定他们去哪里？他们能用什么换取庇护？
