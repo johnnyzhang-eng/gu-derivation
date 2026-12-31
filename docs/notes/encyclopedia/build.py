@@ -323,7 +323,7 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
             "notice.heard", "treasure.collapse", "treasure.tools", "treasure.purpose", "treasure.infer",
             "treasure.weight", "treasure.prior", "treasure.risk", "treasure.strength", "treasure.flowers",
             "boar.remove", "notice.identity", "price.cart", "luck.remaining", "luck.restriction",
-            "soul.prior", "soul.supply", "soul.newformula", "soul.repair",
+            "soul.prior", "soul.supply", "soul.newformula", "soul.repair", "soul.purchase",
             "boar.test", "boar.recall", "price.mental", "luck.estimate", "luck.resist",
             "price.ledger", "price.wine",
             "bid.policy", "bid.secret", "bid.exception", "bid.offer", "bid.motive",
@@ -343,7 +343,8 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
                            if feeding_rule(cid)
                            else "义天山一役后回到炼蛊时这一轮，前事按文中回顾区分"
                            if entry["id"] == "rebirth" else "方源重生回青茅山后这一世"),
-                     revision=1, review_route="human" if human else "independent_agent",
+                     revision=2 if cid in {"soul.purchase", "soul.whereabouts"} else 1,
+                     review_route="human" if human else "independent_agent",
                      review_reason="请未参与者核对判断边界" if human else "核对同版原文和适用条件",
                      note=note)
         if verdict == "排除":

@@ -354,7 +354,10 @@ class EvidenceTests(unittest.TestCase):
                 self.assertEqual([key for key in rows if key in order], order[:count])
                 self.assertEqual("soul.whereabouts" in rows, count >= 2)
         self.assertEqual(rows["soul.stock"]["kind"], "心声")
-        self.assertIn("十八只", rows["soul.purchase"]["statement"])
+        purchase = rows["soul.purchase"]
+        self.assertIn("十八只", purchase["statement"])
+        self.assertIn("记载", purchase["statement"])
+        self.assertIn("库存或用量", purchase["limit"])
         self.assertIn("最高为四转", rows["soul.used"]["statement"])
         self.assertNotIn("十八只", rows["soul.used"]["statement"])
 
@@ -368,10 +371,18 @@ class EvidenceTests(unittest.TestCase):
                 kept = [cid for cid, line in evidence.items() if line not in omit]
                 self.assertEqual([cid for cid in evidence if cid in rows], kept)
                 self.assertIn("soul.relief", rows)
+                for cid in kept:
+                    disputed = cid == "soul.purchase"
+                    self.assertEqual(rows[cid]["review_route"], "human" if disputed else "independent_agent")
+                    self.assertEqual(rows[cid]["revision"], 2 if disputed else 1)
+                    self.assertEqual(rows[cid]["review"], "pending")
                 if "soul.purchase" in kept and len(kept) >= 2:
                     gap = rows["soul.whereabouts"]
                     self.assertEqual(gap["verdict"], "未证")
                     self.assertEqual(gap["parents"], kept[:2])
+                    self.assertEqual(gap["review_route"], "human")
+                    self.assertEqual(gap["revision"], 2)
+                    self.assertIn("实际取得和去向", gap["limit"])
                 else:
                     self.assertNotIn("soul.whereabouts", rows)
                 if "soul.purchase" not in kept:
