@@ -29,6 +29,29 @@ class AttributeTests(unittest.TestCase):
         }
         cls.template = cls.templates[build.READER_V3]
 
+    def test_search_target_recovery_and_caster_exhaustion(self):
+        def index(*lines):
+            packet = build.select(self.catalog, withdrawn_lines=lines)
+            book = data(preview.render(self.template, packet))
+            return {c["id"]: c for c in entry(book, "soul")["claims"]}
+
+        full = index()
+        self.assertEqual(full["soul.searched"]["role"], "locator")
+        self.assertEqual(full["soul.repair"]["role"], "fact")
+        self.assertNotIn("东方长凡", full["soul.repair"]["statement"])
+        self.assertIn("有一次", full["soul.repair"]["statement"])
+        self.assertEqual(full["soul.repair"]["parents"], ["soul.searched"])
+        self.assertEqual(set(full["soul.repair"]["refs"]), {"4.159.13", "4.159.16", "4.159.35"})
+        for i in (13, 16, 35):
+            without = index(f"4.159.{i}")
+            self.assertNotIn("soul.repair", without)
+            self.assertIn("soul.rest", without)
+            self.assertIn("soul.break", without)
+        self.assertIn("soul.repair", index("4.159.25"))
+        rested = index("4.159.58")
+        self.assertIn("soul.repair", rested)
+        self.assertNotIn("soul.rest", rested)
+
     def test_counterexample_and_source_scopes(self):
         def items(*lines):
             packet = build.select(self.catalog, withdrawn_lines=lines)
@@ -132,6 +155,12 @@ const ids = rows => rows.map(c => c.id);
 const get = (d, at, id='treasure') => Reader.list(d,at).find(e => e.id===id);
 const has = (d, at, q, id='treasure') => ids(Reader.find(Reader.list(d,at),q)).includes(id);
 assert(!get(all,'1-59'));
+for(const at of ['3-5','4-51']){
+  for(const term of ['储存','储藏','气囊蛊'])assert(!has(all,at,term,'soul'),term);
+}
+assert(!has(all,'4-158','被搜魂者','soul'));
+assert(has(all,'4-159','被搜魂者','soul'));
+assert(has(all,'4-159','浮躁','soul'));
 for(const [at,word,id] of [['1-20','昼夜','notice'],['1-21','确认','notice'],['1-64','猪肉','boar'],
  ['1-23','储存','price'],['3-5','采集','soul'],['4-52','储存','soul'],['1-111','披露','bid'],
  ['3-199','侦察','luck'],['6-12','趋势','luck']])assert(has(all,at,word,id),word);

@@ -156,6 +156,17 @@ python3 docs/notes/encyclopedia/build.py --through 2-63 --withdraw boar.rank
 
 卷四文件 52 展示气囊蛊里有一只胆识蛊。文件 58 第 59 行才给出容量上限。撤掉这句，读到文件 176 时仍能查到一只配一只出售和容器本身为一次性。第 159 节捏碎内外两蛊的是方源，得到滋养的是东方长凡。
 
+### 搜魂以后，胆识蛊治好了谁？
+
+在属性版副本里，卷三文件 5 能搜到就地采集，读到卷四文件 52 才能用“储存”找到胆识蛊。卷四文件 159 试搜“被搜魂者”和“浮躁”。[搜魂记录](../07-soul.md#L57-L60)把受损、用蛊、修复和施术者自己的情形分开。
+
+```sh
+python3 docs/notes/encyclopedia/impact.py --through 4-159 --withdraw-lines 4.159.35
+python3 docs/notes/encyclopedia/impact.py --through 4-159 --withdraw-lines 4.159.58
+```
+
+只撤第 35 行，能查到第 25 行所写的滋养，不能再靠这条记录确认修复完成和继续搜魂。只撤第 58 行，施术者要休息的说明退出，修复这一次魂伤的依据仍在。两个结果都不能用来断定搜魂所得的消息有价值。
+
 ```sh
 python3 docs/notes/encyclopedia/build.py --extended --through 3-5 --withdraw-lines 3.5.42
 python3 docs/notes/encyclopedia/build.py --extended --through 4-176 --withdraw-lines 4.58.59

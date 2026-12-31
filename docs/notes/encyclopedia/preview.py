@@ -89,7 +89,7 @@ V2_NAV = {
     "price": {"price.meal": "花瓣", "price.mix": "配餐"},
     "soul": {"soul.local": "就地使用", "soul.purchase": "购入", "soul.stock": "持有",
              "soul.used": "使用", "soul.container": "内外蛊", "soul.wrap": "无损离山",
-             "soul.capacity": "容量", "soul.rest": "例外", "soul.disposable": "一次性"},
+             "soul.capacity": "容量", "soul.repair": "修复", "soul.rest": "例外", "soul.disposable": "一次性"},
 }
 V2_LEAD = {
     "notice": ("notice.heard", "notice.doubt", "notice.posted"),
@@ -115,7 +115,7 @@ ATTRIBUTES = {
     "price": ("meal", "trade", "keep", "mix", "wilt", "five", "days", "fivedays", "ten", "threshold"),
     "luck": ("scout", "see", "resist"),
     "soul": ("nourish", "look", "local", "risk", "change", "container", "wrap", "capacity",
-             "spent", "rest", "disposable", "mortal"),
+             "spent", "repair", "rest", "disposable", "mortal"),
     "marks": ("wound", "second", "beast", "environment"),
     "bid": ("slip", "highest", "signed", "window", "policy", "secret", "exception", "settlement", "record"),
     "treasure": ("kind", "leave", "block", "got", "slope", "platform", "chamber", "jade"),
@@ -141,6 +141,8 @@ SHORT_TEXT = {
                  "这次观察到许多气运，其中两道格外浑厚，分别像青色巨柱和一片火烧云。"),
     "luck.resist": ("战后方源运势低迷，意味着变化趋势不利。凭当时的实力，他仍有能力抵抗不利的变化。",
                     "这次战后运势低迷，意味着变化趋势不利。凭当时的实力，仍可抵抗不利变化。"),
+    "soul.repair": ("胆识蛊修复了被搜魂者东方长凡的魂魄，方源随后继续搜魂。",
+                    "有一次搜魂后，胆识蛊修复了被搜魂者的魂魄。"),
     "soul.look": ("方源敲开胆石，飞出的胆识蛊化作一道灰光，钻入他体内。", "这只胆识蛊飞出胆石时化作一道灰光。"),
     "soul.local": ("当时胆石搬不走，取出的胆识蛊只能存在一瞬。方源只能亲自在荡魂山上就地取用。",
                    "当时胆石搬不走，只能在荡魂山就地采集，取出的胆识蛊只能存在一瞬。"),
