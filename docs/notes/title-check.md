@@ -1,6 +1,6 @@
 # 章题检索｜六处异题怎样查回同一个文件
 
-[版本与检索 #31](https://github.com/johnnyzhang-eng/gu-derivation/issues/31) · [第一阶段 #9](https://github.com/johnnyzhang-eng/gu-derivation/issues/9) · 2026-12-29
+[版本与检索 #31](https://github.com/johnnyzhang-eng/gu-derivation/issues/31) · [第一阶段 #9](https://github.com/johnnyzhang-eng/gu-derivation/issues/9) · 2026-12-29 初稿 · 2026-12-31 补证
 
 **用卷和文件号定位，引用时照录底本首行。** 按下表任一整题查找，均可点回同一行左侧的底本。卷五底本题号 323、523、745 各对应两个文件，单给题号时请再核题名。每章保留两种检索名，不改原文或文件名。
 
@@ -41,9 +41,25 @@
 
 ## 卷五文件 331 · 黑莬与黑菟
 
-[330 行 114–117][v5f330l114-117] 写“黑莬”，方源拦下武辽，挡在白兔姑娘面前。[331 行 1–2][v5f331l1-2] 题用“莬”，正文起句用“菟”。全章正文中“黑菟”出现 14 次，“黑莬”未出现。[51–56 行][v5f331l51-56] 联系到白兔姑娘，[81–91 行][v5f331l81-91] 写黑菟出招、龟壳受伤，[332 行 1–6][v5f332l1-6] 承接伤势。文件 332 已是题 333《菟舔》。
+**引用章题时照录《方源战黑莬》，查人名先搜“黑菟”，兼搜“黑莬”。** [文件 330 行 114–117][v5f330l114-117] 写“黑莬”，方源拦下武辽，挡在白兔姑娘面前。[文件 331 行 1–2][v5f331l1-2] 题用“莬”，正文起句用“菟”。[51–56 行][v5f331l51-56] 联系到白兔姑娘，[81–91 行][v5f331l81-91] 写黑菟出招、龟壳受伤，[文件 332 行 1–6][v5f332l1-6] 承接伤势。
 
-[BookLink 目录摘录][book]把《今天的爆更献给一直支持和我的朋友们！》单列在《菟舔》和《黑白威风》之间。[说明转载][correction]开头第 2–4 段明确提出将人名由“黑莬”改成“黑菟”。建议按人名先查“黑菟”，保留“黑莬”作检索别名。未核到说明首发原件或原站改题记录。[卷六文件 95 行 71–75][v6f95l71-75] 的相邻几段仍有两种写法，不作全书替换。
+### 同一章题下的两种正文
+
+底本和两份转载的章题都是“第三百三十二节：方源战黑莬”。只统计正文中的完整人名，剔除章题、导航和章末附言。例如[底本第 56 行][v5f331l51-56]有两处“黑菟”，计两次。
+
+| 第 332 节来源 | 正文“黑莬” | 正文“黑菟” |
+| --- | ---: | ---: |
+| [底本卷五文件 331 行 2–91][v5f331l2-91] | 0 | 14 |
+| [就爱读转载][text95] | 14 | 0 |
+| [sobqg.com 转载][textsob] | 0 | 14 |
+
+**人名勘误。** [《今天的爆更献给一直支持和我的朋友们！》][notice]开头第 2–4 段说明，白兔姑娘另一种性格的名字由“黑莬”改作“黑菟”。[另一转载][correction]保留了同一段说明，按一份材料计。[卷六文件 95 行 71–75][v6f95l71-75] 仍能见到两种写法，不作全书替换。
+
+**说明的位置。** [就爱读目录][toc95]和 [BookLink 目录摘录][book]都将这篇说明列在《菟舔》和《黑白威风》之间。就爱读的章末附言也能核对这一次序。[第 332 节][text95]标第六更，[第 333 节《菟舔》][seventh]标第七更，[说明末尾][notice]预告还有一更，[第 334 节《黑白威风》][eighth]标第八更。四页显示的更新时间均为 2017 年 12 月 19 日 12:26，不能据此确定首发日期。
+
+**修改清单。** [《修改前文报表》转载][amendments]列出的 23 个编号中有 332。文中举出的两例是杀招改名和荒鹰数量调整，未说明 332 具体改了什么。按底本原题号，332 指文件 331《方源战黑莬》。[底本文件 332][v5f332l1-6] 的原题是第 333 节《菟舔》。报表未注明编号口径，也未提及章题改动。
+
+**待核。** 仍缺勘误说明的首发原件、起点首发章题及原站改题记录。两份转载题名相同、正文用字不同，仅凭这些副本无法判断起点是否改过章题。
 
 ## 卷六的附注与标点
 
@@ -73,11 +89,13 @@
 | [6 / 368][e368] | 2334 | [2341][w368] | 216195–216285 | 468269396 | 2,643 字符相同 |
 
 - **固定读者版本。** [SherlockLiu140 目录][wikipin]（`5500d11`）与 [OborozukiNoYume 收录的修订本][reader]（`0cb8be2`）均直接核到固定文件。后者为 `source/蛊无删减错别字修正+文末读者问答(1).txt`。两份读者材料可能同源，正文差异仅用于辨认版本。
-- **连载线索。** [BookLink 公开检索摘录][book]中，这六个章题与本库首行一致，其中卷五文件 320、518、736 分别列为 323、523、745。本次未直接核读目录原页，cid 来自[仓内历史记录][history]。本轮未取得可核的起点首发原页或能裁定三处重号、附注、句末标点的作者勘误。保留原序，不推断哪一环节造成差异。
+- **书号与目录。** [2013 年 1 月 28 日的荐书帖][old-book]把《蛊真人》与起点旧阅读地址中的书号 `2527417` 对应起来，未列《方源战黑莬》的章题。[就爱读目录][toc95]和 [BookLink 公开检索摘录][book]中的六个章题均与底本首行一致，包括卷五文件 320、518、736 的题号 323、523、745。两份目录可能同源。
+- **首发待核。** 未直接核读 BookLink 目录原页，表中 cid 来自[仓内历史记录][history]。其中 `314846539` 对应《方源战黑莬》，勘误说明的起点章节号仍待核。未取得起点首发原页或能裁定三处重号、附注、句末标点的作者勘误。保留原序，不推断哪一环节造成差异。
 - **目录边界。** [目录差异 14 处][diff]含三处题号、两处附注或句号、七条带题号的无更占位和[目录末尾两项][tail]（ID 2342「第一章狂与蛮」、2343「第二章剑下败将——厉煌传」）。331 的异写来自修订本，另计一处。BookLink 还在《恩将仇报！》前及《我等你已久！》后列有无编号的停更通知，不能混进这七条或补作正文。
 
 [v5f320l1-2]: https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第320章.txt#L1-L2
 [v5f331l1-2]: https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第331章.txt#L1-L2
+[v5f331l2-91]: https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第331章.txt#L2-L91
 [v5f518l1-2]: https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第518章.txt#L1-L2
 [v5f736l1-2]: https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第736章.txt#L1-L2
 [v6f366l1-2]: https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第6卷：魔尊永生/第366章.txt#L1-L2
@@ -138,6 +156,14 @@
 [base]: https://github.com/johnnyzhang-eng/gu-derivation/tree/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library
 [manifest]: https://github.com/johnnyzhang-eng/gu-derivation/blob/f221ed2a47da8a423d76cf65884709234aca4952/library/manifest.csv?plain=1
 [book]: https://booklink.me/catalog-1-2527417.html
+[old-book]: https://www.newsmth.net/bbsanc.php?path=%2Fgroups%2Fliteral.faq%2FNetNovel%2F8%2F2013%2F1%2FM.1359381375.E0
+[toc95]: https://www.95kxs.net/info/41/41972.html
+[text95]: https://www.95kxs.net/reader/41/41972/21854876.html
+[textsob]: https://www.sobqg.com/read/guzhenren/18154323.html
+[seventh]: https://www.95kxs.net/reader/41/41972/21854877.html
+[notice]: https://www.95kxs.net/reader/41/41972/21854878.html
+[eighth]: https://www.95kxs.net/reader/41/41972/21854879.html
+[amendments]: https://www.95kxs.net/reader/41/41972/21923917.html
 [correction]: https://www.biquge2026.com/book/guzhenren/391.html
 [wikipin]: https://github.com/SherlockLiu140/gu-zhen-ren-wiki/blob/5500d11450eda40df38a8c13ceeddf3bbefc2ca6/corpus/index.json
 [reader]: https://github.com/OborozukiNoYume/reverend-insanity-knowledge-graph/tree/0cb8be293e87e1c4e7956c7382424ec89bdaa372/source
