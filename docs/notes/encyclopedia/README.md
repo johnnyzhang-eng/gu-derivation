@@ -39,6 +39,25 @@ python3 docs/notes/encyclopedia/build.py --through 1-39 --withdraw-lines 1.23.29
 
 范围写成 `卷.文件.首行-末行`，含两端，单行省略末行。原文片段只要和撤回行有交集，整条引用就不能再用于推断。程序会寻找另一组完整依据。没有命中本次载入的考据引文或超出底本范围时会报错。只对本次生成的词条生效，不改原文或其他词条。
 
+## 撤去依据后，哪些判断还在？
+
+想查一次撤回会牵连哪些判断，可以直接比较十一题在同一截止章的两次结果。报告只列编号和依据。查原句时，按编号回到对应考据表。它不修改资料或复核状态。
+
+```sh
+python3 docs/notes/encyclopedia/impact.py --through 1-113 --withdraw-lines 1.113.51
+python3 docs/notes/encyclopedia/impact.py --through 1-23 --withdraw price.trade
+python3 docs/notes/encyclopedia/impact.py --through 1-23 --withdraw price.trade --withdraw price.mental
+```
+
+第一例取自[树屋竞价](../10-bid.md#L42-L44)。[卷一文件 113，原题 113，第 50–52 行](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第1卷：魔性不改/第113章.txt#L50-L52)中，贾富和方源都提到了三笔成交。只撤第 51 行，结果分两类。
+
+| 字段 | 例子 | 复查时看什么 |
+| --- | --- | --- |
+| `removed` | `bid.missed`、`bid.motive` | 有意落空和招揽正合心意的依据不全。退出本次结果，仍不能据此断言相反的事。 |
+| `changed` | `bid.bought` | 三笔成交仍在，出处由第 51 行换到第 50 行。比较该项的 `before` 和 `after`，可见两次所用的引文 `refs` 和前提 `parents`。 |
+
+报告最外层的 `before` 和 `after` 是可见判断总数。后两例中，`price.five` 先改用心算，再因缺少价量而退出。两次都按卷一文件 23 截止，不会引用文件 39 的比价。撤回未被选用的备选依据时，两张清单都可能为空。范围仅含当前十一题的考据表，不涵盖独立试读页或库外笔记。
+
 ## 加载察运和魂魄两篇考据
 
 默认载入三题。加 `--extended` 时，另载入两篇笔记，生成五题候选。每项的 `note` 可定位到笔记行，`note_hashes` 给出各笔记摘要。
