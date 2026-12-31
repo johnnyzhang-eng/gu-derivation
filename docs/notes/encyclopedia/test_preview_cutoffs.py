@@ -47,7 +47,7 @@ const {data, chapters, snapshots} = JSON.parse(require("node:fs").readFileSync(0
 const initial = JSON.parse(JSON.stringify(data));
 const entries = new Map(initial.entries.map(e => [e.id, e]));
 const claims = new Map();
-const fields = new Set(("aliases amounts classification condition correction grade id kind life limit note " +
+const fields = new Set(("aliases amounts classification condition correction fallbackFor grade id kind life limit note " +
   "noteId notePath parents rank refs relation review review_reason review_route revision role source statement verdict").split(" "));
 for (const e of entries.values()) {
   for (const c of e.claims) {
@@ -103,7 +103,11 @@ function check(data, at, visible) {
       if (obj === prev && e.issues.length) fields.push('issues');
       if (obj === prev ? locIds.size : allowedLoc.size) fields.push('source_locators');
       assert.deepEqual(Object.keys(obj).sort(), fields.sort(), ctx + ' 试读字段');
-      assert.deepEqual(obj.pending, e.pending.map(c => claims.get(c.id)), ctx + ' 待核判断');
+      const pending = e.pending.map(c => {
+        const {fallbackFor, ...row} = claims.get(c.id);
+        return row;
+      });
+      assert.deepEqual(obj.pending, pending, ctx + ' 待核判断');
       if (obj.issues) assert.deepEqual(obj.issues, e.issues.map(c => claims.get(c.id)), ctx + ' 疑点');
       const ids = obj === prev ? locIds : allowedLoc;
       const locators = e.locators.filter(c => ids.has(c.id)).map(c => {
