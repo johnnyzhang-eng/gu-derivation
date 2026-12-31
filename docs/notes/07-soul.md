@@ -54,12 +54,16 @@
 | 魂 9 · 容量<br>`soul.capacity` | 对话 · [卷4 文件58 行59](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第58章.txt#L59) | 黑楼兰说，每只气囊蛊只能储藏一只胆识蛊。 | 这是她谈到贩卖时明说的容量上限。 |
 | 魂 9 · 售出<br>`soul.sale` | 叙述 · [卷4 文件58 行65](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第58章.txt#L65) | 第一批胆识蛊已经卖出。扣除成本并分给黑楼兰、黎山仙子四成利润后，方源得到四十三块仙元石。 | 四十三块已扣除成本和分成，即使知道只数，也不能直接算出售价。 |
 | 魂 9 · 消耗<br>`soul.spent` | 叙述 · [卷4 文件58 行79](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第58章.txt#L79) | 胆识蛊用一次就消耗掉了。 | 这句话没有交代容器能否重复使用。 |
+| 魂 10 · 搜魂后<br>`soul.searched` | 现场 · [卷4 文件159 行13](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第159章.txt#L13) + [卷4 文件159 行16](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第159章.txt#L16) | 方源搜魂结束，东方长凡的魂魄变得黯淡松散。 | 这两处只写搜魂后的状态，未说明如何治疗。 |
 | 魂 10 · 使用<br>`soul.break` | 现场 · [卷4 文件159 行25](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第159章.txt#L25) | 方源同时捏碎气囊蛊和里面的胆识蛊，受到滋养的是东方长凡的魂魄。 | 这里记录一次用法，不能据此断定每次都必须这样用。 |
+| 魂 10 · 修复<br>`soul.repair` | 现场 · `soul.searched` + [卷4 文件159 行35](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第159章.txt#L35) | 胆识蛊修复了被搜魂者东方长凡的魂魄，方源随后继续搜魂。 | 这一次修复不能保证每次搜魂后都能治好，也不能据此推断施术者的情况。 |
 | 魂 10 · 例外<br>`soul.rest` | 叙述 · [卷4 文件159 行58](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第159章.txt#L58) | 搜魂会使施术者自身的魂魄浮躁。胆识蛊治不了这种浮躁，要靠休息睡眠来安定魂魄。 | 施术者的浮躁与被搜魂者的损伤要分开看。 |
 | 魂 10 · 耗材<br>`soul.disposable` | 叙述 · [卷4 文件176 行9](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第176章.txt#L9) | 气囊蛊本身也是一次性储藏蛊，专门配一只胆识蛊出售。 | 这里说明通常的搭配，单凭搭配不能推算容量上限。 |
 | 魂 11 · 包装<br>`soul.pack` | 叙述 · [卷4 文件347 题348 行76](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第347章.txt#L76) | 胆识蛊直接离开荡魂山便会毁灭。方源发明的气囊蛊可以把它包装起来出售。 | 包装解决了离山问题，文中没有给出储藏期限。 |
 | 魂 11 · 品类<br>`soul.mortal` | 叙述 · [卷4 文件348 题349 行32](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第348章.txt#L32) | 胆识蛊是凡蛊，可以迅速治疗魂伤。 | 这里没有写明胆识蛊是几转。 |
 | 魂 12 · 新方<br>`soul.newformula` | 叙述 · [卷5 文件12 行36–38](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第5卷：魔王雄霸/第12章.txt#L36-L38) | 黑楼兰失踪，力气仙蛊不在方源身边。原来方源早已借智慧光晕研究出气囊蛊的新蛊方。 | 这段没有列出新方所用的材料。 |
+
+**搜魂之后，谁需要休息？** 第 25 行写捏碎两只蛊，受滋养的是东方长凡。第 35 行确认修复后方源又开始搜魂。第 58 行另讲施术者自己的浮躁。只读第 58 行，不能知道这一次拿什么治好了谁。
 
 **查一只蛊与一只容器。** 卷四文件 52 的实物只说明样品中有一只。文件 58 第 59 行明确给出容量上限。撤去这句，文件 176 仍可证明出售时一只配一只。文件 159 写捏碎两只蛊，文件 176 明说容器本身是一次性的。回查文件 347、348 时，分别核对第一行的题号 348、349。
 

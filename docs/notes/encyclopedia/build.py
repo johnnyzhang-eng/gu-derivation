@@ -35,7 +35,7 @@ DETAILS = {"notice.report", "notice.identity", "notice.night", "notice.belief", 
            "soul.power", "soul.growth", "soul.thousand", "soul.first", "soul.stones", "soul.ease",
            "soul.margin", "soul.supply", "soul.vessel", "soul.handover", "soul.shell", "soul.cargo",
            "soul.prior", "soul.name", "soul.offer", "soul.pact", "soul.recipe", "soul.sale",
-           "soul.spent", "soul.break", "soul.pack", "soul.newformula"}
+           "soul.spent", "soul.searched", "soul.break", "soul.pack", "soul.newformula"}
 # 以下各篇仅将读者问题的直接回答放进概览，其余保留在逐条证据里。
 SUMMARY = {
     "feeding": {"feeding.usual", "feeding.rare", "feeding.sleep", "feeding.woken",
@@ -121,7 +121,7 @@ ALIASES = {
     "soul.nourish": ["胆识蛊与魂魄", "壮魂", "荡魂山"],
     "soul.look": ["出石", "长啥样", "模样", "外形"], "soul.shell": ["外形"],
     "soul.capacity": ["容量", "一囊一蛊"], "soul.container": ["蛊中蛊"],
-    "soul.heal": ["壮魂"], "soul.risk": ["凝练"], "soul.command": ["驭狼"],
+    "soul.repair": ["被搜魂者", "搜魂受损"], "soul.heal": ["壮魂"], "soul.risk": ["凝练"], "soul.command": ["驭狼"],
     "soul.refine": ["炼魂"], "soul.pending": ["千人级狼人魂"], "soul.change": ["离山", "储存"], "soul.local": ["就地采集"],
 }
 SPEAKER = {"原文": "所引章题或正文", "现场": "现场经过", "对话": "当事人对话", "转述": "侍卫", "心声": "当事人", "冲突": "证据边界",
@@ -323,7 +323,7 @@ def select(catalog, through=None, withdrawn=(), withdrawn_lines=()):
             "notice.heard", "treasure.collapse", "treasure.tools", "treasure.purpose", "treasure.infer",
             "treasure.weight", "treasure.prior", "treasure.risk", "treasure.strength", "treasure.flowers",
             "boar.remove", "notice.identity", "price.cart", "luck.remaining", "luck.restriction",
-            "soul.prior", "soul.supply", "soul.newformula",
+            "soul.prior", "soul.supply", "soul.newformula", "soul.repair",
             "boar.test", "boar.recall", "price.mental", "luck.estimate", "luck.resist",
             "price.ledger", "price.wine",
             "bid.policy", "bid.secret", "bid.exception", "bid.offer", "bid.motive",
