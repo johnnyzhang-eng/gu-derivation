@@ -30,7 +30,7 @@
 | 魂 4 · 调动<br>`soul.direct` | 叙述 · [卷3 文件67 行67–74](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第67章.txt#L67-L74) | 对阵严家时，方源用狼人魂调动狼群，比原来用百人魂时容易得多。 | 此战狼群仍死伤惨重。指挥流畅不能保证伤亡少。 |
 | 魂 5 · 再壮<br>`soul.growth` | 叙述 · [卷3 文件72 行5–6](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第72章.txt#L5-L6)、[卷3 文件72 行10–18](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第72章.txt#L10-L18) | 方源用胆识蛊继续壮魂，第三次采集后魂魄达到原先的六倍。他又调换、补充狼群，扩至六万头。 | 六倍和六万头各有来由，不能据此换算魂力与狼数。 |
 | 魂 5 · 战力<br>`soul.power` | 叙述 · [卷3 文件88 行55–62](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第88章.txt#L55-L62) | 奴道战力通常要看兽群规模、所用的奴道蛊虫和魂魄底蕴。魂魄底蕴深，能带更多兽群，收服更强的兽王，指挥战斗的时间也更长。 | 方源大举买狼，直接增加的是兽群规模。 |
-| 魂 5 · 购入<br>`soul.purchase` | 叙述 · [卷3 文件88 行62–63](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第88章.txt#L62-L63) | 方源在宝黄天买下五转狼魂蛊十八只。 | 十八只是购入数，不能据此计算用了多少只。 |
+| 魂 5 · 购入<br>`soul.purchase` | 叙述 · [卷3 文件88 行62–63](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第88章.txt#L62-L63) | 第 88 节记载方源在宝黄天买下五转狼魂蛊，句末记作十八只。 | 这里只记采购原文。不能把十八只填作库存或用量。 |
 | 魂 5 · 千人<br>`soul.thousand` | 叙述 · [卷3 文件88 行74–82](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第88章.txt#L74-L82) | 方源连日在荡魂山修行，魂魄已达千人魂。 | 最后捏开的那只胆识蛊已坏，不能把突破归给它。 |
 | 魂 5 · 未尽<br>`soul.pending` | 叙述 · [卷3 文件90 行60–61](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第90章.txt#L60-L61) | 方源已有千人魂，还得继续用狼魂蛊，才能炼成千人级的狼人魂。 | 此处未说还需用多少只狼魂蛊。 |
 | 魂 6 · 消退<br>`soul.dilution` | 叙述 · [卷3 文件96 行51–52](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第96章.txt#L51-L52) | 方源原先炼成的是百人级狼人魂。用大量胆识蛊壮到千人魂时，先前狼魂蛊的作用被稀释，魂魄又恢复了普通人的模样。 | 这段解释了狼形为何消退，没有说方源失去驭狼能力。 |
@@ -38,7 +38,7 @@
 | 魂 6 · 持有<br>`soul.stock` | 心声 · [卷3 文件96 行56–57](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第96章.txt#L56-L57) | 方源说自己手中没有五转狼魂蛊，这次用的是四转。 | 只说明他此时的情况，不能由此断定他从未持有过五转。 |
 | 魂 6 · 使用<br>`soul.used` | 叙述 · [卷3 文件103 行15–16](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第103章.txt#L15-L16) | 截至本节，方源用过的狼魂蛊最高为四转，从未用过五转狼魂蛊。 | 这里给出的是转数上限，没有列出用过的总只数。 |
 | 魂 6 · 寻蛊<br>`soul.search` | 叙述 · [卷3 文件103 行17](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第103章.txt#L17) | 叙述者回顾方源先前追寻五转狼魂蛊，未能如愿。 | 这里没有说明是哪一次寻找，不能据此否定其他交易记录。 |
-| 魂 6 · 去向<br>`soul.whereabouts` | 未证 · `soul.purchase` + `soul.stock` 或 `soul.purchase` + `soul.used` 或 `soul.purchase` + `soul.search` | 第 88 节购入的十八只五转狼魂蛊去向待核。 | 所引记录没有交代这批蛊后来怎样处置。不能算入实际用量。 |
+| 魂 6 · 去向<br>`soul.whereabouts` | 未证 · `soul.purchase` + `soul.stock` 或 `soul.purchase` + `soul.used` 或 `soul.purchase` + `soul.search` | 第 88 节记载的十八只五转狼魂蛊是否实际到手，后来去了哪里？ | 实际取得和去向都待核。不能用后来的情况反推当时一定没买到。 |
 | 魂 7 · 转数<br>`soul.vessel` | 原文 · [卷4 文件52 行1](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第52章.txt#L1) 或 [卷4 文件56 行61](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第56章.txt#L61) | 气囊蛊是三转蛊虫。 | 这里给出的是气囊蛊的转数。 |
 | 魂 7 · 交接<br>`soul.handover` | 现场 · [卷4 文件52 行43–46](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第52章.txt#L43-L46) | 方源让一只三转蛊飞到鹤风扬手中，鹤风扬接了过去。 | 这次接过样品不能证明买卖已经完成。 |
 | 魂 7 · 外蛊<br>`soul.shell` | 叙述 · [卷4 文件52 行47–49](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第52章.txt#L47-L49) + [卷4 文件52 行51](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第4卷：魔君纵横/第52章.txt#L51) | 外层的三转储藏蛊形似瓢虫，约有海碗大。它腹部半透明，背上没有甲壳和翅膀。 | 这些特征属于外层的蛊，不能据此描述它腹中的蛊。 |
@@ -69,10 +69,10 @@
 
 **撤回一处依据试读。** 去掉卷三第 49 节的记录，第 53、67 节仍能说明狼人魂在收服和调动狼群时怎样起作用，但无法据此认定他在哪次修行中完成转化。只撤去第 96 节第 52 行，狼形消退的原因就少了直接说明。第 90 节仍能区分千人魂与千人级狼人魂，第 96 节第 53–54 行也仍能说明狼耳只长出一点，负担已减轻。
 
-## 五转狼魂蛊去了哪里？
+## 记载买下的十八只五转狼魂蛊，能算进库存吗？
 
-购入量和实际用量分开查。第 88 节的十八只只计入购入量。第 96 节方源说手中没有五转。同节还写到他打消了在宝黄天收购的念头，向黑楼兰求助也未果（[卷3 文件96 行61–65](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第96章.txt#L61-L65)）。第 103 节把用过的最高转数和追寻五转的结果分作两条。所引原文没有交代这批蛊的去向。
+不能。第 88 节有购入记载，实际取得和去向仍待核。第 96 节方源说手中没有五转。同节还写到他打消了在宝黄天收购的念头，向黑楼兰求助也未果（[卷3 文件96 行61–65](https://github.com/johnnyzhang-eng/gu-derivation/blob/30d1bdc087c14e40a91e89be39f7a37f7f65daa9/library/data/raw/gu-zhen-ren-main/第3卷：魔头乱世/第96章.txt#L61-L65)）。第 103 节分别交代了用过的最高转数和追寻五转的结果，没说追寻未果指的就是第 88 节那笔采购。
 
-撤去第 88 节第 63 行，购入数和这批蛊的去向问题便一起撤下。第 96 节当时手里有什么、第 103 节用过什么，仍可各自核对。只撤第 103 节第 16 行，追寻未果仍在，但不能从一次用四转推出历次最高只用过四转。
+撤去第 88 节第 63 行，购入记载和据此提出的疑问一起撤下。第 96 节当时手里有什么、第 103 节用过什么，仍可各自核对。只撤第 103 节第 16 行，追寻未果仍在，但不能从一次用四转推出历次最高只用过四转。
 
 [试读和按行撤回](encyclopedia/README.md) · [逐章差异表](source-check/editions.csv)
